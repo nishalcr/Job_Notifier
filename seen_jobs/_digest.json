@@ -1,5 +1,22 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350591",
+        "key": "350591",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-11-29",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-11-16",
+        "title": "Senior Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350591",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    }
+  ],
   "last_sent": "2026-11-28"
 }
