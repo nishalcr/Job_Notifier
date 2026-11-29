@@ -16,6 +16,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2030712",
+        "key": "2030712",
+        "location": "Austin, Texas, US",
+        "posted": "2026-11-29",
+        "salary": "$129K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Software-Engineer_2030712",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-11-28"
