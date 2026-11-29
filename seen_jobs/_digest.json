@@ -1,5 +1,24 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "189477",
+        "key": "189477",
+        "location": "Richardson, United States",
+        "posted": "2026-11-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Asset & Wealth Management-Software Engineering-Associate-Richardson",
+        "title": "Asset & Wealth Management-Software Engineering-Associate",
+        "url": "https://higher.gs.com/roles/189477",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
+    }
+  ],
   "last_sent": "2026-11-29"
 }
