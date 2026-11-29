@@ -1,54 +1,5 @@
 {
   "issues": [],
-  "jobs": [
-    {
-      "company": "Oracle",
-      "job": {
-        "job_id": "350591",
-        "key": "350591",
-        "location": "Seattle, WA, United States; +1 more",
-        "posted": "2026-11-29",
-        "salary": "$91K\u2013$187K",
-        "source_posted": "2026-11-16",
-        "title": "Senior Network Developer",
-        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350591",
-        "work_type": "",
-        "years": ""
-      },
-      "slug": "oracle"
-    },
-    {
-      "company": "Cisco",
-      "job": {
-        "job_id": "2030712",
-        "key": "2030712",
-        "location": "Austin, Texas, US",
-        "posted": "2026-11-29",
-        "salary": "$129K\u2013$256K",
-        "source_posted": "Posted Today",
-        "title": "Software Engineer",
-        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Software-Engineer_2030712",
-        "work_type": "Hybrid",
-        "years": "3+ yrs"
-      },
-      "slug": "cisco"
-    },
-    {
-      "company": "Intuit",
-      "job": {
-        "job_id": "103941323296",
-        "key": "103941323296",
-        "location": "New York, New York",
-        "posted": "2026-11-29",
-        "salary": "$136K\u2013$184K",
-        "source_posted": "",
-        "title": "Software Engineer 2 - Mid Market",
-        "url": "https://jobs.intuit.com/job/new-york/software-engineer-2-mid-market/27595/103941323296",
-        "work_type": "",
-        "years": "2+ yrs"
-      },
-      "slug": "intuit"
-    }
-  ],
-  "last_sent": "2026-11-28"
+  "jobs": [],
+  "last_sent": "2026-11-29"
 }
