@@ -2080,6 +2080,40 @@
         "years": "10+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1459589055687879",
+        "key": "1459589055687879",
+        "location": "Menlo Park, CA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure / Data Center / Infrastructure",
+        "title": "HW Control Management/FW Engineer, AI Accelerator Module",
+        "url": "https://www.metacareers.com/profile/job_details/1459589055687879",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812308",
+        "key": "210812308",
+        "location": "Columbus, OH, United States; +1 more",
+        "posted": "2026-11-30",
+        "salary": "$109K\u2013$165K",
+        "source_posted": "2026-11-30",
+        "title": "Analytics Solutions Associate - Data Curation",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812308",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-30"
