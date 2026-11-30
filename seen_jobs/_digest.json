@@ -2048,6 +2048,38 @@
         "years": "7+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617273",
+        "key": "10617273",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II, DC Capacity Delivery Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10617273/software-development-engineer-ii-dc-capacity-delivery-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1103698",
+        "key": "R1103698",
+        "location": "49 Locations",
+        "posted": "2026-11-30",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Principal-Software-Development-Engineer_R1103698",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-11-30"
