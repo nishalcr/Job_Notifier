@@ -363,6 +363,22 @@
         "years": "4+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811020",
+        "key": "210811020",
+        "location": "Tampa, FL, United States",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "Lead Software Engineer-Java/COBOL",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811020",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-29"
