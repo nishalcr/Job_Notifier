@@ -2469,6 +2469,55 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697131-0836",
+        "key": "200697131-0836",
+        "location": "Cupertino",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test - Siri AI Quality Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697131-0836/software-development-engineer-in-test-siri-ai-quality-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139256",
+        "key": "R0139256",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-11-30",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Software-Engineer_R0139256",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8430938",
+        "key": "8430938",
+        "location": "New York or San Francisco",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "Analytics Engineer",
+        "url": "https://stripe.com/jobs/search?gh_jid=8430938",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
     }
   ],
   "last_sent": "2026-11-30"
