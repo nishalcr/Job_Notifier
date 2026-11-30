@@ -960,6 +960,40 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617044",
+        "key": "10617044",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Engineer, Database Migration Service",
+        "url": "https://www.amazon.jobs/en/jobs/10617044/software-engineer-database-migration-service",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1610270957450121",
+        "key": "1610270957450121",
+        "location": "Menlo Park, CA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Enterprise Engineering / Engineering",
+        "title": "Forward Deployed Engineer, Enterprise AI",
+        "url": "https://www.metacareers.com/profile/job_details/1610270957450121",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-11-30"
