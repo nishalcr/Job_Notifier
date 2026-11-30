@@ -83,6 +83,70 @@
         "years": "12+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616563",
+        "key": "10616563",
+        "location": "Santa Clara, California",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Dev Engineer II, AWS Organisations",
+        "url": "https://www.amazon.jobs/en/jobs/10616563/software-dev-engineer-ii-aws-organisations",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3164312",
+        "key": "3164312",
+        "location": "2 Locations",
+        "posted": "2026-11-30",
+        "salary": "$139K\u2013$204K",
+        "source_posted": "Posted Today",
+        "title": "Print Marketing Strategy Business Analyst",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Print-Marketing-Strategy-Business-Analyst_3164312-2",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812860",
+        "key": "210812860",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-11-30",
+        "salary": "$100K\u2013$125K",
+        "source_posted": "2026-11-30",
+        "title": "Security Engineer I",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812860",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006518",
+        "key": "R1006518",
+        "location": "Riverwoods, IL",
+        "posted": "2026-11-30",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Backend)(Global Payment Network)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-11-30"
