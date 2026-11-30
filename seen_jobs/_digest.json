@@ -1042,6 +1042,88 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617059",
+        "key": "10617059",
+        "location": "Arlington, Virginia",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Principal Forward Deployed Engineer, AWS Forward Deployed Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10617059/principal-forward-deployed-engineer-aws-forward-deployed-engineering",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617048",
+        "key": "10617048",
+        "location": "Arlington, Virginia",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Amazon Dedicated Cloud Engineer, AI/ML",
+        "url": "https://www.amazon.jobs/en/jobs/10617048/amazon-dedicated-cloud-engineer-ai-ml",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006647",
+        "key": "R1006647",
+        "location": "2 Locations",
+        "posted": "2026-11-30",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4, Shopping Tech (Remote - Eligible)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Shopping-Tech--Remote---Eligible-_R1006647-1",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43897",
+        "key": "790319816796",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-11-30",
+        "salary": "$388K\u2013$558K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer 5 - Ads Account Foundations",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319816796",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43898",
+        "key": "790319816797",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-11-30",
+        "salary": "$388K\u2013$558K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer 5 - Creative Studio",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319816797",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-11-30"
