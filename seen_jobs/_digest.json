@@ -587,6 +587,24 @@
         "years": ""
       },
       "slug": "pinterest"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1010580251473547",
+        "key": "1010580251473547",
+        "location": "Menlo Park, CA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics / Data Science",
+        "title": "Data Scientist, App Value (Core Ads)",
+        "url": "https://www.metacareers.com/profile/job_details/1010580251473547",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-11-30"
