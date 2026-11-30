@@ -358,6 +358,22 @@
         "years": "8+ yrs"
       },
       "slug": "paramount"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210801295",
+        "key": "210801295",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-11-30",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-11-30",
+        "title": "Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801295",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-30"
