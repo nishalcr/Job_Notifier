@@ -994,6 +994,54 @@
         "years": "6+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617054",
+        "key": "10617054",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II, ICON",
+        "url": "https://www.amazon.jobs/en/jobs/10617054/software-development-engineer-ii-icon",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617055",
+        "key": "10617055",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer, Enterprise Foundational AI",
+        "url": "https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10613231",
+        "key": "10613231",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Dev Engineer II, Software Development Engineer II, Test Platform, ASBX",
+        "url": "https://www.amazon.jobs/en/jobs/10613231/software-dev-engineer-ii-software-development-engineer-ii-test-platform-asbx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
