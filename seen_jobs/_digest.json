@@ -1221,6 +1221,232 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617134",
+        "key": "10617134",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Sr. Forward Deployed Engineer, Leo Intelligence Technologies",
+        "url": "https://www.amazon.jobs/en/jobs/10617134/sr-forward-deployed-engineer-leo-intelligence-technologies",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617136",
+        "key": "10617136",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer, Leo Intelligence Technologies",
+        "url": "https://www.amazon.jobs/en/jobs/10617136/software-development-engineer-leo-intelligence-technologies",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617137",
+        "key": "10617137",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Machine Learning Engineer, Leo Intelligence Technologies",
+        "url": "https://www.amazon.jobs/en/jobs/10617137/machine-learning-engineer-leo-intelligence-technologies",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617133",
+        "key": "10617133",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II, Intelligence Data Services, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10617133/software-development-engineer-ii-intelligence-data-services-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1094746",
+        "key": "R1094746",
+        "location": "49 Locations",
+        "posted": "2026-11-30",
+        "salary": "$83K\u2013$222K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Senior-Software-Development-Engineer_R1094746",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1750192882715619",
+        "key": "1750192882715619",
+        "location": "Menlo Park, CA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / AI Infrastructure / Engineering",
+        "title": "Software Engineer, MTIA-SW Foundation",
+        "url": "https://www.metacareers.com/profile/job_details/1750192882715619",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369665",
+        "key": "JR369665",
+        "location": "Washington - Bellevue",
+        "posted": "2026-11-30",
+        "salary": "$197K\u2013$314K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering PMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0138605",
+        "key": "R0138605",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-11-30",
+        "salary": "$176K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Data Scientist - Marketing Data Science",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Data-Scientist---Marketing-Data-Science_R0138605-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "101971",
+        "key": "101971",
+        "location": "San Jose, California",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "PIC Integration Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/101971",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351873",
+        "key": "351873",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-11-30",
+        "salary": "$74K\u2013$148K",
+        "source_posted": "2026-11-30",
+        "title": "Senior Application Solution Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351873",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351900",
+        "key": "351900",
+        "location": "Seattle, WA, United States; +5 more",
+        "posted": "2026-11-30",
+        "salary": "$126K\u2013$264K",
+        "source_posted": "2026-11-30",
+        "title": "Lead Principal Network Developer - Internet Edge",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351900",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351568",
+        "key": "351568",
+        "location": "Austin, TX, United States",
+        "posted": "2026-11-30",
+        "salary": "$86K\u2013$187K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351568",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350355",
+        "key": "350355",
+        "location": "United States; +1 more",
+        "posted": "2026-11-30",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-12",
+        "title": "Principal Data Scientist",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350355",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104006454560",
+        "key": "104006454560",
+        "location": "San Diego; +more",
+        "posted": "2026-11-30",
+        "salary": "$206K\u2013$298K",
+        "source_posted": "",
+        "title": "Senior Staff Machine Learning Engineer",
+        "url": "https://jobs.intuit.com/job/san-diego/senior-staff-machine-learning-engineer/27595/104006454560",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-11-30"
