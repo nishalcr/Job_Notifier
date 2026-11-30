@@ -374,6 +374,88 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200696282-0836",
+        "key": "200696282-0836",
+        "location": "Cupertino",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Software and Services",
+        "title": "Senior Machine Learning Engineer \u2013 Ads Signals Intelligence & Information Retrieval",
+        "url": "https://jobs.apple.com/en-us/details/200696282-0836/senior-machine-learning-engineer-ads-signals-intelligence-information-retrieval?team=SFTWR",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200696281-0836",
+        "key": "200696281-0836",
+        "location": "Cupertino",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Software and Services",
+        "title": "Staff Machine Learning Engineer \u2013 Ads Signals Intelligence & Information Retrieval",
+        "url": "https://jobs.apple.com/en-us/details/200696281-0836/staff-machine-learning-engineer-ads-signals-intelligence-information-retrieval?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616690",
+        "key": "10616690",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Research Scientist II, Environmental and Social Impact Modeling, Devices and Services, Devices & Services Sustainability Science",
+        "url": "https://www.amazon.jobs/en/jobs/10616690/research-scientist-ii-environmental-and-social-impact-modeling-devices-and-services-devices-services-sustainability-science",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170815",
+        "key": "3170815",
+        "location": "Vancouver, Washington, United States of America",
+        "posted": "2026-11-30",
+        "salary": "$105K\u2013$162K",
+        "source_posted": "Posted Today",
+        "title": "Data Analyst 4",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/Data-Analyst-4_3170815-1",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210803451",
+        "key": "210803451",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-11-30",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-11-30",
+        "title": "Lead Software Engineer - Full Stack (java)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803451",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-30"
