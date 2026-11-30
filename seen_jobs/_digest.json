@@ -180,6 +180,22 @@
         "years": "5+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10610609",
+        "key": "10610609",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 26, 2026",
+        "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-29"
