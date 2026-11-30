@@ -179,6 +179,22 @@
         "years": "4+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612833",
+        "key": "10612833",
+        "location": "Arlington, Virginia",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Network Development Engineer, ADC Networking Scaling and Deployment",
+        "url": "https://www.amazon.jobs/en/jobs/10612833/network-development-engineer-adc-networking-scaling-and-deployment",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
