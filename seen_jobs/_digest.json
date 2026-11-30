@@ -1,5 +1,24 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "75866544231326406",
+        "key": "75866544231326406",
+        "location": "Boulder, CO, USA; +4 more",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Quantum AI",
+        "title": "Senior Software Engineer, Quantum AI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/75866544231326406",
+        "work_type": "Remote",
+        "years": "3+ yrs"
+      },
+      "slug": "google"
+    }
+  ],
   "last_sent": "2026-11-30"
 }
