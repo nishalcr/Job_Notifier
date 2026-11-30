@@ -326,6 +326,38 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10610676",
+        "key": "10610676",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer, Leo Manufacturing Software Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10610676/software-development-engineer-leo-manufacturing-software-systems",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Paramount",
+      "job": {
+        "job_id": "1454413500",
+        "key": "1454413500",
+        "location": "San Francisco, CA",
+        "posted": "2026-11-30",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "Nov 30, 2026",
+        "title": "Lead Software Engineer - CMS Platform",
+        "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-CMS-Platform-CA-94107/1454413500/",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "paramount"
     }
   ],
   "last_sent": "2026-11-30"
