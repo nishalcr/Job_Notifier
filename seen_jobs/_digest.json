@@ -1840,6 +1840,70 @@
         "years": ""
       },
       "slug": "spotify"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617212",
+        "key": "10617212",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Dev Engineer II, NASC Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10617212/software-dev-engineer-ii-nasc-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10608836",
+        "key": "10608836",
+        "location": "Redmond, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer, Leo Commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10608836/software-development-engineer-leo-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10608835",
+        "key": "10608835",
+        "location": "Redmond, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer, Leo Commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10608835/software-development-engineer-leo-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "345839",
+        "key": "345839",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345839",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
