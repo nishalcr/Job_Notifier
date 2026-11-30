@@ -276,6 +276,56 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "123875894824444614",
+        "key": "123875894824444614",
+        "location": "Kirkland, WA, USA; +1 more",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Cloud AI",
+        "title": "ML Systems Software Engineer, Cloud AI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/123875894824444614",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "73946",
+        "key": "73946",
+        "location": "United States",
+        "posted": "2026-11-30",
+        "salary": "$99K\u2013$166K",
+        "source_posted": "2026-11-30",
+        "title": "Security Platform Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73946",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74693",
+        "key": "74693",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-11-30",
+        "salary": "$150K\u2013$284K",
+        "source_posted": "2026-11-30",
+        "title": "Staff Product Cybersecurity Engineer \u2013 In Vehicle Infotainment",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74693",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-11-30"
