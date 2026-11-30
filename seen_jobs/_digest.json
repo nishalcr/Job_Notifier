@@ -1693,6 +1693,55 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617196",
+        "key": "10617196",
+        "location": "Palo Alto, California",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Sr. Applied Scientist, Ads Nova",
+        "url": "https://www.amazon.jobs/en/jobs/10617196/sr-applied-scientist-ads-nova",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030007",
+        "key": "JR2030007",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "IT Advisory Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/IT-Advisory-Engineer_JR2030007",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068349",
+        "key": "1970393557077582",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-11-30",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-11-30",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer- CTJ-Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557077582",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-11-30"
