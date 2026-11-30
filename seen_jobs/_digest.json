@@ -52,6 +52,22 @@
         "years": "2+ yrs"
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616189",
+        "key": "10616189",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II, Frontier AI - Data Tranformation",
+        "url": "https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-29"
