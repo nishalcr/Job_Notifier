@@ -1952,6 +1952,38 @@
         "years": "5+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139175",
+        "key": "R0139175",
+        "location": "3 Locations",
+        "posted": "2026-11-30",
+        "salary": "$124K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Data-Scientist_R0139175-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351199",
+        "key": "351199",
+        "location": "CO, United States",
+        "posted": "2026-11-30",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351199",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
