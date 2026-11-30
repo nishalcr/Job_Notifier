@@ -751,6 +751,70 @@
         "years": "3+ yrs"
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616984",
+        "key": "10616984",
+        "location": "New York, New York",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Sr. Applied Scientist - Amazon Connect",
+        "url": "https://www.amazon.jobs/en/jobs/10616984/sr-applied-scientist-amazon-connect",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289621",
+        "key": "JR0289621",
+        "location": "2 Locations",
+        "posted": "2026-11-30",
+        "salary": "$129K\u2013$182K",
+        "source_posted": "Posted Today",
+        "title": "Development Tools Software Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Development-Tools-Software-Engineer_JR0289621",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Yahoo",
+      "job": {
+        "job_id": "JR0027689",
+        "key": "JR0027689",
+        "location": "United States of America",
+        "posted": "2026-11-30",
+        "salary": "$128K\u2013$267K",
+        "source_posted": "Posted Today",
+        "title": "Senior Backend Software Engineer",
+        "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Backend-Software-Engineer_JR0027689",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "yahoo"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351907",
+        "key": "351907",
+        "location": "Nashville, TN, United States; +2 more",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351907",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
