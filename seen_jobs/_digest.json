@@ -195,6 +195,87 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10599891",
+        "key": "10599891",
+        "location": "Sunnyvale, California",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 18, 2026",
+        "title": "Applied Scientist III, AGI Responsible AI (RAI)",
+        "url": "https://www.amazon.jobs/en/jobs/10599891/applied-scientist-iii-agi-responsible-ai-rai",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612814",
+        "key": "10612814",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Network Development Engineer, AWS ADC Networking",
+        "url": "https://www.amazon.jobs/en/jobs/10612814/network-development-engineer-aws-adc-networking",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612813",
+        "key": "10612813",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Network Development Engineer, ADC Networking Scaling and Deployment",
+        "url": "https://www.amazon.jobs/en/jobs/10612813/network-development-engineer-adc-networking-scaling-and-deployment",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122482",
+        "key": "R122482",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-11-30",
+        "salary": "$106K\u2013$145K",
+        "source_posted": "Posted Today",
+        "title": "Foundry Product Engineer, T1 Test Technology",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Foundry-Product-Engineer--T1-Test-Technology_R122482",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200063393",
+        "key": "1970393557045507",
+        "location": "Redmond, Washington",
+        "posted": "2026-11-30",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-11-30",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - C++",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557045507",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-11-30"
