@@ -395,6 +395,24 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "106969529157853894",
+        "key": "106969529157853894",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Galileo",
+        "title": "Software Engineer, Galileo",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/106969529157853894",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-11-29"
