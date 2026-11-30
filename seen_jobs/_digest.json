@@ -653,6 +653,104 @@
         "years": "3\u20136 yrs"
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697071-3956",
+        "key": "200697071-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Enterprise Technology Services",
+        "url": "https://jobs.apple.com/en-us/details/200697071-3956/senior-software-engineer-enterprise-technology-services?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616807",
+        "key": "10616807",
+        "location": "Austin, Texas",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "System Dev Engineer, CIA Deployment Engine Team",
+        "url": "https://www.amazon.jobs/en/jobs/10616807/system-dev-engineer-cia-deployment-engine-team",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616157",
+        "key": "10616157",
+        "location": "Redmond, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Network Development Engineer, Amazon Leo Network Services,  Amazon Leo Network Services - L3N Infra",
+        "url": "https://www.amazon.jobs/en/jobs/10616157/network-development-engineer-amazon-leo-network-services-amazon-leo-network-services-l3n-infra",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811277",
+        "key": "210811277",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-11-30",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-11-30",
+        "title": "Lead Software Engineer - Java, Spring Boot, AI,",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811277",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "300414",
+        "key": "300414",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-11-30",
+        "salary": "$148K\u2013$204K",
+        "source_posted": "2026-11-30",
+        "title": "Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300414",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "588be0e2-889d-4324-a72a-48fc0b1d9594",
+        "key": "588be0e2-889d-4324-a72a-48fc0b1d9594",
+        "location": "US-WA-Bellevue",
+        "posted": "2026-11-30",
+        "salary": "$170K\u2013$339K",
+        "source_posted": "2026-11-30",
+        "team": "Engineering",
+        "title": "Software Engineer \u2014 Engineering Systems, Continuous Integration",
+        "url": "https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-11-30"
