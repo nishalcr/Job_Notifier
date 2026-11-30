@@ -1497,6 +1497,138 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617169",
+        "key": "10617169",
+        "location": "Arlington, Virginia",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "System Development Engineer, DBS",
+        "url": "https://www.amazon.jobs/en/jobs/10617169/system-development-engineer-dbs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617140",
+        "key": "10617140",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Network Development Engineer, AWS Direct Connect",
+        "url": "https://www.amazon.jobs/en/jobs/10617140/network-development-engineer-aws-direct-connect",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617171",
+        "key": "10617171",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II, SIFT",
+        "url": "https://www.amazon.jobs/en/jobs/10617171/software-development-engineer-ii-sift",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617167",
+        "key": "10617167",
+        "location": "Dallas, Texas",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "SDE II , SMGS Ops Revenue",
+        "url": "https://www.amazon.jobs/en/jobs/10617167/sde-ii-smgs-ops-revenue",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1133760199452258",
+        "key": "1133760199452258",
+        "location": "Redmond, WA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Burlingame, CA / Artificial Intelligence",
+        "title": "Integration Engineer, Robotics Systems & Reliability",
+        "url": "https://www.metacareers.com/profile/job_details/1133760199452258",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "29399324083017473",
+        "key": "29399324083017473",
+        "location": "Burlingame, CA",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "AR/VR / Facebook Reality Labs / Engineering",
+        "title": "Quality Systems Engineer, Health Devices",
+        "url": "https://www.metacareers.com/profile/job_details/29399324083017473",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032119",
+        "key": "2032119",
+        "location": "2 Locations",
+        "posted": "2026-11-30",
+        "salary": "$264K\u2013$431K",
+        "source_posted": "Posted Today",
+        "title": "Principal Machine Learning Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Principal-Machine-Learning-Engineer_2032119",
+        "work_type": "Hybrid",
+        "years": "15+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "73692",
+        "key": "73692",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "PVT Engineer - CAP",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73692",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-11-30"
