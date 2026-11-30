@@ -2130,6 +2130,86 @@
         "years": "4+ yrs"
       },
       "slug": "intel"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2021436",
+        "key": "JR2021436",
+        "location": "6 Locations",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Platform Engineer, Network Infrastructure - DGX Cloud",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Platform-Engineer--Network-Infrastructure---DGX-Cloud_JR2021436",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139224",
+        "key": "R0139224",
+        "location": "Chicago, Illinois, United States of America",
+        "posted": "2026-11-30",
+        "salary": "$145K\u2013$215K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Machine-Learning-Engineer_R0139224",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351945",
+        "key": "351945",
+        "location": "Austin, TX, United States",
+        "posted": "2026-11-30",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-11-30",
+        "title": "Network Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351945",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351441",
+        "key": "351441",
+        "location": "United States",
+        "posted": "2026-11-30",
+        "salary": "$69K\u2013$166K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Advanced Services Engineer (PowerNote)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351441",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351442",
+        "key": "351442",
+        "location": "United States",
+        "posted": "2026-11-30",
+        "salary": "$54K\u2013$132K",
+        "source_posted": "2026-11-25",
+        "title": "Advanced Services Engineer 2 (PowerChart Ambulatory)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351442",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
