@@ -456,6 +456,71 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR1998419",
+        "key": "JR1998419",
+        "location": "US, CA, Remote",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Systems Engineer, L4 Behavior Planning - Autonomous Vehicles",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Systems-Engineer--L4-Behavior-Planning---Autonomous-Vehicles_JR1998419",
+        "work_type": "Remote",
+        "years": "6+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2029738",
+        "key": "2029738",
+        "location": "Milpitas, California, US",
+        "posted": "2026-11-30",
+        "salary": "$149K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2029738-1",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "147051",
+        "key": "147051",
+        "location": "Atlanta, US",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Data Engineer-Data Integration",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=147051",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351916",
+        "key": "351916",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-11-30",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-11-30",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351916",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
