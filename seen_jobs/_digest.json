@@ -1984,6 +1984,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617243",
+        "key": "10617243",
+        "location": "Herndon, Virginia",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer III, AWS Inspector",
+        "url": "https://www.amazon.jobs/en/jobs/10617243/software-development-engineer-iii-aws-inspector",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
