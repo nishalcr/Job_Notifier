@@ -241,6 +241,22 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10610531",
+        "key": "10610531",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer, AWS Identity",
+        "url": "https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-29"
