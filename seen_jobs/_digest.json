@@ -1124,6 +1124,71 @@
         "years": ""
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617101",
+        "key": "10617101",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Salesforce Engineer , Amazon Leo Government",
+        "url": "https://www.amazon.jobs/en/jobs/10617101/salesforce-engineer-amazon-leo-government",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617108",
+        "key": "10617108",
+        "location": "North Reading, Massachusetts",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II,  Human Workcell Interface (HWI)",
+        "url": "https://www.amazon.jobs/en/jobs/10617108/software-development-engineer-ii-human-workcell-interface-hwi",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617104",
+        "key": "10617104",
+        "location": "Sunnyvale, California",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Applied Scientist, Amazon Robotics",
+        "url": "https://www.amazon.jobs/en/jobs/10617104/applied-scientist-amazon-robotics",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067059",
+        "key": "1970393557072559",
+        "location": "Multiple Locations",
+        "posted": "2026-11-30",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-11-30",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557072559",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-11-30"
