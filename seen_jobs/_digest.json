@@ -1189,6 +1189,38 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031788",
+        "key": "2031788",
+        "location": "2 Locations",
+        "posted": "2026-11-30",
+        "salary": "$149K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Site Reliability Engineer Platforms  Hybrid",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Site-Reliability-Engineer-Platforms--Hybrid_2031788-1",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139209",
+        "key": "R0139209",
+        "location": "Scottsdale, Arizona, United States of America",
+        "posted": "2026-11-30",
+        "salary": "$124K\u2013$184K",
+        "source_posted": "Posted Today",
+        "title": "Sr Cybersecurity Engineer - Data Protection",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Sr-Cybersecurity-Engineer---Data-Protection_R0139209",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-11-30"
