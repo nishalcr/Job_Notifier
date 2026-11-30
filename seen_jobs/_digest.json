@@ -2210,6 +2210,249 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697132-3760",
+        "key": "200697132-3760",
+        "location": "Santa Clara",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Software and Services",
+        "title": "Senior Software Development Engineer, Production Engineering - Tech Ops",
+        "url": "https://jobs.apple.com/en-us/details/200697132-3760/senior-software-development-engineer-production-engineering-tech-ops?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697132-3337",
+        "key": "200697132-3337",
+        "location": "Seattle",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "team": "Software and Services",
+        "title": "Senior Software Development Engineer, Production Engineering - Tech Ops",
+        "url": "https://jobs.apple.com/en-us/details/200697132-3337/senior-software-development-engineer-production-engineering-tech-ops?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617297",
+        "key": "10617297",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer II, DC Capacity Delivery Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10617297/software-development-engineer-ii-dc-capacity-delivery-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617296",
+        "key": "10617296",
+        "location": "Seattle, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Development Engineer III, DC Capacity Delivery Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10617296/software-development-engineer-iii-dc-capacity-delivery-tech",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369137",
+        "key": "JR369137",
+        "location": "New York - New York",
+        "posted": "2026-11-30",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer, Backend",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/New-York---New-York/Staff-Software-Engineer--Backend_JR369137-2",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "UNI4820",
+        "key": "UNI4820",
+        "location": "San Francisco, California, United States of America",
+        "posted": "2026-11-30",
+        "salary": "$85K\u2013$143K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer, Device Experience - HP IQ",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineer--Device-Experience---HP-IQ_UNI4820-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200063843",
+        "key": "1970393557047242",
+        "location": "Redmond, Washington",
+        "posted": "2026-11-30",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-11-30",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557047242",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351437",
+        "key": "351437",
+        "location": "United States",
+        "posted": "2026-11-30",
+        "salary": "$69K\u2013$166K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Advanced Services Engineer (Periop)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351437",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351439",
+        "key": "351439",
+        "location": "United States",
+        "posted": "2026-11-30",
+        "salary": "$69K\u2013$166K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Advanced Services Engineer (Soft Labs Gen Lab, Micro and Blood Bank)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351439",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351438",
+        "key": "351438",
+        "location": "United States",
+        "posted": "2026-11-30",
+        "salary": "$69K\u2013$166K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Advanced Services Engineer (Clairvia)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351438",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350916",
+        "key": "350916",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-11-30",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-11-18",
+        "title": "Senior Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350916",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350921",
+        "key": "350921",
+        "location": "United States; +1 more",
+        "posted": "2026-11-30",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-11-18",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350921",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350922",
+        "key": "350922",
+        "location": "United States; +1 more",
+        "posted": "2026-11-30",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-18",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350922",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350923",
+        "key": "350923",
+        "location": "United States; +1 more",
+        "posted": "2026-11-30",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-18",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350923",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350090",
+        "key": "350090",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-11-30",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-11-10",
+        "title": "Senior Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350090",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
