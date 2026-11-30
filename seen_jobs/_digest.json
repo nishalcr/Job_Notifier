@@ -147,6 +147,38 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10611925",
+        "key": "10611925",
+        "location": "Sunnyvale, California",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Software Dev Engineer II, Contribution and Item Pipelines",
+        "url": "https://www.amazon.jobs/en/jobs/10611925/software-dev-engineer-ii-contribution-and-item-pipelines",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612835",
+        "key": "10612835",
+        "location": "Arlington, Virginia",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Network Development Engineer, AWS ADC Networking",
+        "url": "https://www.amazon.jobs/en/jobs/10612835/network-development-engineer-aws-adc-networking",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
