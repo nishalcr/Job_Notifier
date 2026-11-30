@@ -555,6 +555,38 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10616720",
+        "key": "10616720",
+        "location": "Bellevue, Washington",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Applied Scientist - Agentic AI, Amazon Fulfillment Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10616720/applied-scientist-agentic-ai-amazon-fulfillment-technology",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Pinterest",
+      "job": {
+        "job_id": "8274387",
+        "key": "8274387",
+        "location": "San Francisco, CA, US; +1 more",
+        "posted": "2026-11-30",
+        "salary": "",
+        "source_posted": "2026-11-30",
+        "title": "Staff Software Engineer, Ads Formats",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "pinterest"
     }
   ],
   "last_sent": "2026-11-30"
