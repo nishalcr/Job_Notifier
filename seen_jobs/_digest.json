@@ -258,6 +258,55 @@
         "years": "5+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697177-3337",
+        "key": "200697177-3337",
+        "location": "Seattle",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Machine Learning Engineer - Data & Evaluation Infrastructure",
+        "url": "https://jobs.apple.com/en-us/details/200697177-3337/machine-learning-engineer-data-evaluation-infrastructure?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006442",
+        "key": "R1006442",
+        "location": "3 Locations",
+        "posted": "2026-12-01",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-5_R1006442-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025182",
+        "key": "JR-025182",
+        "location": "7 Locations",
+        "posted": "2026-12-01",
+        "salary": "$156K\u2013$253K",
+        "source_posted": "Posted Today",
+        "title": "Principal Engineer Software, Production Engineering (Chronosphere)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/San-Francisco-United-States-of-America/Principal-Engineer-Software--Production-Engineering--Chronosphere-_JR-025182-1",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-01"
