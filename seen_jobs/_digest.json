@@ -2478,6 +2478,40 @@
         "years": "5+ yrs"
       },
       "slug": "samsung"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We're building out a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners. This team is focused on the hardest",
+        "job_id": "302997",
+        "key": "302997",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - AV labs",
+        "url": "https://jobs.uber.com/en/jobs/302997/",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "103452",
+        "key": "103452",
+        "location": "San Jose, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Principal Software Development Engineer - LLM Inference & Performance",
+        "url": "https://careers.amd.com/careers-home/jobs/103452",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-01"
