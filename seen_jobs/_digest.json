@@ -2974,6 +2974,22 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351244",
+        "key": "351244",
+        "location": "United States",
+        "posted": "2026-12-01",
+        "salary": "$81K\u2013$166K",
+        "source_posted": "2026-11-23",
+        "title": "Platform Software Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351244",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
