@@ -1650,6 +1650,121 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618311",
+        "key": "10618311",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
+        "url": "https://www.amazon.jobs/en/jobs/10618311/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618296",
+        "key": "10618296",
+        "location": "San Luis Obispo, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer II, Amazon Security Data Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10618296/software-development-engineer-ii-amazon-security-data-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team The iOS Foundations and Developer Experience team helps provide the best possible development experience to all of Uber\u2019s iOS engineers by contributing to the architecture, design system, and tooling that is used by these engineers everyday. The team is ma",
+        "job_id": "305380",
+        "key": "305380",
+        "location": "San Francisco, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - iOS Platform",
+        "url": "https://jobs.uber.com/en/jobs/305380/",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75130",
+        "key": "75130",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-01",
+        "salary": "$147K\u2013$193K",
+        "source_posted": "2026-12-01",
+        "title": "Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75130",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0138913",
+        "key": "R0138913",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-01",
+        "salary": "$196K\u2013$292K",
+        "source_posted": "Posted Today",
+        "title": "Sr Staff Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Staff-Software-Engineer_R0138913-1",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0138912",
+        "key": "R0138912",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-01",
+        "salary": "$218K\u2013$324K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Principal-Software-Engineer_R0138912-1",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43923",
+        "key": "790319836457",
+        "location": "Remote, United States",
+        "posted": "2026-12-01",
+        "salary": "$388K\u2013$558K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer 5 - TV Test Infrastructure",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319836457",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-01"
