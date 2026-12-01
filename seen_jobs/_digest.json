@@ -1246,6 +1246,118 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697285-3956",
+        "key": "200697285-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Development Engineer, Vision Products Group",
+        "url": "https://jobs.apple.com/en-us/details/200697285-3956/software-development-engineer-vision-products-group?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697281-0365",
+        "key": "200697281-0365",
+        "location": "Boulder",
+        "posted": "2026-12-01",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Sr. Software Development Engineer, Vision Products Group",
+        "url": "https://jobs.apple.com/en-us/details/200697281-0365/sr-software-development-engineer-vision-products-group?team=SFTWR"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697281-3956",
+        "key": "200697281-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Sr. Software Development Engineer, Vision Products Group",
+        "url": "https://jobs.apple.com/en-us/details/200697281-3956/sr-software-development-engineer-vision-products-group?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618248",
+        "key": "10618248",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist II, Stores Economics and Science (SEAS)",
+        "url": "https://www.amazon.jobs/en/jobs/10618248/applied-scientist-ii-stores-economics-and-science-seas",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618247",
+        "key": "10618247",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist II, Stores Economics and Science (SEAS)",
+        "url": "https://www.amazon.jobs/en/jobs/10618247/applied-scientist-ii-stores-economics-and-science-seas",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8430275",
+        "key": "8430275",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-01",
+        "salary": "$131K\u2013$192K",
+        "source_posted": "2026-12-01",
+        "title": "Operations Research Scientist",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8430275",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "doordash"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "100556",
+        "key": "100556",
+        "location": "San Jose, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Senior Virtual Platform Functional Modeling Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/100556",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-01"
