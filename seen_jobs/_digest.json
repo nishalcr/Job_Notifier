@@ -503,6 +503,55 @@
         "years": "3+ yrs"
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697152-0836",
+        "key": "200697152-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Senior Android Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697152-0836/senior-android-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617916",
+        "key": "10617916",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, EC2 UltraServer Availability",
+        "url": "https://www.amazon.jobs/en/jobs/10617916/software-development-engineer-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617914",
+        "key": "10617914",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, EC2 UltraServer Availability",
+        "url": "https://www.amazon.jobs/en/jobs/10617914/software-development-engineer-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-01"
