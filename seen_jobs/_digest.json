@@ -1829,6 +1829,86 @@
         "years": "3+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618351",
+        "key": "10618351",
+        "location": "Portland, Oregon",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Dev Engineer, AWS Resilience Hub",
+        "url": "https://www.amazon.jobs/en/jobs/10618351/software-dev-engineer-aws-resilience-hub",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618353",
+        "key": "10618353",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Data Scientist II, Selection Growth Science",
+        "url": "https://www.amazon.jobs/en/jobs/10618353/data-scientist-ii-selection-growth-science",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2030136",
+        "key": "2030136",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-01",
+        "salary": "$166K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Leader, Milpitas, CA, Hybrid",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader--Milpitas--CA--Hybrid_2030136-1",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813304",
+        "key": "210813304",
+        "location": "Columbus, OH, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Mainframe Lead Infrastructure Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813304",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006547",
+        "key": "R1006547",
+        "location": "6 Locations",
+        "posted": "2026-12-01",
+        "salary": "$179K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-Stack Engineer 4 (Cloud Operations Resilience Engineering)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Cloud-Operations-Resilience-Engineering-_R1006547-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-01"
