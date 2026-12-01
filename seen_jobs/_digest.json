@@ -3056,6 +3056,42 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "115207809007526598",
+        "key": "115207809007526598",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Machine Learning",
+        "title": "Senior ASIC Design Verification Engineer, Machine Learning",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/115207809007526598",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "127023710715421382",
+        "key": "127023710715421382",
+        "location": "Seattle, WA, USA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud Compute Infrastructure",
+        "title": "Staff Software Engineer, Google Cloud Compute Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/127023710715421382",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-11-30"
