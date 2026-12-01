@@ -3022,6 +3022,23 @@
         "years": "4+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR42842",
+        "key": "790318708699",
+        "location": "Remote, United States",
+        "posted": "2026-12-01",
+        "salary": "$500K\u2013$860K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "AI Software Engineer 5",
+        "url": "https://explore.jobs.netflix.net/careers/job/790318708699",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-11-30"
