@@ -2610,6 +2610,72 @@
         "years": "3+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618475",
+        "key": "10618475",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Quality Assurance Engineer, Summer US 2027",
+        "url": "https://www.amazon.jobs/en/jobs/10618475/quality-assurance-engineer-summer-us-2027",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26011685",
+        "key": "26011685",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Senior Software Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011685",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068659",
+        "key": "1970393557079289",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Principal AI Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079289",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068658",
+        "key": "1970393557079292",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Senior AI Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079292",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-01"
