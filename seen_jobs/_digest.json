@@ -2958,6 +2958,22 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617447",
+        "key": "10617447",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Sr. Software Dev Engineer, AWS Billing",
+        "url": "https://www.amazon.jobs/en/jobs/10617447/sr-software-dev-engineer-aws-billing",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
