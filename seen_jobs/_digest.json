@@ -702,6 +702,38 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030904",
+        "key": "JR2030904",
+        "location": "4 Locations",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior AI Infrastructure Software Engineer - DGX Cloud",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-AI-Infrastructure-Software-Engineer---DGX-Cloud_JR2030904-1",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2024190",
+        "key": "JR2024190",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior SAP SD Business Analyst",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-SAP-SD-Business-Analyst_JR2024190-1",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-01"
