@@ -2764,6 +2764,38 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617404",
+        "key": "10617404",
+        "location": "Springdale, Ohio",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "System Development Engineer II, Robotics Integration and Optimization Services",
+        "url": "https://www.amazon.jobs/en/jobs/10617404/system-development-engineer-ii-robotics-integration-and-optimization-services",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351942",
+        "key": "351942",
+        "location": "United States",
+        "posted": "2026-12-01",
+        "salary": "$71K\u2013$166K",
+        "source_posted": "2026-11-30",
+        "title": "Oracle Health Federal Testing Integration Architect",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351942",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
