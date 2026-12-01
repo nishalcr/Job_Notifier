@@ -2926,6 +2926,38 @@
         "years": "7+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617444",
+        "key": "10617444",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer II, AWS Invoicing",
+        "url": "https://www.amazon.jobs/en/jobs/10617444/software-development-engineer-ii-aws-invoicing",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617439",
+        "key": "10617439",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Research Scientist, Special Projects",
+        "url": "https://www.amazon.jobs/en/jobs/10617439/research-scientist-special-projects",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
