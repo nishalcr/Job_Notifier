@@ -1,5 +1,86 @@
 {
   "issues": [],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617773",
+        "key": "10617773",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, Amazon Leo for Government",
+        "url": "https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351321",
+        "key": "351321",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Software Engineer, Platform",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351321",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351320",
+        "key": "351320",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351320",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351323",
+        "key": "351323",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351323",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351318",
+        "key": "351318",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Software Engineer, Platform",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351318",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    }
+  ],
   "last_sent": "2026-12-01"
 }
