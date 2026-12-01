@@ -1064,6 +1064,72 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618143",
+        "key": "10618143",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist II, Selection Growth Science",
+        "url": "https://www.amazon.jobs/en/jobs/10618143/applied-scientist-ii-selection-growth-science",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1106366",
+        "key": "R1106366",
+        "location": "CT - Hartford",
+        "posted": "2026-12-01",
+        "salary": "$130K\u2013$261K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Staff-Software-Engineer_R1106366",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "102499310016307910",
+        "key": "102499310016307910",
+        "location": "Sunnyvale, CA, USA; +1 more",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI / Google Workspace",
+        "title": "Software Engineer III, AI/ML GenAI, Google Workspace",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/102499310016307910",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812245",
+        "key": "210812245",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Lead Software Engineer \u2013 Python / AWS / React",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812245",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-01"
