@@ -785,6 +785,153 @@
         "years": "8+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200694580-0836",
+        "key": "200694580-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Xcode Source Editor Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200694580-0836/xcode-source-editor-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695012-2459",
+        "key": "200695012-2459",
+        "location": "New York City",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Senior System Security Software Engineer, Platform Attestation",
+        "url": "https://jobs.apple.com/en-us/details/200695012-2459/senior-system-security-software-engineer-platform-attestation?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695012-3337",
+        "key": "200695012-3337",
+        "location": "Seattle",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Senior System Security Software Engineer, Platform Attestation",
+        "url": "https://jobs.apple.com/en-us/details/200695012-3337/senior-system-security-software-engineer-platform-attestation?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617989",
+        "key": "10617989",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Dev Engineer II, Prime Air",
+        "url": "https://www.amazon.jobs/en/jobs/10617989/software-dev-engineer-ii-prime-air",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809157",
+        "key": "210809157",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-01",
+        "salary": "$100K\u2013$125K",
+        "source_posted": "2026-12-01",
+        "title": "Software Engineer II \u2013 Java/Spring, React",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809157",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809855",
+        "key": "210809855",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Infrastructure Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809855",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809977",
+        "key": "210809977",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Lead Software Engineer - Swift / iOS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809977",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811378",
+        "key": "210811378",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Lead Software Engineer - Agentic AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811378",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812385",
+        "key": "210812385",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-01",
+        "salary": "$223K\u2013$325K",
+        "source_posted": "2026-12-01",
+        "title": "Internal Audit - Chief Data Analytics Office, Tech Audit Lead",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812385",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-01"
