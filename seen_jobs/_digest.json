@@ -2908,6 +2908,24 @@
         "years": "10+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We are building a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners, focused on unlocking real world, long t",
+        "job_id": "305676",
+        "key": "305676",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Engineer",
+        "title": "Senior Embedded Engineer - Build, CI/CD and Release",
+        "url": "https://jobs.uber.com/en/jobs/305676/",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-11-30"
