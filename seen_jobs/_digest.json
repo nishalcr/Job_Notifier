@@ -307,6 +307,54 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351932",
+        "key": "351932",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351932",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352220",
+        "key": "352220",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352220",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352228",
+        "key": "352228",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352228",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-01"
