@@ -2518,6 +2518,39 @@
         "years": ""
       },
       "slug": "stripe"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "147373",
+        "key": "147373",
+        "location": "Chantilly, US",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "AI Mission Integration Engineer (TS/SCI FSP)",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=147373",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5283503007",
+        "key": "5283503007",
+        "location": "USA - Update Location",
+        "posted": "2026-12-01",
+        "salary": "$180K\u2013$225K",
+        "source_posted": "2026-11-30",
+        "title": "Sr. Staff Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283503007",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-11-30"
