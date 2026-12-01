@@ -2876,6 +2876,22 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5298629007",
+        "key": "5298629007",
+        "location": "Remote - USA; +1 more",
+        "posted": "2026-12-01",
+        "salary": "$164K\u2013$205K",
+        "source_posted": "2026-11-30",
+        "title": "Staff DevOps Engineer - Platform Engineering (AI Security)",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298629007",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-11-30"
