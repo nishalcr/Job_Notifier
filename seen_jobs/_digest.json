@@ -2632,6 +2632,39 @@
         "years": "10+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200696261-0836",
+        "key": "200696261-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Core Services Media API Engineer - Apple Services Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200696261-0836/core-services-media-api-engineer-apple-services-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030916",
+        "key": "JR2030916",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Research Scientist, Multimodal Foundation Models and Robotics",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Research-Scientist--Multimodal-Foundation-Models-and-Robotics_JR2030916",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-11-30"
