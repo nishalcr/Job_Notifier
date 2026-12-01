@@ -1942,6 +1942,54 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618371",
+        "key": "10618371",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Senior Forward Deployed Engineer, AWS Forward Deployed Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10618371/senior-forward-deployed-engineer-aws-forward-deployed-engineering",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10610405",
+        "key": "10610405",
+        "location": "New York, New York",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Front End Engineer, Demand Tech Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10610405/front-end-engineer-demand-tech-experience",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75137",
+        "key": "75137",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-01",
+        "salary": "$147K\u2013$193K",
+        "source_posted": "2026-12-01",
+        "title": "Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75137",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-01"
