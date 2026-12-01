@@ -2551,6 +2551,39 @@
         "years": "7+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697158-0836",
+        "key": "200697158-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Accessibility Software Quality Engineer - Physical & Motor Tools and Framework",
+        "url": "https://jobs.apple.com/en-us/details/200697158-0836/accessibility-software-quality-engineer-physical-motor-tools-and-framework?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617278",
+        "key": "10617278",
+        "location": "Palo Alto, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "November 30, 2026",
+        "title": "Senior Applied Scientist, Sponsored Products and Brands Off-Search",
+        "url": "https://www.amazon.jobs/en/jobs/10617278/senior-applied-scientist-sponsored-products-and-brands-off-search",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-11-30"
