@@ -2446,6 +2446,38 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618441",
+        "key": "10618441",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, Store Metrics",
+        "url": "https://www.amazon.jobs/en/jobs/10618441/software-development-engineer-store-metrics",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122626",
+        "key": "R122626",
+        "location": "3900 N Capital of Texas Hwy, Austin, TX, USA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Physical Design Feasibility Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Physical-Design-Feasibility-Engineer_R122626",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "samsung"
     }
   ],
   "last_sent": "2026-12-01"
