@@ -487,6 +487,22 @@
         "years": "4+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR355528",
+        "key": "JR355528",
+        "location": "Washington - Bellevue",
+        "posted": "2026-12-01",
+        "salary": "$117K\u2013$177K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering MTS- Public Cloud",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-01"
