@@ -2072,6 +2072,68 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1014305",
+        "key": "R1014305",
+        "location": "TX - Work from home",
+        "posted": "2026-12-01",
+        "salary": "$118K\u2013$237K",
+        "source_posted": "Posted Today",
+        "title": "Staff Cloud Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Work-from-home/Staff-Cloud-Engineer_R1014305",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139176",
+        "key": "R0139176",
+        "location": "3 Locations",
+        "posted": "2026-12-01",
+        "salary": "$124K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Data-Scientist_R0139176",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8614587002",
+        "key": "8614587002",
+        "location": "United States",
+        "posted": "2026-12-01",
+        "source_posted": "2026-12-01",
+        "title": "Sr. Staff Product Security Engineer",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+        "key": "d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-01",
+        "salary": "$200K\u2013$288K",
+        "source_posted": "2026-12-01",
+        "team": "Engineering",
+        "title": "Senior Software Engineer- Openflow",
+        "url": "https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-01"
