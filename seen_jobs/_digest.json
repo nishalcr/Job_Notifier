@@ -1521,6 +1521,70 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618287",
+        "key": "10618287",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Salesforce Engineer, Global CorpFPA Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10618287/salesforce-engineer-global-corpfpa-technology",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10608838",
+        "key": "10608838",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, Leo Commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10608838/software-development-engineer-leo-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1109548",
+        "key": "R1109548",
+        "location": "49 Locations",
+        "posted": "2026-12-01",
+        "salary": "$107K\u2013$284K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Development Engineer \u2013 Android",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Staff-Software-Development-Engineer---Android_R1109548",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2021231",
+        "key": "JR2021231",
+        "location": "5 Locations",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Applied AI Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Applied-AI-Engineer_JR2021231-1",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-01"
