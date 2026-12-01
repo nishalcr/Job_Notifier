@@ -437,6 +437,56 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617896",
+        "key": "10617896",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer, EC2 UltraServer Availability",
+        "url": "https://www.amazon.jobs/en/jobs/10617896/software-development-engineer-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Global Business Strategy and Operations (GBS&O) team is responsible for providing insightful review, perspective and direction on the strategy and operating performance of Google\u2019s Global Business Organization (GBO). GBO comprises all the sales, services, product commercializ",
+        "job_id": "125739137536795334",
+        "key": "125739137536795334",
+        "location": "New York, NY, USA; +5 more",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Global Business Strategy and Operations",
+        "title": "Privacy Engineer III, Global Business Strategy and Operations",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/125739137536795334",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75115",
+        "key": "75115",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-01",
+        "salary": "$132K\u2013$187K",
+        "source_posted": "2026-12-01",
+        "title": "Data Scientist",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75115",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-01"
