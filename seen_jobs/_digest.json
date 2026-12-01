@@ -355,6 +355,40 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697073-0836",
+        "key": "200697073-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer - Darwin Server, Core OS",
+        "url": "https://jobs.apple.com/en-us/details/200697073-0836/software-engineer-darwin-server-core-os?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697094-3543",
+        "key": "200697094-3543",
+        "location": "San Diego",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Systems Software Engineer - Power Triage",
+        "url": "https://jobs.apple.com/en-us/details/200697094-3543/systems-software-engineer-power-triage?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-01"
