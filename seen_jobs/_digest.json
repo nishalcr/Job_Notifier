@@ -2860,6 +2860,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006640",
+        "key": "R1006640",
+        "location": "2 Locations",
+        "posted": "2026-12-01",
+        "salary": "$136K\u2013$169K",
+        "source_posted": "Posted Today",
+        "title": "Senior Associate, Data Scientist - Applied AI",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate--Data-Scientist---Applied-AI_R1006640-1",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-11-30"
