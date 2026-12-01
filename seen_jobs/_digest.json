@@ -1455,6 +1455,72 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1591600992721860",
+        "key": "1591600992721860",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / New York, NY",
+        "title": "Data Analyst",
+        "url": "https://www.metacareers.com/profile/job_details/1591600992721860",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210807241",
+        "key": "210807241",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Lead Software Engineer - Fullstack Lead",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807241",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75126",
+        "key": "75126",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Senior Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75126",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "340267",
+        "key": "340267",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340267",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-01"
