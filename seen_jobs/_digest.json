@@ -3317,6 +3317,40 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "76508504403124934",
+        "key": "76508504403124934",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Overview and AI Mode Quality",
+        "title": "Staff Software Engineer, AI Overview and AI Mode Quality",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/76508504403124934",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210807324",
+        "key": "210807324",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Lead Software Engineer- Oracle PL/SQL",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807324",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-30"
