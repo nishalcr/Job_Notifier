@@ -2576,6 +2576,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680232-0157",
+        "key": "200680232-0157",
+        "location": "Austin",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer, Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200680232-0157/software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680232-0836",
+        "key": "200680232-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer, Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200680232-0836/software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-01"
