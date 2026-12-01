@@ -734,6 +734,57 @@
         "years": "8+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1110584",
+        "key": "R1110584",
+        "location": "151 Farmington Avenue, Hartford, Connecticut,United States",
+        "posted": "2026-12-01",
+        "salary": "$79K\u2013$159K",
+        "source_posted": "",
+        "team": "Data and Analytics",
+        "title": "Data Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1110584/Data-Engineer",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122618",
+        "key": "R122618",
+        "location": "6625 Excellence Way, Plano, TX, USA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Quality Assurance Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Quality-Assurance-Engineer_R122618",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104043748128",
+        "key": "104043748128",
+        "location": "Mountain View, California",
+        "posted": "2026-12-01",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer - SBG AI PD Team",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer-sbg-ai-pd-team/27595/104043748128",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-01"
