@@ -44,6 +44,31 @@
       "at": "Dec 01 04:31 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 04:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 04:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 04:41 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 04:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 04:41 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2722,6 +2747,70 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618478",
+        "key": "10618478",
+        "location": "San Francisco, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Member of Technical Staff, Frontier AI & Robotics (FAR)",
+        "url": "https://www.amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618479",
+        "key": "10618479",
+        "location": "San Francisco, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Member of Technical Staff, Frontier AI & Robotics (FAR)",
+        "url": "https://www.amazon.jobs/en/jobs/10618479/member-of-technical-staff-frontier-ai-robotics-far",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813115",
+        "key": "210813115",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Software Engineer II - Python",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813115",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74521",
+        "key": "74521",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-01",
+        "salary": "$68K\u2013$251K",
+        "source_posted": "2026-12-01",
+        "title": "Analytics Scientist",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74521",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-01"
