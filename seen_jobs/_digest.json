@@ -2278,6 +2278,22 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618424",
+        "key": "10618424",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "System Development Engineer, DBS",
+        "url": "https://www.amazon.jobs/en/jobs/10618424/system-development-engineer-dbs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-01"
