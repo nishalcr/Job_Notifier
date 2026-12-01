@@ -2560,6 +2560,22 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612274",
+        "key": "10612274",
+        "location": "Santa Monica, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "November 23, 2026",
+        "title": "Software Development Engineer, IMDb Discovery Services",
+        "url": "https://www.amazon.jobs/en/jobs/10612274/software-development-engineer-imdb-discovery-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-01"
