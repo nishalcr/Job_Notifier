@@ -2346,6 +2346,106 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695577-0157",
+        "key": "200695577-0157",
+        "location": "Austin",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200695577-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695577-0953",
+        "key": "200695577-0953",
+        "location": "Denver",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200695577-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695577-0776",
+        "key": "200695577-0776",
+        "location": "Elk Grove",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200695577-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695577-3337",
+        "key": "200695577-3337",
+        "location": "Seattle",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200695577-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210781137",
+        "key": "210781137",
+        "location": "Columbus, OH, United States; +2 more",
+        "posted": "2026-12-01",
+        "salary": "$124K\u2013$170K",
+        "source_posted": "2026-12-01",
+        "title": "Data Scientist, Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781137",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352361",
+        "key": "352361",
+        "location": "United States",
+        "posted": "2026-12-01",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Network Development Engineer (US Citizenship Required)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352361",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-01"
