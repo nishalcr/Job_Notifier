@@ -176,6 +176,40 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10609943",
+        "key": "10609943",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Sr. Software Engineer- AI/ML, AWS Neuron Distributed Training",
+        "url": "https://www.amazon.jobs/en/jobs/10609943/sr-software-engineer-ai-ml-aws-neuron-distributed-training",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1102464902292466",
+        "key": "1102464902292466",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA",
+        "title": "Software Engineer, LLVM Compiler",
+        "url": "https://www.metacareers.com/profile/job_details/1102464902292466",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-01"
