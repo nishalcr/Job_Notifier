@@ -3489,6 +3489,22 @@
         "years": "5+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810760",
+        "key": "210810760",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-01",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-01",
+        "title": "Software Engineer III-Full Stack Java Trading Platform",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810760",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-30"
