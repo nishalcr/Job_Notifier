@@ -210,6 +210,38 @@
         "years": "5+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2019652",
+        "key": "JR2019652",
+        "location": "3 Locations",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Full-stack Software Engineer \u2013 Verification Data and Visualization Platform",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Full-stack-Software-Engineer---Verification-Data-and-Visualization-Platform_JR2019652",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006485",
+        "key": "R1006485",
+        "location": "McLean, VA",
+        "posted": "2026-12-01",
+        "salary": "$197K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-01"
