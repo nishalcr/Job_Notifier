@@ -2512,6 +2512,54 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618446",
+        "key": "10618446",
+        "location": "New York, New York",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist II, Sponsored Products and Brands",
+        "url": "https://www.amazon.jobs/en/jobs/10618446/applied-scientist-ii-sponsored-products-and-brands",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2028119",
+        "key": "2028119",
+        "location": "2 Locations",
+        "posted": "2026-12-01",
+        "salary": "$138K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Platform Software Engineer \u2013 AI/ML & GPU Infrastructure",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Platform-Software-Engineer---AI-ML---GPU-Infrastructure_2028119",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "101242",
+        "key": "101242",
+        "location": "Austin, Texas",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Staff Business Intelligence Analyst",
+        "url": "https://careers.amd.com/careers-home/jobs/101242",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-01"
