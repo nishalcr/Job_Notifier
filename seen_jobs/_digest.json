@@ -3521,6 +3521,22 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810347",
+        "key": "210810347",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-01",
+        "salary": "$193K\u2013$215K",
+        "source_posted": "2026-12-01",
+        "title": "Software Engineer [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810347",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-11-30"
