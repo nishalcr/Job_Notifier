@@ -3092,6 +3092,73 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695320-0836",
+        "key": "200695320-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Senior ML Engineer - Multi-Modal Agentic Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200695320-0836/senior-ml-engineer-multi-modal-agentic-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695320-3337",
+        "key": "200695320-3337",
+        "location": "Seattle",
+        "posted": "2026-12-01",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Senior ML Engineer - Multi-Modal Agentic Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200695320-3337/senior-ml-engineer-multi-modal-agentic-engineering?team=SFTWR"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's leadership team hand-picks thorny business challenges, and members of BizOps work in small teams to find solutions. As part of this team you fully immerse yourself in data collection, draw insight from analysis, and then zoom out to develop compelling, synthesized recomm",
+        "job_id": "95075751102948038",
+        "key": "95075751102948038",
+        "location": "Sunnyvale, CA, USA; +1 more",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Google Cloud",
+        "title": "Senior Business Data Scientist, AI/ML, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/95075751102948038",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert",
+        "job_id": "98831682823430854",
+        "key": "98831682823430854",
+        "location": "Seattle, WA, USA; +4 more",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Global Patents",
+        "title": "Staff Data Scientist, Global Patents",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/98831682823430854",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-11-30"
