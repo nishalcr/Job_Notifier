@@ -2584,6 +2584,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75072",
+        "key": "75072",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-01",
+        "salary": "$150K\u2013$284K",
+        "source_posted": "2026-12-01",
+        "title": "Staff Systems Engineer, IVI Software",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75072",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104014643152",
+        "key": "104014643152",
+        "location": "Mountain View, California",
+        "posted": "2026-12-01",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104014643152",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104014643088",
+        "key": "104014643088",
+        "location": "Mountain View, California",
+        "posted": "2026-12-01",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104014643088",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-11-30"
