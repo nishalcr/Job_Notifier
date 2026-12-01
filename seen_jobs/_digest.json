@@ -1585,6 +1585,71 @@
         "years": "5+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200691725-0157",
+        "key": "200691725-0157",
+        "location": "Austin",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Sr. Software Engineer, Enterprise Technology Services",
+        "url": "https://jobs.apple.com/en-us/details/200691725-0157/sr-software-engineer-enterprise-technology-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10604768",
+        "key": "10604768",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "November 13, 2026",
+        "title": "Network Development Engineer, Network - Core",
+        "url": "https://www.amazon.jobs/en/jobs/10604768/network-development-engineer-network-core",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006759",
+        "key": "R1006759",
+        "location": "McLean, VA",
+        "posted": "2026-12-01",
+        "salary": "$162K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Principal Quantitative Modeler",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Quantitative-Modeler_R1006759-1",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352062",
+        "key": "352062",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-01",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352062",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-01"
