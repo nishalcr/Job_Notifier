@@ -1990,6 +1990,88 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618399",
+        "key": "10618399",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Front-End Engineer, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10618399/front-end-engineer-amazon-leo",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618402",
+        "key": "10618402",
+        "location": "Cupertino, California",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer \u2013 AI/ML Networking Disaggregated Inference, Annapurna Labs, Annapurna Labs",
+        "url": "https://www.amazon.jobs/en/jobs/10618402/software-development-engineer-ai-ml-networking-disaggregated-inference-annapurna-labs-annapurna-labs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1087812",
+        "key": "R1087812",
+        "location": "11 Locations",
+        "posted": "2026-12-01",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Architect",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Principal-Architect_R1087812",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "975218902108371",
+        "key": "975218902108371",
+        "location": "Los Angeles, CA",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Seattle, WA",
+        "title": "Business Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/975218902108371",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139213",
+        "key": "R0139213",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-01",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139213",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-01"
