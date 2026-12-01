@@ -552,6 +552,140 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697235-3956",
+        "key": "200697235-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Wireless System Engineer (Ranging and Sensing)",
+        "url": "https://jobs.apple.com/en-us/details/200697235-3956/wireless-system-engineer-ranging-and-sensing?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617923",
+        "key": "10617923",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist, Shopping Convo Foundations - Pre-purchases Science, Shopping Convo Foundations - Pre-purchases Science",
+        "url": "https://www.amazon.jobs/en/jobs/10617923/applied-scientist-shopping-convo-foundations-pre-purchases-science-shopping-convo-foundations-pre-purchases-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617925",
+        "key": "10617925",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Sr Software Engineer - Test, Alexa Shopping, Core",
+        "url": "https://www.amazon.jobs/en/jobs/10617925/sr-software-engineer-test-alexa-shopping-core",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "132718",
+        "key": "132718",
+        "location": "Multiple Cities",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent - Senior Software Engineer - Kafka",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=132718",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "133661",
+        "key": "133661",
+        "location": "Multiple Cities",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent - Staff Software Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=133661",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067405",
+        "key": "1970393557073474",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073474",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068483",
+        "key": "1970393557078479",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Senior Security Engineer - Detection Engineering",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078479",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068606",
+        "key": "1970393557078681",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Principal Security Engineer - Detection Engineering",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078681",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-01"
