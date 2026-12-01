@@ -932,6 +932,56 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210807576",
+        "key": "210807576",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "title": "Lead Software Engineer Java Spring and AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807576",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200060717",
+        "key": "1970393557026909",
+        "location": "Multiple Locations",
+        "posted": "2026-12-01",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Azure Core",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557026909",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068641",
+        "key": "1970393557079163",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-01",
+        "team": "Applied Sciences",
+        "title": "Principal Applied Scientist - Frontier Tuning",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079163",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-01"
