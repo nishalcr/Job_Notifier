@@ -2796,6 +2796,70 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617407",
+        "key": "10617407",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist - Computational Modeling, OMHS SCS",
+        "url": "https://www.amazon.jobs/en/jobs/10617407/applied-scientist-computational-modeling-omhs-scs",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617408",
+        "key": "10617408",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Applied Scientist - Computational Modeling, OMHS SCS",
+        "url": "https://www.amazon.jobs/en/jobs/10617408/applied-scientist-computational-modeling-omhs-scs",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351440",
+        "key": "351440",
+        "location": "United States",
+        "posted": "2026-12-01",
+        "salary": "$69K\u2013$166K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Advanced Services Engineer (Soft Labs, MDIs, RALS)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351440",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350160",
+        "key": "350160",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-11-10",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350160",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
