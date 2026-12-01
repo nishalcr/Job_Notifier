@@ -1148,6 +1148,88 @@
         "years": "2+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2030431",
+        "key": "2030431",
+        "location": "3 Locations",
+        "posted": "2026-12-01",
+        "salary": "$198K\u2013$323K",
+        "source_posted": "Posted Today",
+        "title": "AI Researcher",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Francisco-California-US/AI-Researcher_2030431",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301210",
+        "key": "301210",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-01",
+        "salary": "$200K\u2013$275K",
+        "source_posted": "2026-12-01",
+        "title": "Validation Senior Principal Software Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301210",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74678",
+        "key": "74678",
+        "location": "United States",
+        "posted": "2026-12-01",
+        "salary": "$100K\u2013$193K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Network Infrastructure Operations & Security Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74678",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Spotify",
+      "job": {
+        "job_id": "b6214bce-71f6-4368-b4eb-055ff3742e86",
+        "key": "b6214bce-71f6-4368-b4eb-055ff3742e86",
+        "location": "New York, NY",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Platform",
+        "title": "Security Engineer - Incident Management",
+        "url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "spotify"
+    },
+    {
+      "company": "Atlassian",
+      "job": {
+        "job_id": "27536",
+        "key": "27536",
+        "location": "San Francisco, United States",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Infrastructure Engineer, DX",
+        "url": "https://careers-americas.icims.com/jobs/27536/infrastructure-engineer%2c-dx/job",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "atlassian"
     }
   ],
   "last_sent": "2026-12-01"
