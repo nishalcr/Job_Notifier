@@ -80,6 +80,54 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74498",
+        "key": "74498",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-01",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-01",
+        "title": "High Voltage Application D&R Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74498",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006551",
+        "key": "R1006551",
+        "location": "3 Locations",
+        "posted": "2026-12-01",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-Stack Engineer 4 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Java--Python--SRE--AWS--AI---Cloud-Operations-Resilience-Engineering-_R1006551-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352190",
+        "key": "352190",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352190",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-01"
