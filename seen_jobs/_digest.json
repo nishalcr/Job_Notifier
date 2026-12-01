@@ -3039,6 +3039,23 @@
         "years": "7+ yrs"
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697191-0836",
+        "key": "200697191-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "2026-12-01",
+        "team": "Software and Services",
+        "title": "Simulation Synthetic Data Engineer - Special Projects",
+        "url": "https://jobs.apple.com/en-us/details/200697191-0836/simulation-synthetic-data-engineer-special-projects?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-11-30"
