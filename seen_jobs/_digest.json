@@ -3231,6 +3231,38 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351189",
+        "key": "351189",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-01",
+        "salary": "$135K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351189",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350172",
+        "key": "350172",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-01",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-11-10",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350172",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-11-30"
