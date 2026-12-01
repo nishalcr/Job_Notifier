@@ -2811,6 +2811,23 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200046780",
+        "key": "1970393556955752",
+        "location": "Multiple Locations; +2 more",
+        "posted": "2026-12-01",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-01",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer - AI Frameworks",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556955752",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-01"
