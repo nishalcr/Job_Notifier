@@ -2714,6 +2714,40 @@
         "years": "6+ yrs"
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR42837",
+        "key": "790318707028",
+        "location": "Remote, United States",
+        "posted": "2026-12-01",
+        "salary": "$500K\u2013$860K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "AI Research Scientist 5 - AI for Member Systems (AIMS)",
+        "url": "https://explore.jobs.netflix.net/careers/job/790318707028",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR42836",
+        "key": "790318706848",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-01",
+        "salary": "$310K\u2013$625K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "AI Research Engineer 4 - AI for Member Systems (AIMS)",
+        "url": "https://explore.jobs.netflix.net/careers/job/790318706848",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-11-30"
