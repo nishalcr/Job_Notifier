@@ -1909,6 +1909,39 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030953",
+        "key": "JR2030953",
+        "location": "6 Locations",
+        "posted": "2026-12-01",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Deep Learning Software Engineer, Inference",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Deep-Learning-Software-Engineer--Inference_JR2030953",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068518",
+        "key": "1970393557078554",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-01",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-01",
+        "team": "Data Science",
+        "title": "Senior Data Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078554",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-01"
