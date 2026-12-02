@@ -359,6 +359,16 @@
       "at": "Dec 02 12:21 PM",
       "company": "Salesforce",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 12:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 12:32 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1525,6 +1535,58 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1419173033108804",
+        "key": "1419173033108804",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Research / Engineering / Artificial Intelligence",
+        "title": "Research Engineer, Pre-training Data - MSL FAIR",
+        "url": "https://www.metacareers.com/profile/job_details/1419173033108804",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43941",
+        "key": "790319856035",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-02",
+        "salary": "$388K\u2013$619K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer 5 - Ads Signals & Targeting",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319856035",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200056385",
+        "key": "1970393557000673",
+        "location": "Multiple Locations",
+        "posted": "2026-12-02",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Azure Storage",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557000673",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
