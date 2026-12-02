@@ -174,6 +174,16 @@
       "at": "Dec 02 10:01 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:13 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:13 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -665,6 +675,23 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068219",
+        "key": "1970393557076226",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-02",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-02",
+        "team": "Penetration Testing",
+        "title": "Senior Security Engineer - Penetration Tester - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076226",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
