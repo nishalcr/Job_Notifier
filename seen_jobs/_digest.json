@@ -499,6 +499,16 @@
       "at": "Dec 01 09:52 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 10:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 10:01 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
