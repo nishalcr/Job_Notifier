@@ -579,6 +579,31 @@
       "at": "Dec 02 03:11 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 03:22 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:22 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 03:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2788,6 +2813,22 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173589",
+        "key": "R173589",
+        "location": "San Jose",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "2027 University Graduate - Research Scientist/Engineer",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-02"
