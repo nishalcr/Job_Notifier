@@ -874,6 +874,21 @@
       "at": "Dec 02 02:31 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:41 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:41 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4480,6 +4495,54 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0288575",
+        "key": "JR0288575",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Yesterday",
+        "title": "Senior Computational Lithography Engineer-SMO",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Computational-Lithography-Engineer-SMO_JR0288575",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0288563",
+        "key": "JR0288563",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Yesterday",
+        "title": "Senior Computational Lithography Engineer \u2013 Stochastic",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Computational-Lithography-Engineer---Stochastic_JR0288563",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289035",
+        "key": "JR0289035",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Yesterday",
+        "title": "Senior RET Software Research Engineer/Scientist",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-RET-Software-Research-Engineer-Scientist_JR0289035",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-01"
