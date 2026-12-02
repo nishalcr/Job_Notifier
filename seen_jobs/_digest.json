@@ -219,6 +219,36 @@
       "at": "Dec 02 10:41 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:51 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:51 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:51 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:51 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -858,6 +888,39 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619114",
+        "key": "10619114",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer, Vendor Funding Applications,  Vendor Funding",
+        "url": "https://www.amazon.jobs/en/jobs/10619114/software-development-engineer-vendor-funding-applications-vendor-funding",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "147513",
+        "key": "147513",
+        "location": "Multiple Cities",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent - Staff Software Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=147513",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-02"
