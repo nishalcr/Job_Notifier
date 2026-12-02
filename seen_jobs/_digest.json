@@ -164,6 +164,16 @@
       "at": "Dec 02 09:51 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:01 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:01 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -639,6 +649,22 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813440",
+        "key": "210813440",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-02",
+        "salary": "$171K\u2013$260K",
+        "source_posted": "2026-12-02",
+        "title": "Applied Artificial Intelligence/ Machine Learning - Sr Assoc",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813440",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-02"
