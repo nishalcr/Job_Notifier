@@ -249,6 +249,26 @@
       "at": "Dec 02 10:51 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:01 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:02 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:02 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -921,6 +941,39 @@
         "years": "8+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210802085",
+        "key": "210802085",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-02",
+        "salary": "$81K\u2013$125K",
+        "source_posted": "2026-12-02",
+        "title": "Analytics Solutions Associate - Commercial Bank Analytics & Reporting team",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802085",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069501",
+        "key": "1970393557113257",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
