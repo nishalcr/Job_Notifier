@@ -499,6 +499,31 @@
       "at": "Dec 02 02:21 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:32 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:32 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2577,6 +2602,55 @@
         "years": ""
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069224",
+        "key": "1970393557109136",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Software Engineer II, App Service Environment - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109136",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025381",
+        "key": "JR-025381",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-02",
+        "salary": "$152K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Site-Reliability-Engineer_JR-025381",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173575",
+        "key": "R173575",
+        "location": "San Jose",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "2027 University Graduate - Machine Learning Engineer",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-02"
