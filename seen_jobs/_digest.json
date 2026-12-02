@@ -1044,6 +1044,16 @@
       "at": "Dec 02 05:06 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:13 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 05:13 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4797,6 +4807,42 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "132598303387722438",
+        "key": "132598303387722438",
+        "location": "San Jose, CA, USA; +1 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI interactions for Android / XR",
+        "title": "Senior Software Engineer, AI interactions for Android, XR",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/132598303387722438",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "133183243573699270",
+        "key": "133183243573699270",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Cloud Spanner Enterprise Team",
+        "title": "Staff Software Engineer, Cloud Spanner Enterprise Team",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/133183243573699270",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-01"
