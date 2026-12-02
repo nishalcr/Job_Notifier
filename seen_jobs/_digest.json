@@ -899,6 +899,26 @@
       "at": "Dec 02 03:12 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:21 AM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:21 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:21 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 03:21 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
