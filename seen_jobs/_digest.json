@@ -2366,6 +2366,38 @@
         "years": "7+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139502",
+        "key": "R0139502",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139502",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139501",
+        "key": "R0139501",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$175K\u2013$244K",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139501",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-02"
