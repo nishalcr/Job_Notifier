@@ -674,6 +674,11 @@
       "at": "Dec 01 11:55 PM",
       "company": "Dell",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 503"
+    },
+    {
+      "at": "Dec 02 12:06 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
