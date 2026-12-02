@@ -64,6 +64,16 @@
       "at": "Dec 02 08:52 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 09:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:01 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -213,6 +223,22 @@
         "years": "1+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006754",
+        "key": "R1006754",
+        "location": "2 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Java, Python, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006754-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-02"
