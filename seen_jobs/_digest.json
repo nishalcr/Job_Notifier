@@ -119,6 +119,11 @@
       "at": "Dec 02 09:12 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 09:24 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -334,6 +339,104 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1499910615329016",
+        "key": "1499910615329016",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics / Data Science / Data Center Strategy",
+        "title": "Data Scientist, Infrastructure Finance",
+        "url": "https://www.metacareers.com/profile/job_details/1499910615329016",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810097",
+        "key": "210810097",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Software Engineer III - Python/PySpark/Databricks/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810097",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810101",
+        "key": "210810101",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Software Engineer III - Python/PySpark/Databricks/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810101",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810268",
+        "key": "210810268",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Software Engineer III \u2013 Data, AI, ML",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810268",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810601",
+        "key": "210810601",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Lead Software Engineer - Data, AI, ML",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810601",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811344",
+        "key": "210811344",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Software Engineer III \u2013 Data & AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811344",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-02"
