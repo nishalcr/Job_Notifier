@@ -739,6 +739,16 @@
       "at": "Dec 02 12:32 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:42 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4184,6 +4194,59 @@
         "years": "1+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200635416-3543",
+        "key": "200635416-3543",
+        "location": "San Diego",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Software Engineer, Applied Networking Security",
+        "url": "https://jobs.apple.com/en-us/details/200635416-3543/software-engineer-applied-networking-security?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you\u2019ll work to shape the future of AI/ML hardware acceleration. You will have an opportunity to drive cutting-edge TPU (Tensor Processing Unit) technology that powers Google's most demanding AI/ML applications. You\u2019ll be part of a team that pushes boundaries, develo",
+        "job_id": "124242427333485254",
+        "key": "124242427333485254",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud",
+        "title": "ATE Test Engineer, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/124242427333485254",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "90951414267683526",
+        "key": "90951414267683526",
+        "location": "Seattle, WA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Semantic Governance / Google Cloud Storage",
+        "title": "Staff Software Engineer, Semantic Governance, Google Cloud Storage",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/90951414267683526",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-01"
