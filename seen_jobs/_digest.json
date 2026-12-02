@@ -1014,6 +1014,11 @@
       "at": "Dec 02 04:42 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 04:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4750,6 +4755,23 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "136735",
+        "key": "136735",
+        "location": "LOWELL, US",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer, Data & AI Products",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=136735",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-01"
