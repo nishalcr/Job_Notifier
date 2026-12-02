@@ -864,6 +864,16 @@
       "at": "Dec 02 02:21 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:31 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:31 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4412,6 +4422,60 @@
         "team": "Trust and Safety / AI Innovation",
         "title": "Staff Software Engineer, Trust and Safety, AI Innovation",
         "url": "https://www.google.com/about/careers/applications/jobs/results/96833114281517766",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you\u2019ll work to shape the future of AI/ML hardware acceleration. You will have an opportunity to drive cutting-edge TPU (Tensor Processing Unit) technology that powers Google's most demanding AI/ML applications. You\u2019ll be part of a team that pushes boundaries, develo",
+        "job_id": "100548364071772870",
+        "key": "100548364071772870",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI and Infrastructure",
+        "title": "Senior ATE Test Engineer, AI and Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/100548364071772870",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "84942995538748102",
+        "key": "84942995538748102",
+        "location": "San Jose, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Acquisition Infrastructure",
+        "title": "Senior Staff Software Engineer, Data Acquisition Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/84942995538748102",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "80296459399766726",
+        "key": "80296459399766726",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Spanner AI-Native Transformation",
+        "title": "Staff Software Engineer, Spanner AI-Native Transformation",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/80296459399766726",
         "work_type": "Remote",
         "years": "8+ yrs"
       },
