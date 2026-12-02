@@ -109,6 +109,16 @@
       "at": "Dec 01 05:26 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 05:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 05:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2916,6 +2926,54 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352359",
+        "key": "352359",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Network Services Engineer, US Citizenship required",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352359",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104056837856",
+        "key": "104056837856",
+        "location": "San Diego, California",
+        "posted": "2026-12-02",
+        "salary": "$151K\u2013$204K",
+        "source_posted": "",
+        "title": "Staff Business Data Analyst - Strategy & Operations (Real Time Operations)",
+        "url": "https://jobs.intuit.com/job/san-diego/staff-business-data-analyst-strategy-and-operations-real-time-operations/27595/104056837856",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104056837760",
+        "key": "104056837760",
+        "location": "Mountain View, California",
+        "posted": "2026-12-02",
+        "salary": "$171K\u2013$232K",
+        "source_posted": "",
+        "title": "Senior Software Engineer \u2013 AI",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer-ai/27595/104056837760",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-01"
