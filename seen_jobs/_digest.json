@@ -609,6 +609,16 @@
       "at": "Dec 02 03:31 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:41 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:41 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2834,6 +2844,74 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369157",
+        "key": "JR369157",
+        "location": "14 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Applied AI Architect - Consumer Business Services",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Applied-AI-Architect---Consumer-Business-Services_JR369157",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "Uber is looking for a Software Engineer to join our Matching Platform team. This team sits at the core of Uber's real time marketplace, ensuring that riders and drivers are matched efficiently, fairly, and at scale. Matching is one of Uber's most complex and impactful engineering",
+        "job_id": "304215",
+        "key": "304215",
+        "location": "San Francisco, California; +2 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Engineer",
+        "title": "Software Engineer II - Matching Platform",
+        "url": "https://jobs.uber.com/en/jobs/304215/",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the team The AM&D (Autonomous Mobility & Delivery) team owns the autonomous future of Uber\u2019s Rides and Eats business, which is one of Uber\u2019s most important bets as a public company that sets the world in motion. Our goal is to eventually enable mass scale AV commercializati",
+        "job_id": "305363",
+        "key": "305363",
+        "location": "Seattle, Washington; +1 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Engineer",
+        "title": "Sr Software Engineer - Backend - AMD Team",
+        "url": "https://jobs.uber.com/en/jobs/305363/",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813133",
+        "key": "210813133",
+        "location": "Palo Alto, CA, United States; +2 more",
+        "posted": "2026-12-02",
+        "salary": "$171K\u2013$260K",
+        "source_posted": "2026-12-02",
+        "title": "Applied AI ML Lead",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813133",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-02"
