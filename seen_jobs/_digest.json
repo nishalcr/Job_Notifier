@@ -349,6 +349,11 @@
       "at": "Dec 01 08:01 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 08:12 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3466,6 +3471,38 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10609728",
+        "key": "10609728",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Sr. Applied Scientist, Prime Video - Personalization and Discovery Science",
+        "url": "https://www.amazon.jobs/en/jobs/10609728/sr-applied-scientist-prime-video-personalization-and-discovery-science",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612349",
+        "key": "10612349",
+        "location": "New York, New York",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Senior Applied Scientist- Simulation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10612349/senior-applied-scientist-simulation-fauna",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-01"
