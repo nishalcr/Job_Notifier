@@ -3389,6 +3389,107 @@
         "years": "5+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697575-0157",
+        "key": "200697575-0157",
+        "location": "Austin",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Senior Backend Software Engineer, Platform Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697575-0157/senior-backend-software-engineer-platform-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697575-0670",
+        "key": "200697575-0670",
+        "location": "Culver City",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Senior Backend Software Engineer, Platform Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697575-0670/senior-backend-software-engineer-platform-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697575-0836",
+        "key": "200697575-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Senior Backend Software Engineer, Platform Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697575-0836/senior-backend-software-engineer-platform-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697575-2459",
+        "key": "200697575-2459",
+        "location": "New York City",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Senior Backend Software Engineer, Platform Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697575-2459/senior-backend-software-engineer-platform-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697575-3337",
+        "key": "200697575-3337",
+        "location": "Seattle",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Senior Backend Software Engineer, Platform Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697575-3337/senior-backend-software-engineer-platform-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369978",
+        "key": "JR369978",
+        "location": "California - San Francisco",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering PMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR369978",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-02"
