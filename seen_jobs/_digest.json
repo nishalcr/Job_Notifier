@@ -774,6 +774,11 @@
       "at": "Dec 02 01:02 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 01:11 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4270,6 +4275,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/90951414267683526",
         "work_type": "Remote",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "105817223792075462",
+        "key": "105817223792075462",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Chronicle / Data Processing",
+        "title": "Software Engineer III, Chronicle, Data Processing",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/105817223792075462",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "103043843149963974",
+        "key": "103043843149963974",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI / Google Workspace",
+        "title": "Senior Software Engineer, AI/ML GenAI, Google Workspace",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/103043843149963974",
+        "work_type": "Remote",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
