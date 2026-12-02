@@ -369,6 +369,16 @@
       "at": "Dec 02 12:32 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 12:42 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:42 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1587,6 +1597,72 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619426",
+        "key": "10619426",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Dev Engineer II, Workforce Core Organizations",
+        "url": "https://www.amazon.jobs/en/jobs/10619426/software-dev-engineer-ii-workforce-core-organizations",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As an organization, Google maintains a portfolio of research projects driven by fundamental research, new product innovation, product contribution and infrastructure goals, while providing individuals and teams the freedom to emphasize specific types of work. As a Research Scient",
+        "job_id": "118410033544209094",
+        "key": "118410033544209094",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Research",
+        "title": "Research Scientist, Google Research",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/118410033544209094",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8433778",
+        "key": "8433778",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-02",
+        "salary": "$217K\u2013$303K",
+        "source_posted": "2026-12-02",
+        "title": "Machine Learning Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8433778",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8433650",
+        "key": "8433650",
+        "location": "New York City, NY",
+        "posted": "2026-12-02",
+        "salary": "$193K\u2013$281K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Software Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8433650",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-02"
