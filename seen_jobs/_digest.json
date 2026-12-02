@@ -334,6 +334,26 @@
       "at": "Dec 02 11:51 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 12:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 12:02 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1352,6 +1372,88 @@
         "years": "8+ yrs"
       },
       "slug": "yahoo"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619046",
+        "key": "10619046",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer 2, Prime Video Personalization and Discovery",
+        "url": "https://www.amazon.jobs/en/jobs/10619046/software-development-engineer-2-prime-video-personalization-and-discovery",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619063",
+        "key": "10619063",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer II, AWS Transform",
+        "url": "https://www.amazon.jobs/en/jobs/10619063/software-development-engineer-ii-aws-transform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812537",
+        "key": "210812537",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Senior Lead Software Engineer - AWS, AI/ML",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812537",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43939",
+        "key": "790319854842",
+        "location": "New York - Remote,United States of America",
+        "posted": "2026-12-02",
+        "salary": "$270K\u2013$420K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "AV Builds Engineer",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319854842",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069243",
+        "key": "1970393557109172",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer - AIX Monetization Measurement Platform",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109172",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
