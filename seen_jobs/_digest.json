@@ -269,6 +269,16 @@
       "at": "Dec 02 11:02 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:12 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -974,6 +984,22 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619139",
+        "key": "10619139",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "SDE II - Selling Partner Identity Verification and Registration, SPIV Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10619139/sde-ii-selling-partner-identity-verification-and-registration-spiv-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-02"
