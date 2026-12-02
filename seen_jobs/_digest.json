@@ -929,6 +929,16 @@
       "at": "Dec 02 03:33 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4595,6 +4605,22 @@
         "source_posted": "2026-12-02",
         "title": "Lead Software Engineer",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811015",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811022",
+        "key": "210811022",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Sr Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811022",
         "work_type": "Onsite",
         "years": "5+ yrs"
       },
