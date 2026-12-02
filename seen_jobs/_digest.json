@@ -1274,6 +1274,21 @@
       "at": "Dec 02 07:36 AM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 07:42 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 07:42 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 07:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5133,6 +5148,23 @@
         "years": ""
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "146407",
+        "key": "146407",
+        "location": "Austin, US",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Entry Level Software Engineer 2027",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=146407",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-01"
