@@ -309,6 +309,16 @@
       "at": "Dec 02 11:31 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:42 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1214,6 +1224,71 @@
         "years": "7+ yrs"
       },
       "slug": "cvs"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813004",
+        "key": "210813004",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-02",
+        "salary": "$152K\u2013$225K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Lead Security Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813004",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200043430",
+        "key": "1970393556932425",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$85K\u2013$219K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Software Engineer IDNA",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104091550048",
+        "key": "104091550048",
+        "location": "New York, New York",
+        "posted": "2026-12-02",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/104091550048",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104091550016",
+        "key": "104091550016",
+        "location": "Mountain View, California",
+        "posted": "2026-12-02",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104091550016",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-02"
