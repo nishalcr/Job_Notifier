@@ -394,6 +394,21 @@
       "at": "Dec 01 08:36 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 08:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 08:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 08:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3543,6 +3558,24 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role of Science End to end product development from a data, analytics, modeling, and experimentation perspective. Specifically, formulating ambiguous business problems, producing data insights, prototyping various machine learning & optimization & causal inference & mar",
+        "job_id": "305520",
+        "key": "305520",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Science",
+        "title": "Senior Scientist - Delivery Marketplace (Multiple Teams)",
+        "url": "https://jobs.uber.com/en/jobs/305520/",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-01"
