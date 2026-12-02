@@ -509,6 +509,16 @@
       "at": "Dec 01 10:01 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 10:14 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 10:14 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3836,6 +3846,41 @@
         "years": "12+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1224473440536433",
+        "key": "1224473440536433",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Full Stack Software Engineer, Applied AI",
+        "url": "https://www.metacareers.com/profile/job_details/1224473440536433",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068854",
+        "key": "1970393557095987",
+        "location": "Multiple Locations",
+        "posted": "2026-12-02",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-02",
+        "team": "Technical Program Management",
+        "title": "Change Architect",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557095987",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-01"
