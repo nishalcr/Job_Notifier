@@ -354,6 +354,11 @@
       "at": "Dec 02 12:02 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:21 PM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1504,6 +1509,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "73967",
+        "key": "73967",
+        "location": "Redford, MI, United States",
+        "posted": "2026-12-02",
+        "salary": "$85K\u2013$193K",
+        "source_posted": "2026-12-02",
+        "title": "Software Engineer, Real-Time Data and Streaming",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-02"
