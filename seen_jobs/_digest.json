@@ -69,6 +69,26 @@
       "at": "Dec 01 04:41 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 05:04 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 05:04 PM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 05:04 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 05:04 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2828,6 +2848,22 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1101065",
+        "key": "R1101065",
+        "location": "GA - Work from home",
+        "posted": "2026-12-02",
+        "salary": "$107K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Staff Security Engineer - Akamai & Edge Security Systems",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/GA---Work-from-home/Staff-Security-Engineer---Akamai---Edge-Security-Systems_R1101065",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-01"
