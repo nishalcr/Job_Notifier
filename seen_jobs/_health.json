@@ -1,12 +1,6 @@
 {
-  "adobe": {
-    "broken_since": "2026-12-02T07:52:06+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
   "capitalone": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "cisco": {
@@ -15,11 +9,9 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "dell": {
-    "broken_since": "2026-12-02T06:55:52+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Oracle API request failed with status 503",
-    "status": "broken"
+  "disney": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "hp": {
     "broken_since": "2026-12-02T05:31:59+00:00",
@@ -27,22 +19,8 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "intel": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "nvidia": {
     "broken_since": "2026-12-02T07:31:42+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "paloalto": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "paypal": {
-    "broken_since": "2026-12-02T07:31:56+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
@@ -53,6 +31,10 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
+  "salesforce": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "samsung": {
     "broken_since": "2026-12-02T06:11:08+00:00",
     "consecutive_failures": 3,
@@ -60,7 +42,7 @@
     "status": "broken"
   },
   "yahoo": {
-    "consecutive_failures": 1,
-    "last_error": "Timeout on page 1: APIRequestContext.post: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 POST https://ouryahoo.wd5.myworkdayjobs.com/wday/cxs/ouryahoo/careers/jobs\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    "
+    "consecutive_failures": 2,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   }
 }
