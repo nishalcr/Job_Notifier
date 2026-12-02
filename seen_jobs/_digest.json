@@ -234,6 +234,16 @@
       "at": "Dec 01 06:41 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 06:55 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 06:55 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3189,6 +3199,136 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617512",
+        "key": "10617512",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer, Digital Acceleration",
+        "url": "https://www.amazon.jobs/en/jobs/10617512/software-development-engineer-digital-acceleration",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43773",
+        "key": "790319612569",
+        "location": "Los Angeles,California,United States of America",
+        "posted": "2026-12-02",
+        "salary": "$310K\u2013$520K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "Analytics Engineer 5 - Content and Studio",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319612569",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068203",
+        "key": "1970393557076199",
+        "location": "Multiple Locations; +2 more",
+        "posted": "2026-12-02",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-02",
+        "team": "Security Research",
+        "title": "Principal Security AI Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076199",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352263",
+        "key": "352263",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-02",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352263",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351589",
+        "key": "351589",
+        "location": "United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-25",
+        "title": "Principal Software Engineer - AI Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351589",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351205",
+        "key": "351205",
+        "location": "Reston, VA, United States",
+        "posted": "2026-12-02",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-11-23",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351205",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350033",
+        "key": "350033",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-11-09",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350033",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350038",
+        "key": "350038",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-09",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350038",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-01"
