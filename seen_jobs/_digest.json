@@ -429,6 +429,11 @@
       "at": "Dec 02 01:21 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 01:34 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2136,6 +2141,231 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10609888",
+        "key": "10609888",
+        "location": "New York, New York",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Sr Software Development Engineer, Brand Store Shopping Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10609888/sr-software-development-engineer-brand-store-shopping-experience",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006732",
+        "key": "R1006732",
+        "location": "2 Locations",
+        "posted": "2026-12-02",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006732-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068303",
+        "key": "1970393557076484",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer, Azure Content Understanding - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076484",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352443",
+        "key": "352443",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$94K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Application Software Engineer, Oracle NetSuite HCM Engineering",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352443",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352127",
+        "key": "352127",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-02",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352127",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351445",
+        "key": "351445",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$60K\u2013$148K",
+        "source_posted": "2026-11-25",
+        "title": "Code Management Integration Architect",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351445",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351213",
+        "key": "351213",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351213",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351210",
+        "key": "351210",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351210",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351212",
+        "key": "351212",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351212",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351214",
+        "key": "351214",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351214",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351216",
+        "key": "351216",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-11-23",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351216",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104096210144",
+        "key": "104096210144",
+        "location": "Mountain View, California",
+        "posted": "2026-12-02",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Senior Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer/27595/104096210144",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104096209984",
+        "key": "104096209984",
+        "location": "San Diego, California",
+        "posted": "2026-12-02",
+        "salary": "$154K\u2013$208K",
+        "source_posted": "",
+        "title": "Senior Software Engineer",
+        "url": "https://jobs.intuit.com/job/san-diego/senior-software-engineer/27595/104096209984",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104096209872",
+        "key": "104096209872",
+        "location": "San Diego, California",
+        "posted": "2026-12-02",
+        "salary": "$188K\u2013$255K",
+        "source_posted": "",
+        "title": "Staff Software Engineer - Full Stack",
+        "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-full-stack/27595/104096209872",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-02"
