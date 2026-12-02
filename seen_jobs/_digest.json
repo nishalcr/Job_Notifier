@@ -1129,6 +1129,11 @@
       "at": "Dec 02 06:02 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 06:11 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4916,6 +4921,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/133183243573699270",
         "work_type": "Remote",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "79292055527793350",
+        "key": "79292055527793350",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Expert Intelligence / Search",
+        "title": "Senior Software Engineer, Expert Intelligence, Search, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/79292055527793350",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) is what you get when you treat operations as if it\u2019s a software problem. Our mission is to progress, protect, and provide for the software and systems behind all of Google\u2019s public services - Search, Ads, Gmail, Android, YouTube, and AppEngine,",
+        "job_id": "73516046069179078",
+        "key": "73516046069179078",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Site Reliability Engineering",
+        "title": "Senior Software Engineer, Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/73516046069179078",
+        "work_type": "Remote",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
