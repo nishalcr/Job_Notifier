@@ -74,6 +74,51 @@
       "at": "Dec 02 09:01 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:11 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:12 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -239,6 +284,56 @@
         "years": ""
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618466",
+        "key": "10618466",
+        "location": "New York, New York",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Applied Scientist III, Sequence Models",
+        "url": "https://www.amazon.jobs/en/jobs/10618466/applied-scientist-iii-sequence-models",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069348",
+        "key": "1970393557109686",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-02",
+        "team": "Data Science",
+        "title": "Principal Data Scientist - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109686",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069229",
+        "key": "1970393557109149",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-02",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer, XBOX Commerce and Data",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109149",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
