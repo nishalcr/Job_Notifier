@@ -104,6 +104,11 @@
       "at": "Dec 01 05:11 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 05:26 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2879,6 +2884,38 @@
         "years": "8+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618503",
+        "key": "10618503",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Security Engineer II, Vulnerability Management, US ADC Security",
+        "url": "https://www.amazon.jobs/en/jobs/10618503/security-engineer-ii-vulnerability-management-us-adc-security",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618502",
+        "key": "10618502",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Security Testing Engineer, US Amazon Dedicated Cloud Security",
+        "url": "https://www.amazon.jobs/en/jobs/10618502/security-testing-engineer-us-amazon-dedicated-cloud-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-01"
