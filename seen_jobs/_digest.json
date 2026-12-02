@@ -11,6 +11,39 @@
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74670",
+        "key": "74670",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-02",
+        "salary": "$85K\u2013$153K",
+        "source_posted": "2026-12-02",
+        "title": "HiL System Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74670",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006556",
+        "key": "R1006556",
+        "location": "2 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer 4 - CORE Technologies - (AWS, Azure, Terraform, Ansible)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Network-Engineer-4---CORE-Technologies----AWS--Azure--Terraform--Ansible-_R1006556-2",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
+    }
+  ],
   "last_sent": "2026-12-02"
 }
