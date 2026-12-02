@@ -379,6 +379,26 @@
       "at": "Dec 02 12:42 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:51 PM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 12:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1663,6 +1683,88 @@
         "years": ""
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619433",
+        "key": "10619433",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Senior Software Development Engineer, KMM Infra, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10619433/senior-software-development-engineer-kmm-infra-amazon-leo",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR366826",
+        "key": "JR366826",
+        "location": "Virginia - Mclean",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Virginia---Mclean/Network-Engineer_JR366826",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Team The Streaming Platform team builds and operates the infrastructure that enables real time media streaming at Uber, supporting strategic company wide initiatives such as autonomous vehicles (AVs) and multimedia AI agents. We own a general purpose streaming platform",
+        "job_id": "305660",
+        "key": "305660",
+        "location": "San Francisco, California; +2 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Engineer",
+        "title": "Software Engineer II \u2014 Streaming Platform",
+        "url": "https://jobs.uber.com/en/jobs/305660/",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2021242",
+        "key": "JR2021242",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Backend Compiler Engineer - New College Grad 2026",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2013020",
+        "key": "JR2013020",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Deep Learning Inference - TensorRT",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Deep-Learning-Inference---TensorRT_JR2013020",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-02"
