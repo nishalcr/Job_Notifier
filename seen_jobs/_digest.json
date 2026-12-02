@@ -619,6 +619,21 @@
       "at": "Dec 02 03:41 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 03:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 03:52 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2912,6 +2927,23 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Cerebras",
+      "job": {
+        "job_id": "aa63c764-2bca-479f-92eb-e2e2c942e383",
+        "key": "aa63c764-2bca-479f-92eb-e2e2c942e383",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-02",
+        "salary": "$153K\u2013$194K",
+        "source_posted": "2026-12-02",
+        "team": "Customer Support",
+        "title": "Applied AI/ML Scientist",
+        "url": "https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cerebras"
     }
   ],
   "last_sent": "2026-12-02"
