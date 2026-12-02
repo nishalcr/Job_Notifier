@@ -404,6 +404,26 @@
       "at": "Dec 02 01:01 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 01:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 01:11 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 01:11 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 01:11 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1819,6 +1839,88 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619449",
+        "key": "10619449",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer II, AWS DynamoDB",
+        "url": "https://www.amazon.jobs/en/jobs/10619449/software-development-engineer-ii-aws-dynamodb",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1516440623624097",
+        "key": "1516440623624097",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Business Development & Partnerships / Generative AI / Partner Engineering",
+        "title": "Partner Engineering Lead",
+        "url": "https://www.metacareers.com/profile/job_details/1516440623624097",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8407673",
+        "key": "8407673",
+        "location": "San Francisco",
+        "posted": "2026-12-02",
+        "salary": "$141K\u2013$211K",
+        "source_posted": "2026-12-02",
+        "title": "Network Engineer",
+        "url": "https://stripe.com/jobs/search?gh_jid=8407673",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5290009007",
+        "key": "5290009007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-02",
+        "salary": "$212K\u2013$265K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290009007",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "345574",
+        "key": "345574",
+        "location": "Austin, TX, United States; +2 more",
+        "posted": "2026-12-02",
+        "salary": "$104K\u2013$235K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345574",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-02"
