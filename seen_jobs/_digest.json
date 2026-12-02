@@ -524,6 +524,26 @@
       "at": "Dec 02 02:32 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:42 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:42 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2651,6 +2671,24 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As a MicroLED Display Product Quality Engineer, you will own the end-to-end quality metrics and strategy for the microLED display panel. You will collaborate extensively with cross-functional partners in Development (LED and CMOS), Manufacturing and Operations to embed quality in",
+        "job_id": "78099738246685382",
+        "key": "78099738246685382",
+        "location": "Fremont, CA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "MicroLED Display / Raxium",
+        "title": "Senior Product Quality Engineer, MicroLED Display, Raxium",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/78099738246685382",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-02"
