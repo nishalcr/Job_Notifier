@@ -194,6 +194,21 @@
       "at": "Dec 02 10:21 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:31 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:31 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -718,6 +733,39 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1107068",
+        "key": "R1107068",
+        "location": "TX - Work from home",
+        "posted": "2026-12-02",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Platform Engineer - AI Infrastructure",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Work-from-home/Principal-Platform-Engineer---AI-Infrastructure_R1107068-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068674",
+        "key": "1970393557079319",
+        "location": "Multiple Locations",
+        "posted": "2026-12-02",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-02",
+        "team": "Applied Sciences",
+        "title": "Senior Applied Scientist",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079319",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
