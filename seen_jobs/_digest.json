@@ -24,6 +24,41 @@
       "at": "Dec 02 08:32 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 08:41 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -74,6 +109,72 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "122050791421682374",
+        "key": "122050791421682374",
+        "location": "Seattle, WA, USA; +1 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Trust and Safety / Intel Security Engineering",
+        "title": "Senior Security Engineer, Trust and Safety, Intel Security Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/122050791421682374",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122632",
+        "key": "R122632",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Capacity Planning Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Capacity-Planning-Engineer_R122632",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006772",
+        "key": "R1006772",
+        "location": "2 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006772",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104085225584",
+        "key": "104085225584",
+        "location": "Mountain View, California",
+        "posted": "2026-12-02",
+        "salary": "$171K\u2013$232K",
+        "source_posted": "",
+        "title": "Fintech Futures - Senior Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/fintech-futures-senior-software-engineer/27595/104085225584",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-02"
