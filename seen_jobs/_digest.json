@@ -634,6 +634,31 @@
       "at": "Dec 02 03:52 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 04:12 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 04:13 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 04:13 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 04:13 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 04:13 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2977,6 +3002,55 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10604979",
+        "key": "10604979",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "November 13, 2026",
+        "title": "Software Development Engineer, AWS Transform - Mainframe Modernization",
+        "url": "https://www.amazon.jobs/en/jobs/10604979/software-development-engineer-aws-transform-mainframe-modernization",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0137549",
+        "key": "R0137549",
+        "location": "2 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - Python",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer---Python_R0137549",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Cerebras",
+      "job": {
+        "job_id": "7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+        "key": "7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Security",
+        "title": "Security Engineer, AI Native Development",
+        "url": "https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cerebras"
     }
   ],
   "last_sent": "2026-12-02"
