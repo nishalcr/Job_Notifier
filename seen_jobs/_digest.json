@@ -1004,6 +1004,16 @@
       "at": "Dec 02 04:31 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 04:41 AM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 04:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4706,6 +4716,40 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618786",
+        "key": "10618786",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer III, Managed Operations (MO)",
+        "url": "https://www.amazon.jobs/en/jobs/10618786/software-development-engineer-iii-managed-operations-mo",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "142731402549306054",
+        "key": "142731402549306054",
+        "location": "Mountain View, CA, USA; +4 more",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Senior Software Engineer, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/142731402549306054",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-01"
