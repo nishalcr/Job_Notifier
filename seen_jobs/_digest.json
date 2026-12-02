@@ -319,6 +319,21 @@
       "at": "Dec 02 11:42 AM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:51 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:51 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1289,6 +1304,54 @@
         "years": "10+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10602858",
+        "key": "10602858",
+        "location": "New York, New York",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "November 11, 2026",
+        "title": "Senior Software Development Engineer, Ads Experience Framework",
+        "url": "https://www.amazon.jobs/en/jobs/10602858/senior-software-development-engineer-ads-experience-framework",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1108181",
+        "key": "R1108181",
+        "location": "39 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Senior-Software-Development-Engineer_R1108181",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Yahoo",
+      "job": {
+        "job_id": "JR0027694",
+        "key": "JR0027694",
+        "location": "United States of America",
+        "posted": "2026-12-02",
+        "salary": "$144K\u2013$299K",
+        "source_posted": "Posted Today",
+        "title": "Principal Backend Engineer",
+        "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Backend-Engineer_JR0027694",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "yahoo"
     }
   ],
   "last_sent": "2026-12-02"
