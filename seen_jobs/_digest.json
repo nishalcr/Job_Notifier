@@ -804,6 +804,21 @@
       "at": "Dec 02 01:31 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 01:41 AM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 01:42 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 01:42 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4336,6 +4351,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/103043843149963974",
         "work_type": "Remote",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "96833114281517766",
+        "key": "96833114281517766",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Trust and Safety / AI Innovation",
+        "title": "Staff Software Engineer, Trust and Safety, AI Innovation",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/96833114281517766",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
