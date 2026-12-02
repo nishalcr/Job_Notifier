@@ -279,6 +279,16 @@
       "at": "Dec 02 11:12 AM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:22 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:22 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1000,6 +1010,70 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619151",
+        "key": "10619151",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Business Intelligence Engineer, Global Procurement Organization",
+        "url": "https://www.amazon.jobs/en/jobs/10619151/business-intelligence-engineer-global-procurement-organization",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618485",
+        "key": "10618485",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer III, Amazon Agentic WorkSpaces",
+        "url": "https://www.amazon.jobs/en/jobs/10618485/software-development-engineer-iii-amazon-agentic-workspaces",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74420",
+        "key": "74420",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-02",
+        "salary": "$68K\u2013$193K",
+        "source_posted": "2026-12-02",
+        "title": "Forward Deployed Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74420",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74662",
+        "key": "74662",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$99K\u2013$166K",
+        "source_posted": "2026-12-02",
+        "title": "Security Platform Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74662",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-02"
