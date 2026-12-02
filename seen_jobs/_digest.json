@@ -424,6 +424,11 @@
       "at": "Dec 02 01:11 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 01:21 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1921,6 +1926,216 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74611",
+        "key": "74611",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-02",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-02",
+        "title": "Design Release Engineer-Handles, Latches & Mechanisms (HLM)",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74611",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139238",
+        "key": "R0139238",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$160K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139238-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139241",
+        "key": "R0139241",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$196K\u2013$292K",
+        "source_posted": "Posted Today",
+        "title": "Staff Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Machine-Learning-Engineer_R0139241-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139233",
+        "key": "R0139233",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$160K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139233-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139242",
+        "key": "R0139242",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$196K\u2013$292K",
+        "source_posted": "Posted Today",
+        "title": "Staff Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Machine-Learning-Engineer_R0139242-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139244",
+        "key": "R0139244",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$160K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139244-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139234",
+        "key": "R0139234",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$160K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139234-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139240",
+        "key": "R0139240",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$160K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139240-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139246",
+        "key": "R0139246",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$160K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139246-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139303",
+        "key": "R0139303",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-02",
+        "salary": "$176K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0139303-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068319",
+        "key": "1970393557076516",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-02",
+        "team": "Applied Sciences",
+        "title": "Senior Applied Scientist",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076516",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067997",
+        "key": "1970393557075591",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-02",
+        "team": "Customer Experience Engineering",
+        "title": "Customer Experience Engineering IC3",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075591",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173600",
+        "key": "R173600",
+        "location": "San Francisco",
+        "posted": "2026-12-02",
+        "salary": "$128K\u2013$239K",
+        "source_posted": "Posted Today",
+        "title": "2027 University Graduate - Research Scientist/Engineer",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-02"
