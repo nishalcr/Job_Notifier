@@ -659,6 +659,11 @@
       "at": "Dec 02 04:13 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 04:22 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3051,6 +3056,70 @@
         "years": ""
       },
       "slug": "cerebras"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813006",
+        "key": "210813006",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Full-stack Java & React Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813006",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5298023007",
+        "key": "5298023007",
+        "location": "USA - Update Location",
+        "posted": "2026-12-02",
+        "salary": "$180K\u2013$265K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007",
+        "work_type": "Hybrid",
+        "years": "15+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5315118007",
+        "key": "5315118007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-02",
+        "salary": "$152K\u2013$190K",
+        "source_posted": "2026-12-02",
+        "title": "Staff Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5315118007",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "338574",
+        "key": "338574",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338574",
+        "work_type": "",
+        "years": "5\u20136 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-02"
