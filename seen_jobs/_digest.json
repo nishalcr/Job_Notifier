@@ -399,6 +399,11 @@
       "at": "Dec 02 12:51 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 01:01 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1765,6 +1770,55 @@
         "years": "3+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697244-0836",
+        "key": "200697244-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Systems Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697244-0836/systems-software-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619441",
+        "key": "10619441",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Senior Software Development Engineer, Leo DevX Builder Tools",
+        "url": "https://www.amazon.jobs/en/jobs/10619441/senior-software-development-engineer-leo-devx-builder-tools",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10584989",
+        "key": "10584989",
+        "location": "Culver City, California",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Senior Software Development Engineer, AI Studios Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10584989/senior-software-development-engineer-ai-studios-engineering",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-02"
