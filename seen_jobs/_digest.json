@@ -664,6 +664,16 @@
       "at": "Dec 02 04:22 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 04:31 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 04:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3118,6 +3128,134 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338574",
         "work_type": "",
         "years": "5\u20136 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352465",
+        "key": "352465",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352465",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352470",
+        "key": "352470",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352470",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352476",
+        "key": "352476",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352476",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352474",
+        "key": "352474",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352474",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352164",
+        "key": "352164",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-02",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352164",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352345",
+        "key": "352345",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352345",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351324",
+        "key": "351324",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-02",
+        "salary": "$86K\u2013$187K",
+        "source_posted": "2026-11-24",
+        "title": "Software Developer, Extensibility & System Services, NetSuite",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351324",
+        "work_type": "Onsite",
+        "years": "5\u20138 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351371",
+        "key": "351371",
+        "location": "United States",
+        "posted": "2026-12-02",
+        "salary": "$86K\u2013$187K",
+        "source_posted": "2026-11-24",
+        "title": "Senior Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351371",
+        "work_type": "",
+        "years": ""
       },
       "slug": "oracle"
     }
