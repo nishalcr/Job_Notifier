@@ -479,6 +479,26 @@
       "at": "Dec 02 02:11 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:21 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 02:21 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 02:21 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2508,6 +2528,55 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695214-3956",
+        "key": "200695214-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Test Engineer, Custom Overlay Development and Station Bring-Up",
+        "url": "https://jobs.apple.com/en-us/details/200695214-3956/test-engineer-custom-overlay-development-and-station-bring-up?team=SFTWR",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "101951",
+        "key": "101951",
+        "location": "Austin, Texas",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "title": "Senior Virtual Platform Modeling Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/101951",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006871",
+        "key": "R1006871",
+        "location": "5 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-02"
