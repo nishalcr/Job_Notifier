@@ -289,6 +289,26 @@
       "at": "Dec 02 11:22 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 11:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:31 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 11:31 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1074,6 +1094,126 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697458-1435",
+        "key": "200697458-1435",
+        "location": "Cary",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "ML Engineer - Creator Studio",
+        "url": "https://jobs.apple.com/en-us/details/200697458-1435/ml-engineer-creator-studio?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697458-0836",
+        "key": "200697458-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "ML Engineer - Creator Studio",
+        "url": "https://jobs.apple.com/en-us/details/200697458-0836/ml-engineer-creator-studio?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697458-2926",
+        "key": "200697458-2926",
+        "location": "Pittsburgh",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "ML Engineer - Creator Studio",
+        "url": "https://jobs.apple.com/en-us/details/200697458-2926/ml-engineer-creator-studio?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697458-3543",
+        "key": "200697458-3543",
+        "location": "San Diego",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "ML Engineer - Creator Studio",
+        "url": "https://jobs.apple.com/en-us/details/200697458-3543/ml-engineer-creator-studio?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697458-3337",
+        "key": "200697458-3337",
+        "location": "Seattle",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "ML Engineer - Creator Studio",
+        "url": "https://jobs.apple.com/en-us/details/200697458-3337/ml-engineer-creator-studio?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619185",
+        "key": "10619185",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Principal Applied Scientist, Amazon Sponsored Products and Brands",
+        "url": "https://www.amazon.jobs/en/jobs/10619185/principal-applied-scientist-amazon-sponsored-products-and-brands",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1108233",
+        "key": "R1108233",
+        "location": "Available in 49 locations",
+        "posted": "2026-12-02",
+        "salary": "$107K\u2013$284K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Staff Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1108233/Staff-Software-Development-Engineer",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2026-12-02"
