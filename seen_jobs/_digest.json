@@ -1454,6 +1454,56 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619400",
+        "key": "10619400",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer, Amazon Leo Network Services",
+        "url": "https://www.amazon.jobs/en/jobs/10619400/software-development-engineer-amazon-leo-network-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "138293601820910278",
+        "key": "138293601820910278",
+        "location": "Reston, VA, USA",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "",
+        "team": "Emerging On-prem AI infrastructure",
+        "title": "Security Software Engineer, Emerging On-prem AI infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/138293601820910278",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813633",
+        "key": "210813633",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-02",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-02",
+        "title": "Lead Software Engineer - Python Fullstack, Platform Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813633",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-02"
