@@ -209,6 +209,16 @@
       "at": "Dec 02 10:31 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:41 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:41 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -766,6 +776,88 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697459-0836",
+        "key": "200697459-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "Data Scientist - Software Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697459-0836/data-scientist-software-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619102",
+        "key": "10619102",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Software Development Engineer, Amazon Fulfillment Technologies",
+        "url": "https://www.amazon.jobs/en/jobs/10619102/software-development-engineer-amazon-fulfillment-technologies",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0288912",
+        "key": "JR0288912",
+        "location": "7 Locations",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI RnD Engineer, XeSS and Neural Graphics",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/AI-RnD-Engineer--XeSS-and-Neural-Graphics_JR0288912",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068461",
+        "key": "1970393557078411",
+        "location": "Multiple Locations",
+        "posted": "2026-12-02",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-02",
+        "team": "Applied Sciences",
+        "title": "Applied Scientist II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078411",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352369",
+        "key": "352369",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-02",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352369",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-02"
