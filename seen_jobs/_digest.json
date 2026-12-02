@@ -519,6 +519,11 @@
       "at": "Dec 01 10:14 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 10:21 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3881,6 +3886,40 @@
         "years": "8+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697404-0365",
+        "key": "200697404-0365",
+        "location": "Boulder",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "iOS Software Engineer - Video Applications",
+        "url": "https://jobs.apple.com/en-us/details/200697404-0365/ios-software-engineer-video-applications?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697404-0670",
+        "key": "200697404-0670",
+        "location": "Culver City",
+        "posted": "2026-12-02",
+        "salary": "",
+        "source_posted": "2026-12-02",
+        "team": "Software and Services",
+        "title": "iOS Software Engineer - Video Applications",
+        "url": "https://jobs.apple.com/en-us/details/200697404-0670/ios-software-engineer-video-applications?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-01"
