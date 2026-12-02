@@ -659,6 +659,21 @@
       "at": "Dec 01 11:45 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 01 11:55 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 11:55 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 01 11:55 PM",
+      "company": "Dell",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 503"
     }
   ],
   "jobs": [
