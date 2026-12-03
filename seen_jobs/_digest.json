@@ -2007,6 +2007,22 @@
         "years": "8+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620473",
+        "key": "10620473",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, AWS Compliance & Security Assurance",
+        "url": "https://www.amazon.jobs/en/jobs/10620473/software-development-engineer-aws-compliance-security-assurance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-03"
