@@ -859,6 +859,16 @@
       "at": "Dec 02 06:51 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 07:02 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 07:02 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3951,6 +3961,22 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8440092",
+        "key": "8440092",
+        "location": "Remote - United States",
+        "posted": "2026-12-03",
+        "salary": "$279K\u2013$391K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-02"
