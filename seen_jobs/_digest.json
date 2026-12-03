@@ -1144,6 +1144,31 @@
       "at": "Dec 02 09:51 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:11 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:12 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4446,6 +4471,23 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557078459",
         "work_type": "Onsite",
         "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068417",
+        "key": "1970393557078060",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-03",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-03",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078060",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
       },
       "slug": "microsoft"
     }
