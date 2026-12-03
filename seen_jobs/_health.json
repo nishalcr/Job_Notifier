@@ -1,13 +1,23 @@
 {
-  "capitalone": {
-    "consecutive_failures": 2,
+  "adobe": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "capitalone": {
+    "broken_since": "2026-12-03T20:12:04+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "cisco": {
     "broken_since": "2026-12-03T20:01:50+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
+  },
+  "cvs_wd": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "disney": {
     "broken_since": "2026-12-03T18:31:38+00:00",
@@ -34,8 +44,10 @@
     "status": "broken"
   },
   "paloalto": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-03T20:12:10+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "paypal": {
     "broken_since": "2026-12-03T19:32:06+00:00",
@@ -54,6 +66,10 @@
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
+  },
+  "samsung": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "yahoo": {
     "broken_since": "2026-12-03T19:25:55+00:00",

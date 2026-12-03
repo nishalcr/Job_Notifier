@@ -399,6 +399,16 @@
       "at": "Dec 03 01:01 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 01:12 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 01:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1567,6 +1577,71 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695935-3337",
+        "key": "200695935-3337",
+        "location": "Seattle",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "Machine Learning Engineer \u2014 Adaptive Power and Thermal Systems",
+        "url": "https://jobs.apple.com/en-us/details/200695935-3337/machine-learning-engineer-adaptive-power-and-thermal-systems?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74782",
+        "key": "74782",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-03",
+        "salary": "$85K\u2013$192K",
+        "source_posted": "2026-12-03",
+        "title": "Software Test Automation Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74782",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75241",
+        "key": "75241",
+        "location": "Long Beach, CA, United States",
+        "posted": "2026-12-03",
+        "salary": "$119K\u2013$198K",
+        "source_posted": "2026-12-03",
+        "title": "High Voltage HIL Test Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75241",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "103914",
+        "key": "103914",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Fellow, Software Development Engineering",
+        "url": "https://careers.amd.com/careers-home/jobs/103914",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-03"
