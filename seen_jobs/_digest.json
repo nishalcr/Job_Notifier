@@ -274,6 +274,11 @@
       "at": "Dec 03 11:32 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 11:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1026,6 +1031,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2678302999302584",
+        "key": "2678302999302584",
+        "location": "Redmond, WA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "AR/VR / Facebook Reality Labs / Engineering",
+        "title": "Audio Systems Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/2678302999302584",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104133868752",
+        "key": "104133868752",
+        "location": "Mountain View, California",
+        "posted": "2026-12-03",
+        "salary": "$262K\u2013$354K",
+        "source_posted": "",
+        "title": "Principal Engineer - Fintech",
+        "url": "https://jobs.intuit.com/job/mountain-view/principal-engineer-fintech/27595/104133868752",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-03"
