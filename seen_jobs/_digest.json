@@ -724,6 +724,26 @@
       "at": "Dec 02 05:01 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 05:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 05:11 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 05:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3537,6 +3557,40 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697546-0836",
+        "key": "200697546-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "Staff Distributed Systems Engineer - Services Special Projects",
+        "url": "https://jobs.apple.com/en-us/details/200697546-0836/staff-distributed-systems-engineer-services-special-projects?team=SFTWR",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697318-0836",
+        "key": "200697318-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "AI and Data Engineering Architect, Media",
+        "url": "https://jobs.apple.com/en-us/details/200697318-0836/ai-and-data-engineering-architect-media?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-02"
