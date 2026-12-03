@@ -879,6 +879,16 @@
       "at": "Dec 02 07:11 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 07:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 07:21 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3987,6 +3997,38 @@
         "years": "7+ yrs"
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352434",
+        "key": "352434",
+        "location": "United States",
+        "posted": "2026-12-03",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-12-02",
+        "title": "Lead Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352434",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352498",
+        "key": "352498",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-03",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Software Engineer, Platform (DBA)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352498",
+        "work_type": "",
+        "years": "6\u20138 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-02"
