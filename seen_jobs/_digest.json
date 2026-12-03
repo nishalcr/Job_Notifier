@@ -224,6 +224,21 @@
       "at": "Dec 03 10:53 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 11:01 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 11:02 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 11:02 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -860,6 +875,55 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620170",
+        "key": "10620170",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Sr. User Terminal System Engineer, Customer Terminal",
+        "url": "https://www.amazon.jobs/en/jobs/10620170/sr-user-terminal-system-engineer-customer-terminal",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620166",
+        "key": "10620166",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Software Factory and Cross Domain Metrics",
+        "url": "https://www.amazon.jobs/en/jobs/10620166/software-development-engineer-software-factory-and-cross-domain-metrics",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069387",
+        "key": "1970393557109843",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-03",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109843",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-03"
