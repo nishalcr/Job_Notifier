@@ -1,13 +1,19 @@
 {
   "adobe": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-03T11:52:04+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "capitalone": {
     "broken_since": "2026-12-03T11:21:48+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
+  },
+  "cisco": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "cvs_wd": {
     "broken_since": "2026-12-03T11:01:41+00:00",
@@ -16,24 +22,20 @@
     "status": "broken"
   },
   "disney": {
+    "consecutive_failures": 2,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "hp": {
     "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
-  "intel": {
-    "broken_since": "2026-12-03T11:11:42+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "nvidia": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "paloalto": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "paypal": {
-    "broken_since": "2026-12-03T11:41:51+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
   },
   "redhat": {
     "broken_since": "2026-12-03T11:11:49+00:00",
@@ -41,11 +43,13 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "samsung": {
-    "broken_since": "2026-12-03T11:11:30+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "salesforce": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "spotify": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Lever API request failed with status 502"
   },
   "yahoo": {
     "broken_since": "2026-12-03T08:41:40+00:00",
