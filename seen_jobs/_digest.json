@@ -34,6 +34,16 @@
       "at": "Dec 03 08:21 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:31 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:32 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -52,6 +62,38 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1005728",
+        "key": "R1005728",
+        "location": "2 Locations",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Java, Python, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006879",
+        "key": "R1006879",
+        "location": "3 Locations",
+        "posted": "2026-12-03",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Security Engineer 4 - Akamai",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-03"
