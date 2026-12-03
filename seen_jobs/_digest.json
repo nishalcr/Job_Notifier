@@ -389,6 +389,16 @@
       "at": "Dec 03 12:51 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 01:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 01:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1474,6 +1484,89 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1112508",
+        "key": "R1112508",
+        "location": "49 Locations",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - CICD",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MN---Work-from-home/Senior-Software-Engineer---CICD_R1112508",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1834749594231798",
+        "key": "1834749594231798",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Seattle, WA",
+        "title": "Research Scientist, Demography and Survey Sciences (PhD)",
+        "url": "https://www.metacareers.com/profile/job_details/1834749594231798",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74672",
+        "key": "74672",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-03",
+        "salary": "$100K\u2013$167K",
+        "source_posted": "2026-12-03",
+        "title": "ADAS Programs Integration Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74672",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "101941",
+        "key": "101941",
+        "location": "Austin, Texas",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Embedded Firmware Engineer - Server Platforms",
+        "url": "https://careers.amd.com/careers-home/jobs/101941",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069863",
+        "key": "1970393557114589",
+        "location": "Charlotte, North Carolina",
+        "posted": "2026-12-03",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-03",
+        "team": "Service Engineering",
+        "title": "Senior Critical Environment Platform Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114589",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-03"
