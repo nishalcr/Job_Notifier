@@ -2965,6 +2965,41 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697480-0836",
+        "key": "200697480-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "Senior Agent Platform Engineer - Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200697480-0836/senior-agent-platform-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "9+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2290343768487628",
+        "key": "2290343768487628",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Hardware",
+        "title": "Production Systems Engineer, Edge",
+        "url": "https://www.metacareers.com/profile/job_details/2290343768487628",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-03"
