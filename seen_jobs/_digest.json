@@ -584,6 +584,26 @@
       "at": "Dec 03 03:31 PM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 03:42 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 03:42 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 03:42 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 03:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2562,6 +2582,171 @@
         "years": "5+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620584",
+        "key": "10620584",
+        "location": "Westborough, Massachusetts",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Robotics Software Engineer, Velocity",
+        "url": "https://www.amazon.jobs/en/jobs/10620584/robotics-software-engineer-velocity",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620583",
+        "key": "10620583",
+        "location": "Westborough, Massachusetts",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Robotics Software Engineer, Velocity",
+        "url": "https://www.amazon.jobs/en/jobs/10620583/robotics-software-engineer-velocity",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1584046418118241",
+        "key": "1584046418118241",
+        "location": "Redmond, WA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Burlingame, CA / AI Research",
+        "title": "AI Research Scientist, Robotics",
+        "url": "https://www.metacareers.com/profile/job_details/1584046418118241",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1930510924778158",
+        "key": "1930510924778158",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Remote, US / Security",
+        "title": "Security Engineer, Incident Response",
+        "url": "https://www.metacareers.com/profile/job_details/1930510924778158",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR360029",
+        "key": "JR360029",
+        "location": "4 Locations",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Member of Technical Staff (MTS), Software Engineer: ES & Finance Platform, Data and Innovations",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Indiana---Indianapolis/Software-Engineer--Data---Observability-Platforms---MTS-SMTS_JR360029",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370331",
+        "key": "JR370331",
+        "location": "California - San Francisco",
+        "posted": "2026-12-03",
+        "salary": "$117K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering MTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74617",
+        "key": "74617",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-03",
+        "salary": "$116K\u2013$218K",
+        "source_posted": "2026-12-03",
+        "title": "BMI Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74617",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006765",
+        "key": "R1006765",
+        "location": "2 Locations",
+        "posted": "2026-12-03",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (AWS, Java, Python, Go)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43967",
+        "key": "790319879926",
+        "location": "Los Angeles,California,United States of America",
+        "posted": "2026-12-03",
+        "salary": "$270K\u2013$420K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "AV Events Engineer",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319879926",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352742",
+        "key": "352742",
+        "location": "United States",
+        "posted": "2026-12-03",
+        "salary": "$86K\u2013$187K",
+        "source_posted": "2026-12-03",
+        "title": "Senior Security Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352742",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-03"
