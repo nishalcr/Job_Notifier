@@ -164,6 +164,21 @@
       "at": "Dec 03 10:21 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 10:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 10:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 10:31 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -589,6 +604,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612240",
+        "key": "10612240",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Front End Engineer II, AWS Solutions",
+        "url": "https://www.amazon.jobs/en/jobs/10612240/front-end-engineer-ii-aws-solutions",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-03"
