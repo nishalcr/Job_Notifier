@@ -59,6 +59,21 @@
       "at": "Dec 03 08:41 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:51 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 08:51 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:52 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -157,6 +172,106 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618142",
+        "key": "10618142",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Amazon Software Builder Experience (ASBX) - AgentSpaces",
+        "url": "https://www.amazon.jobs/en/jobs/10618142/software-development-engineer-amazon-software-builder-experience-asbx-agentspaces",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620020",
+        "key": "10620020",
+        "location": "Dallas, Texas",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Applied Scientist",
+        "url": "https://www.amazon.jobs/en/jobs/10620020/applied-scientist",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "83124643824575174",
+        "key": "83124643824575174",
+        "location": "Kirkland, WA, USA; +2 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Cloud Capacity Management",
+        "title": "Software Engineer III, Infrastructure, Cloud Capacity Management",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/83124643824575174",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1831974927732105",
+        "key": "1831974927732105",
+        "location": "New York, NY",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Center / Data Center Design, Engineering, & Construction / Data Center Operations",
+        "title": "Connectivity Systems Engineer - Edge & Network Systems - Foundation Design",
+        "url": "https://www.metacareers.com/profile/job_details/1831974927732105",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210806072",
+        "key": "210806072",
+        "location": "Wilmington, DE, United States; +1 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Sr Lead Cybersecurity Architect - Threat Modeler",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806072",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139483",
+        "key": "R0139483",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-03"
