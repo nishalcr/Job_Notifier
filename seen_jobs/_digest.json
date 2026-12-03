@@ -74,6 +74,26 @@
       "at": "Dec 03 08:52 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 09:01 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 09:02 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:02 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 09:02 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -272,6 +292,22 @@
         "years": ""
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303758",
+        "key": "303758",
+        "location": "MO, United States",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Senior Systems Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303758",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-03"
