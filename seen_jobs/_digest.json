@@ -449,6 +449,11 @@
       "at": "Dec 03 01:49 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 02:01 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2019,6 +2024,22 @@
         "source_posted": "December 3, 2026",
         "title": "Software Development Engineer, AWS Compliance & Security Assurance",
         "url": "https://www.amazon.jobs/en/jobs/10620473/software-development-engineer-aws-compliance-security-assurance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620477",
+        "key": "10620477",
+        "location": "Austin, Texas",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "SDE II, AVMS",
+        "url": "https://www.amazon.jobs/en/jobs/10620477/sde-ii-avms",
         "work_type": "",
         "years": "3+ yrs"
       },
