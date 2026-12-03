@@ -329,6 +329,31 @@
       "at": "Dec 03 12:15 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:25 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:25 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:25 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:25 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:25 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1214,6 +1239,56 @@
         "years": "2\u20134 yrs"
       },
       "slug": "hp"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role As a Senior Application Developer, you will serve as our resident system expert for Oracle Recruiting Cloud (ORC). Operating within a heavily integrated, enterprise scale environment, you will do much more than just configure\u2014you will look at the big picture, antic",
+        "job_id": "160163",
+        "key": "160163",
+        "location": "San Francisco, California; +3 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Engineer",
+        "title": "Sr Applications Developer - Oracle Recruiting",
+        "url": "https://jobs.uber.com/en/jobs/160163/",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030111",
+        "key": "JR2030111",
+        "location": "2 Locations",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software R&D Engineer, Static Timing Analysis",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-R-D-Engineer--Static-Timing-Analysis_JR2030111",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74845",
+        "key": "74845",
+        "location": "Palo Alto, CA, United States; +1 more",
+        "posted": "2026-12-03",
+        "salary": "$167K\u2013$317K",
+        "source_posted": "2026-12-03",
+        "title": "Senior Staff Vehicle Software Integration & Test Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74845",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-03"
