@@ -889,6 +889,21 @@
       "at": "Dec 02 07:21 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 07:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 07:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 07:32 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4027,6 +4042,38 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352498",
         "work_type": "",
         "years": "6\u20138 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352473",
+        "key": "352473",
+        "location": "United States",
+        "posted": "2026-12-03",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352473",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350871",
+        "key": "350871",
+        "location": "United States",
+        "posted": "2026-12-03",
+        "salary": "$70K\u2013$148K",
+        "source_posted": "2026-11-18",
+        "title": "Site Reliability Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350871",
+        "work_type": "",
+        "years": "4+ yrs"
       },
       "slug": "oracle"
     }
