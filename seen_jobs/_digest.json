@@ -259,6 +259,21 @@
       "at": "Dec 03 11:21 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 11:31 AM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 11:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 11:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -995,6 +1010,22 @@
         "years": ""
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10589293",
+        "key": "10589293",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Eva Development Team",
+        "url": "https://www.amazon.jobs/en/jobs/10589293/software-development-engineer-eva-development-team",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-03"
