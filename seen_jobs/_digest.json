@@ -579,6 +579,11 @@
       "at": "Dec 03 03:22 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 03:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2493,6 +2498,70 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619577",
+        "key": "10619577",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Data Center Builder Tools",
+        "url": "https://www.amazon.jobs/en/jobs/10619577/software-development-engineer-data-center-builder-tools",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1119269",
+        "key": "R1119269",
+        "location": "49 Locations",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Software-Development-Engineer_R1119269",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5256470007",
+        "key": "5256470007",
+        "location": "Crystal City, Virginia, USA; +1 more",
+        "posted": "2026-12-03",
+        "salary": "$164K\u2013$205K",
+        "source_posted": "2026-12-03",
+        "title": "Sr Staff Site Reliability Engineer (Production Engineer)- Federal",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5256470007",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5113110007",
+        "key": "5113110007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-03",
+        "salary": "$180K\u2013$225K",
+        "source_posted": "2026-12-03",
+        "title": "Sr Staff Software Engineer- Go/Java (Service Platform & Orchestration)",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113110007",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-03"
