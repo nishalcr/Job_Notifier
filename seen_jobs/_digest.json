@@ -659,6 +659,21 @@
       "at": "Dec 03 04:31 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 04:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 04:51 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 04:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3000,6 +3015,72 @@
         "years": "6+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10600439",
+        "key": "10600439",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "System Development Engineer II",
+        "url": "https://www.amazon.jobs/en/jobs/10600439/system-development-engineer-ii",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "139803",
+        "key": "139803",
+        "location": "Multiple Cities",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Photolithography Infrastructure Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=139803",
+        "work_type": "Hybrid",
+        "years": "1\u20133 yrs"
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "147673",
+        "key": "147673",
+        "location": "New York, US",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "Forward Deployed Architect - Contact Center as a Service (CCaaS)",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=147673",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "102663",
+        "key": "102663",
+        "location": "San Jose, California",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "AI Infrastructure Platform Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/102663",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-03"
