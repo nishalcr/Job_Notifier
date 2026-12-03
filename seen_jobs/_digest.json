@@ -634,6 +634,16 @@
       "at": "Dec 03 04:11 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 04:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 04:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2844,6 +2854,38 @@
         "years": "8+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030695",
+        "key": "JR2030695",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Software Engineer, Client Platforms - Firmware and Hardware",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Staff-Software-Engineer--Client-Platforms---Firmware-and-Hardware_JR2030695",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031218",
+        "key": "2031218",
+        "location": "San Jose, California, US",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI Operations Engineering Technical Leader",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/AI-Operations-Engineering-Technical-Leader_2031218",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-03"
