@@ -304,6 +304,31 @@
       "at": "Dec 03 12:01 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:15 PM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:15 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:15 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:15 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:15 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1141,6 +1166,54 @@
         "years": ""
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620347",
+        "key": "10620347",
+        "location": "New York, New York",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Engineer - Simulation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10620347/software-engineer-simulation-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619478",
+        "key": "10619478",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Business Analyst II, Inventory, Long Term Planning and Forecasting",
+        "url": "https://www.amazon.jobs/en/jobs/10619478/business-analyst-ii-inventory-long-term-planning-and-forecasting",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170136",
+        "key": "3170136",
+        "location": "Spring, Texas, United States of America",
+        "posted": "2026-12-03",
+        "salary": "$93K\u2013$144K",
+        "source_posted": "Posted Today",
+        "title": "Software Systems Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Systems-Engineer_3170136-1",
+        "work_type": "",
+        "years": "2\u20134 yrs"
+      },
+      "slug": "hp"
     }
   ],
   "last_sent": "2026-12-03"
