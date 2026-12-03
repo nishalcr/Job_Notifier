@@ -514,6 +514,11 @@
       "at": "Dec 03 02:31 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 02:41 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2203,6 +2208,39 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620499",
+        "key": "10620499",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Senior Software Development Engineer, Foundational Compute Security",
+        "url": "https://www.amazon.jobs/en/jobs/10620499/senior-software-development-engineer-foundational-compute-security",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068691",
+        "key": "1970393557079356",
+        "location": "Redmond, Washington; +4 more",
+        "posted": "2026-12-03",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-03",
+        "team": "Firmware Engineering",
+        "title": "Principal Firmware Architect",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079356",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-03"
