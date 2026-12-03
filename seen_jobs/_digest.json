@@ -409,6 +409,11 @@
       "at": "Dec 03 01:12 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 01:22 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1642,6 +1647,22 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620164",
+        "key": "10620164",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, ADC2S",
+        "url": "https://www.amazon.jobs/en/jobs/10620164/software-development-engineer-adc2s",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-03"
