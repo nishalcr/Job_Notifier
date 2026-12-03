@@ -1574,6 +1574,21 @@
       "at": "Dec 03 02:01 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 02:11 AM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 02:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 02:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5065,6 +5080,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/87706583655424710",
         "work_type": "Remote",
         "years": ""
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "At Google, we \"Focus on the user and all else will follow.\" Our UX Engineers are versatile, passionate, and driven to advance the vision for our design teams. Comfortable working across discipline lines, you will develop products and prototypes that bring innovative ideas to life",
+        "job_id": "101358120025891526",
+        "key": "101358120025891526",
+        "location": "Kirkland, WA, USA; +2 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Design Systems",
+        "title": "Senior UX Engineer, Design Systems",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/101358120025891526",
+        "work_type": "Remote",
+        "years": "6+ yrs"
       },
       "slug": "google"
     }
