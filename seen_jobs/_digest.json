@@ -764,6 +764,11 @@
       "at": "Dec 02 05:32 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3662,6 +3667,23 @@
         "years": "8+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697588-3337",
+        "key": "200697588-3337",
+        "location": "Seattle",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "Camera Frameworks Engineer - Camera and Photos",
+        "url": "https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-02"
