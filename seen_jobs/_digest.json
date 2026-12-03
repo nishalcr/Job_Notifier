@@ -454,6 +454,31 @@
       "at": "Dec 03 02:01 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 02:11 PM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 02:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 02:12 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 02:12 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 02:12 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2044,6 +2069,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620483",
+        "key": "10620483",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "System Development Engineer II, CDX",
+        "url": "https://www.amazon.jobs/en/jobs/10620483/system-development-engineer-ii-cdx",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "There's no such thing as a \"safe system\" - only safer systems. Our Security team works to create and maintain the safest operating environment for Google's users and developers. As a Security Engineer, you help protect network boundaries, keep computer systems and network devices",
+        "job_id": "102993368694301382",
+        "key": "102993368694301382",
+        "location": "New York, NY, USA; +2 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Digital Forensics",
+        "title": "Senior Security Engineer, Digital Forensics",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/102993368694301382",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-03"
