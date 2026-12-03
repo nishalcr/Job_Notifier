@@ -1359,6 +1359,31 @@
       "at": "Dec 03 12:02 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:11 AM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:11 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4796,6 +4821,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/98616487782032070",
         "work_type": "Remote",
         "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "141493043218784966",
+        "key": "141493043218784966",
+        "location": "Goleta, CA, USA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Materials and TLS / Quantum AI",
+        "title": "Research Scientist, Materials and TLS, Quantum AI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/141493043218784966",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Google Cloud Consulting Professional Services team guides customers through the moments that matter most in their cloud journey to help businesses thrive. We help customers transform and evolve their business through the use of Google\u2019s global network, web-scale data centers,",
+        "job_id": "82119415318880966",
+        "key": "82119415318880966",
+        "location": "San Francisco, CA, USA; +2 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Professional Services",
+        "title": "Cloud Engineer II, AI/ML, Professional Services, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/82119415318880966",
+        "work_type": "Remote",
+        "years": "6+ yrs"
       },
       "slug": "google"
     }
