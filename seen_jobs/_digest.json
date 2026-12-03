@@ -5503,6 +5503,38 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619922",
+        "key": "10619922",
+        "location": "New York, New York",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Senior Applied Scientist, Prime Video - Ads Science",
+        "url": "https://www.amazon.jobs/en/jobs/10619922/senior-applied-scientist-prime-video-ads-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619921",
+        "key": "10619921",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Applied Scientist, Prime Video - Ads Science",
+        "url": "https://www.amazon.jobs/en/jobs/10619921/applied-scientist-prime-video-ads-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-02"
