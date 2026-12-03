@@ -369,6 +369,11 @@
       "at": "Dec 03 12:32 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:42 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1339,6 +1344,88 @@
         "years": "7+ yrs"
       },
       "slug": "cvs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620393",
+        "key": "10620393",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "AWS Application Security Engineer, AppSec - SW",
+        "url": "https://www.amazon.jobs/en/jobs/10620393/aws-application-security-engineer-appsec-sw",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620390",
+        "key": "10620390",
+        "location": "USA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Sr Offensive Security Engineer (Remote), Specialized Businesses Security (SBS) Threat Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10620390/sr-offensive-security-engineer-remote-specialized-businesses-security-sbs-threat-operations",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069791",
+        "key": "1970393557114471",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-03",
+        "team": "Software Engineering",
+        "title": "Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114471",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069522",
+        "key": "1970393557113296",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-03",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113296",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173872",
+        "key": "R173872",
+        "location": "San Jose",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr. Software Development Engineer",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Software-Development-Engineer_R173872",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-03"
