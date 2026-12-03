@@ -1,5 +1,38 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 03 08:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 08:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 08:11 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812025",
+        "key": "210812025",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-03",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-03",
+        "title": "Lead Software Engineer- Python/SQL",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812025",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    }
+  ],
   "last_sent": "2026-12-03"
 }
