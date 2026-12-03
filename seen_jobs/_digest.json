@@ -1099,6 +1099,21 @@
       "at": "Dec 02 09:22 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:42 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 09:42 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4368,6 +4383,24 @@
         "years": "2+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you will help make Google Cloud Data Centers Supply Chain and Operations exceptional by enabling AI-powered, data-informed decision making and execution.You will develop AI, ML, statistical models and provide prescriptive insights to help supply chain and Data cente",
+        "job_id": "79302466528518854",
+        "key": "79302466528518854",
+        "location": "Atlanta, GA, USA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Supply Chain and Data Centers",
+        "title": "Staff Product Data Scientist, Supply Chain and Data Centers",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/79302466528518854",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-02"
