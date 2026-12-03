@@ -4431,6 +4431,23 @@
         "years": "10+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068473",
+        "key": "1970393557078459",
+        "location": "Annapolis Junction, Maryland; +1 more",
+        "posted": "2026-12-03",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-03",
+        "team": "Cloud Network Engineering",
+        "title": "Cloud Network Engineer - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078459",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
