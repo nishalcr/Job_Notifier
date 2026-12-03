@@ -6,7 +6,7 @@
     "status": "broken"
   },
   "capitalone": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "cisco": {
@@ -23,12 +23,6 @@
   },
   "disney": {
     "broken_since": "2026-12-02T22:22:05+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "hp": {
-    "broken_since": "2026-12-02T22:11:10+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
