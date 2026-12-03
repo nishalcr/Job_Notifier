@@ -769,6 +769,31 @@
       "at": "Dec 02 05:41 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:51 PM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:51 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:52 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:52 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:52 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3684,6 +3709,55 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617820",
+        "key": "10617820",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Senior Software Development Engineer, AWS EC2 Hyperplane",
+        "url": "https://www.amazon.jobs/en/jobs/10617820/senior-software-development-engineer-aws-ec2-hyperplane",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8415139",
+        "key": "8415139",
+        "location": "Remote - United States",
+        "posted": "2026-12-03",
+        "salary": "$191K\u2013$267K",
+        "source_posted": "2026-12-02",
+        "title": "Full-Stack Software Engineer, Signals",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200063415",
+        "key": "1970393557045558",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-03",
+        "team": "Software Engineering",
+        "title": "Software Engineer - Red Team",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-02"
