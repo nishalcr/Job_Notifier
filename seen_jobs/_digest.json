@@ -809,6 +809,16 @@
       "at": "Dec 02 06:12 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 06:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 06:21 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3789,6 +3799,70 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619591",
+        "key": "10619591",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Network Observability, Leo Networking Software",
+        "url": "https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R0842786",
+        "key": "R0842786",
+        "location": "Work At Home-New York",
+        "posted": "2026-12-03",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Application Security Engineer \u2013 AI & Agentic Systems",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-New-York/Principal-Application-Security-Engineer---AI---Agentic-Systems_R0842786",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1005840",
+        "key": "R1005840",
+        "location": "2 Locations",
+        "posted": "2026-12-03",
+        "salary": "$230K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006132",
+        "key": "R1006132",
+        "location": "2 Locations",
+        "posted": "2026-12-03",
+        "salary": "$230K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Network-Engineer-5_R1006132-1",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-02"
