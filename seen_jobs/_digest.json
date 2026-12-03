@@ -1224,6 +1224,21 @@
       "at": "Dec 02 10:32 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 10:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 10:41 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4577,6 +4592,24 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google is proud to boast a network that provides service to millions of Internet users around the world. The Network Engineering team is responsible for operating that network reliably and at scale. As a member of the team, you have a direct impact on design and feature enhanceme",
+        "job_id": "118363716616889030",
+        "key": "118363716616889030",
+        "location": "Thornton, CO, USA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "WAN Building Block Platform / Google Global Networking WANForms",
+        "title": "Senior Networking Engineer, WAN Building Block Platform, Google Global Networking WANForms",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/118363716616889030",
+        "work_type": "Remote",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-02"
