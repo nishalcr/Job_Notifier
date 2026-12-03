@@ -1854,6 +1854,16 @@
       "at": "Dec 03 04:52 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 05:01 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 05:01 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
