@@ -44,6 +44,21 @@
       "at": "Dec 03 08:32 AM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -94,6 +109,54 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620012",
+        "key": "10620012",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, FinTech",
+        "url": "https://www.amazon.jobs/en/jobs/10620012/software-development-engineer-fintech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370059",
+        "key": "JR370059",
+        "location": "6 Locations",
+        "posted": "2026-12-03",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Lead Software Engineer - Platform Services",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210805609",
+        "key": "210805609",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Senior Lead Software Engineer - Network Infrastructure",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805609",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-03"
