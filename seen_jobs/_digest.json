@@ -434,6 +434,21 @@
       "at": "Dec 03 01:32 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 01:48 PM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 01:49 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 01:49 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1747,6 +1762,251 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620444",
+        "key": "10620444",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Foundational Compute Security",
+        "url": "https://www.amazon.jobs/en/jobs/10620444/software-development-engineer-foundational-compute-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1469513825336753",
+        "key": "1469513825336753",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Machine Learning Software Engineer, Agent Transformation Accelerator",
+        "url": "https://www.metacareers.com/profile/job_details/1469513825336753",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369136",
+        "key": "JR369136",
+        "location": "4 Locations",
+        "posted": "2026-12-03",
+        "salary": "$99K\u2013$150K",
+        "source_posted": "Posted Today",
+        "title": "Senior Success Guide-Analytics (Government)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Seattle/Senior-Success-Guide-Analytics--Government-_JR369136",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289822",
+        "key": "JR0289822",
+        "location": "US, Arizona, Phoenix",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Ocotillo Technology Fabrication Module Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Ocotillo-Technology-Fabrication-Module-Engineer_JR0289822",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289632",
+        "key": "JR0289632",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "EDA Tools Software Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0289632",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289599",
+        "key": "JR0289599",
+        "location": "US, Arizona, Phoenix",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "TCM Module Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/TCM-Module-Engineer_JR0289599",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43960",
+        "key": "790319878697",
+        "location": "Remote, United States",
+        "posted": "2026-12-03",
+        "salary": "$400K\u2013$680K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Security Engineer (L5) - SaaS Security",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319878697",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069795",
+        "key": "1970393557114480",
+        "location": "Multiple Locations",
+        "posted": "2026-12-03",
+        "salary": "$120K\u2013$304K",
+        "source_posted": "2026-12-03",
+        "team": "Penetration Testing",
+        "title": "Senior Security Engineer and Principal Security Engineer (Automation)",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114480",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200058289",
+        "key": "1970393557008604",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-03",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557008604",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350935",
+        "key": "350935",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-03",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-18",
+        "title": "Principal Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350935",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350950",
+        "key": "350950",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-03",
+        "salary": "$135K\u2013$306K",
+        "source_posted": "2026-11-18",
+        "title": "Lead Principal Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350950",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350665",
+        "key": "350665",
+        "location": "United States; +2 more",
+        "posted": "2026-12-03",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-11-16",
+        "title": "Oracle Principal Network Developer - ONSR",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350665",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104139634176",
+        "key": "104139634176",
+        "location": "Mountain View, California",
+        "posted": "2026-12-03",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104139634176",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104139634096",
+        "key": "104139634096",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-03",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Senior Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer/27595/104139634096",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104139634016",
+        "key": "104139634016",
+        "location": "Mountain View, California",
+        "posted": "2026-12-03",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff SW Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-sw-engineer/27595/104139634016",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-03"
