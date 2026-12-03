@@ -1974,6 +1974,21 @@
       "at": "Dec 03 06:22 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 06:32 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 06:32 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 06:32 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
