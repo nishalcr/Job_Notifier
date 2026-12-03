@@ -432,6 +432,57 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697708-3337",
+        "key": "200697708-3337",
+        "location": "Seattle",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Software and Services",
+        "title": "Software Engineer - Compute Networking",
+        "url": "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10608837",
+        "key": "10608837",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, Leo Commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10608837/software-development-engineer-leo-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "27968373952839214",
+        "key": "27968373952839214",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Security / Engineering",
+        "title": "Offensive Security Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/27968373952839214",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-03"
