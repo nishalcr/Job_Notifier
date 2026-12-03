@@ -354,6 +354,21 @@
       "at": "Dec 03 12:25 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:32 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:32 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 12:32 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1289,6 +1304,41 @@
         "years": "8+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620378",
+        "key": "10620378",
+        "location": "Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Wireless Security Engineer II, Wireless Security",
+        "url": "https://www.amazon.jobs/en/jobs/10620378/wireless-security-engineer-ii-wireless-security",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1114241",
+        "key": "R1114241",
+        "location": "Work at Home, North Carolina, United States",
+        "posted": "2026-12-03",
+        "salary": "$107K\u2013$213K",
+        "source_posted": "",
+        "team": "Data and Analytics",
+        "title": "Staff Data Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1114241/Staff-Data-Engineer",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2026-12-03"
