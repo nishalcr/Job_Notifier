@@ -1649,6 +1649,26 @@
       "at": "Dec 03 02:51 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 03:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 03:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 03:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 03:12 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5174,6 +5194,24 @@
         "team": "Applied AI / Google Cloud",
         "title": "Forward Deployed Engineer III, Applied AI, Google Cloud",
         "url": "https://www.google.com/about/careers/applications/jobs/results/139733274858529478",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Trust and Safety Cloud AI team is the vanguard of Cloud AI security and safety. Our mission is to safeguard users, protect the integrity of our platforms, and ensure the responsible deployment of AI products at global scale. We operate at the critical intersection of AI resea",
+        "job_id": "73344762773414598",
+        "key": "73344762773414598",
+        "location": "Washington D.C., DC, USA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Cloud AI Abuse and Security",
+        "title": "Senior Engineering Analyst, Cloud AI Abuse and Security",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/73344762773414598",
         "work_type": "Remote",
         "years": "5+ yrs"
       },
