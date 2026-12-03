@@ -1864,6 +1864,16 @@
       "at": "Dec 03 05:01 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 05:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 05:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5445,6 +5455,24 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "113497827908166342",
+        "key": "113497827908166342",
+        "location": "Sunnyvale, CA, USA; +1 more",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Cloud",
+        "title": "Staff Data Cloud Blackbelt Engineer, Data Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/113497827908166342",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-02"
