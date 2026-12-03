@@ -644,6 +644,21 @@
       "at": "Dec 03 04:21 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 04:31 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 04:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 04:31 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2886,6 +2901,70 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813975",
+        "key": "210813975",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Lead Software Engineer - Java, Spring, Kafka",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813975",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350173",
+        "key": "350173",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-03",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-11-10",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350173",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350175",
+        "key": "350175",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-03",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-11-10",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350175",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350179",
+        "key": "350179",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-03",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-11-10",
+        "title": "Lead Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350179",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-03"
