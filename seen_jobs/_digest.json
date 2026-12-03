@@ -709,6 +709,21 @@
       "at": "Dec 02 04:42 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:01 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 05:01 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 05:01 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3490,6 +3505,38 @@
         "years": ""
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619623",
+        "key": "10619623",
+        "location": "North Reading, Massachusetts",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "Applied Scientist, Mobile Manipulation Robotics (I/O)",
+        "url": "https://www.amazon.jobs/en/jobs/10619623/applied-scientist-mobile-manipulation-robotics-i-o",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173802",
+        "key": "R173802",
+        "location": "4 Locations",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Engineer, Backend & AI Systems",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-02"
