@@ -839,6 +839,26 @@
       "at": "Dec 02 06:41 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 02 06:50 PM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 06:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 06:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 02 06:51 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3899,6 +3919,38 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619593",
+        "key": "10619593",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Senior Software Engineer, Amazon Leo - Network Observability",
+        "url": "https://www.amazon.jobs/en/jobs/10619593/senior-software-engineer-amazon-leo-network-observability",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352436",
+        "key": "352436",
+        "location": "United States",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352436",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-02"
