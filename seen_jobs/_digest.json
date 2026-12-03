@@ -294,6 +294,16 @@
       "at": "Dec 03 11:51 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:01 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 12:01 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1113,6 +1123,24 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1505453715043868",
+        "key": "1505453715043868",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-03",
+        "salary": "",
+        "source_posted": "",
+        "team": "Research",
+        "title": "Research Scientist, Central Applied Science",
+        "url": "https://www.metacareers.com/profile/job_details/1505453715043868",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-03"
