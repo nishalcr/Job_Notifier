@@ -2509,6 +2509,40 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2415511932187448",
+        "key": "2415511932187448",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA",
+        "title": "Backend Engineer (Technical Leadership), Product Risk & Compliance",
+        "url": "https://www.metacareers.com/profile/job_details/2415511932187448",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "108502",
+        "key": "108502",
+        "location": "San Jose, California",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "title": "ML Compiler Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/108502",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-04"
