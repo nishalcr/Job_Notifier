@@ -604,6 +604,11 @@
       "at": "Dec 04 02:41 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 02:51 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2134,6 +2139,56 @@
         "years": "12+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697592-0836",
+        "key": "200697592-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Machine Learning and Computer Vision Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697592-0836/machine-learning-and-computer-vision-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74994",
+        "key": "74994",
+        "location": "United States",
+        "posted": "2026-12-04",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-04",
+        "title": "Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74994",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068735",
+        "key": "1970393557079446",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-04",
+        "team": "Software Engineering",
+        "title": "Sr. Software Engineer - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079446",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-04"
