@@ -529,6 +529,16 @@
       "at": "Dec 04 01:41 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 02:01 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 02:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1842,6 +1852,38 @@
         "years": "5+ yrs"
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621444",
+        "key": "10621444",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Systems Development Engineer II, Managed Operations (MO); AWS Operations Management (AWSOM) Team",
+        "url": "https://www.amazon.jobs/en/jobs/10621444/systems-development-engineer-ii-managed-operations-mo-aws-operations-management-awsom-team",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621452",
+        "key": "10621452",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist II, Amazon Customer Service",
+        "url": "https://www.amazon.jobs/en/jobs/10621452/applied-scientist-ii-amazon-customer-service",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-04"
