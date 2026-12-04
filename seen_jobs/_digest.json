@@ -344,6 +344,16 @@
       "at": "Dec 04 11:41 AM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:51 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 11:52 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1016,6 +1026,70 @@
         "years": "4+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621313",
+        "key": "10621313",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer II, Amazon Foundational Security Services",
+        "url": "https://www.amazon.jobs/en/jobs/10621313/software-development-engineer-ii-amazon-foundational-security-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621309",
+        "key": "10621309",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer II, Amazon Teams",
+        "url": "https://www.amazon.jobs/en/jobs/10621309/software-development-engineer-ii-amazon-teams",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617428",
+        "key": "10617428",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Sr. Software Development Engineer (Level 6), AWS Field Experience (AFX)",
+        "url": "https://www.amazon.jobs/en/jobs/10617428/sr-software-development-engineer-level-6-aws-field-experience-afx",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352871",
+        "key": "352871",
+        "location": "United States",
+        "posted": "2026-12-04",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-04",
+        "title": "Principal Platform Software Engineer- Oracle Health- US citizenship Required",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352871",
+        "work_type": "",
+        "years": "7\u20139 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-04"
