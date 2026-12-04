@@ -759,6 +759,16 @@
       "at": "Dec 04 04:41 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 04:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2602,6 +2612,71 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352875",
         "work_type": "",
         "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "143388",
+        "key": "143388",
+        "location": "Yorktown Heights, US",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Research",
+        "title": "Member of Technical Staff - AI",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=143388",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352387",
+        "key": "352387",
+        "location": "Seattle, WA, United States; +3 more",
+        "posted": "2026-12-04",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Machine Learning Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352387",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352128",
+        "key": "352128",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-04",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352128",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352135",
+        "key": "352135",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-04",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352135",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "oracle"
     }
