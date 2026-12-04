@@ -1924,6 +1924,21 @@
       "at": "Dec 04 07:42 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 07:51 AM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 07:51 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 07:51 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5454,6 +5469,22 @@
         "years": "10+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006933",
+        "key": "R1006933",
+        "location": "Plano, TX",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006933-2",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-03"
