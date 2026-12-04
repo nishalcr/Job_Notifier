@@ -289,6 +289,21 @@
       "at": "Dec 04 11:02 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 11:11 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:12 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -832,6 +847,54 @@
         "years": ""
       },
       "slug": "atlassian"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621244",
+        "key": "10621244",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Principal Applied Scientist, Amazon Devices",
+        "url": "https://www.amazon.jobs/en/jobs/10621244/principal-applied-scientist-amazon-devices",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031413",
+        "key": "2031413",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Embedded Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Embedded-Software-Engineer_2031413",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031848",
+        "key": "2031848",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "$138K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Site Reliability Engineer, San Francisco OR San Jose, CA, Hybrid",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Site-Reliability-Engineer--San-Francisco-OR-San-Jose--CA--Hybrid_2031848",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-04"
