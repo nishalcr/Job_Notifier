@@ -69,6 +69,16 @@
       "at": "Dec 04 08:22 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 08:31 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 08:32 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -87,6 +97,25 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1091636",
+        "key": "R1091636",
+        "location": "Available in 8 locations",
+        "posted": "2026-12-04",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Principal Architect",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1091636/Principal-Architect",
+        "work_type": "Hybrid",
+        "years": "15+ yrs"
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2026-12-04"
