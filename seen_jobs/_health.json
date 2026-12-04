@@ -1,4 +1,8 @@
 {
+  "adobe": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "capitalone": {
     "broken_since": "2026-12-04T16:22:37+00:00",
     "consecutive_failures": 3,
@@ -11,18 +15,14 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "cvs_wd": {
-    "broken_since": "2026-12-04T16:31:09+00:00",
+  "disney": {
+    "broken_since": "2026-12-04T17:21:51+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "disney": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "intel": {
-    "consecutive_failures": 2,
+  "hp": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "paloalto": {
@@ -32,8 +32,10 @@
     "status": "broken"
   },
   "paypal": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-04T17:21:53+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "redhat": {
     "broken_since": "2026-12-04T16:51:37+00:00",
@@ -41,12 +43,14 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "salesforce": {
-    "consecutive_failures": 2,
+  "samsung": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "yahoo": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-04T17:22:04+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   }
 }
