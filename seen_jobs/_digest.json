@@ -404,6 +404,16 @@
       "at": "Dec 04 12:21 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 12:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1289,6 +1299,22 @@
         "years": "6+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006995",
+        "key": "R1006995",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Associate, Business Analyst - Premium Product Strategy",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate--Business-Analyst---Premium-Product-Strategy_R1006995",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-04"
