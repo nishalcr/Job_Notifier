@@ -254,6 +254,26 @@
       "at": "Dec 04 10:42 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 10:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 10:51 AM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 10:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 10:52 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -715,6 +735,39 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017541",
+        "key": "26017541",
+        "location": "Phoenix, AZ, United States; +3 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "title": "Senior Cybersecurity Engineer II - Data Security",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017541",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067397",
+        "key": "1970393557073453",
+        "location": "Mountain View, California; +4 more",
+        "posted": "2026-12-04",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-04",
+        "team": "Firmware Engineering",
+        "title": "Principal Firmware Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557073453",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-04"
