@@ -904,6 +904,16 @@
       "at": "Dec 03 08:11 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:21 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 08:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
