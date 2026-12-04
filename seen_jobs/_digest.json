@@ -229,6 +229,31 @@
       "at": "Dec 04 10:32 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 10:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 10:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 10:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 10:41 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 10:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -592,6 +617,104 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200665456-0836",
+        "key": "200665456-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Automation and Triage Engineer, Siri",
+        "url": "https://jobs.apple.com/en-us/details/200665456-0836/automation-and-triage-engineer-siri?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621199",
+        "key": "10621199",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "System Development Engineer, DBS",
+        "url": "https://www.amazon.jobs/en/jobs/10621199/system-development-engineer-dbs",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210806384",
+        "key": "210806384",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-04",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-04",
+        "title": "Lead Software Engineer - Java or Python, Agentic AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806384",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148055",
+        "key": "148055",
+        "location": "Multiple Cities",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Engineer II - HashiCorp Terraform Stacks",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148055",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006548",
+        "key": "R1006548",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 5 (Go, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006840",
+        "key": "R1006840",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-04"
