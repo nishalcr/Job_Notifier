@@ -1354,6 +1354,11 @@
       "at": "Dec 04 01:31 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 01:51 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4576,6 +4581,39 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620779",
+        "key": "10620779",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Business Intelligence Engineer, AWF Exports Visibility Team",
+        "url": "https://www.amazon.jobs/en/jobs/10620779/business-intelligence-engineer-awf-exports-visibility-team",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "146313",
+        "key": "146313",
+        "location": "Multiple Cities",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Terraform Search HashiCorp",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=146313",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-03"
