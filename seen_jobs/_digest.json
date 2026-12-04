@@ -659,6 +659,21 @@
       "at": "Dec 04 03:22 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 03:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2354,6 +2369,39 @@
         "url": "https://www.amazon.jobs/en/jobs/10620476/software-dev-engineer-worldwide-returns-recommerce-seller-services",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200694955-3337",
+        "key": "200694955-3337",
+        "location": "Seattle",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-11-14",
+        "team": "Software and Services",
+        "title": "Senior AR/VR Software Engineer - UI Frameworks, Vision Products Software",
+        "url": "https://jobs.apple.com/en-us/details/200694955-3337/senior-ar-vr-software-engineer-ui-frameworks-vision-products-software?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621544",
+        "key": "10621544",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Amazon Dedicated Cloud Engineer, ADC2S",
+        "url": "https://www.amazon.jobs/en/jobs/10621544/amazon-dedicated-cloud-engineer-adc2s",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "amazon"
     }
