@@ -114,6 +114,21 @@
       "at": "Dec 04 09:01 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 09:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 09:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 09:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -215,6 +230,40 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "116477023383102150",
+        "key": "116477023383102150",
+        "location": "Mountain View, CA, USA; +2 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Embedded Systems/Firmware / Platforms and Devices",
+        "title": "Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116477023383102150",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75179",
+        "key": "75179",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-04",
+        "salary": "$74K\u2013$193K",
+        "source_posted": "2026-12-04",
+        "title": "VEV Test Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75179",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-04"
