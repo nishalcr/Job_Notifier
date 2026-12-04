@@ -539,6 +539,11 @@
       "at": "Dec 04 02:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 02:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1884,6 +1889,56 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621462",
+        "key": "10621462",
+        "location": "Austin, Texas",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer II, System Health",
+        "url": "https://www.amazon.jobs/en/jobs/10621462/software-development-engineer-ii-system-health",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621162",
+        "key": "10621162",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer, FinTech Intercompany",
+        "url": "https://www.amazon.jobs/en/jobs/10621162/software-development-engineer-fintech-intercompany",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Trust & Safety team members are tasked with identifying and taking on the biggest problems that challenge the safety and integrity of our products. They use technical know-how, excellent problem-solving skills, user insights, and proactive communication to protect users and our p",
+        "job_id": "122977061248606918",
+        "key": "122977061248606918",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Trust and Safety RAI Testing / Scaled Testing",
+        "title": "Staff Engineering Analyst, Trust and Safety RAI Testing, Scaled Testing",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/122977061248606918",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-04"
