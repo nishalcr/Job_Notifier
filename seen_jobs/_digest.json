@@ -929,6 +929,41 @@
       "at": "Dec 03 08:52 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 09:07 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:07 PM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:08 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:08 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:08 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:08 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 09:08 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3827,6 +3862,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069852",
+        "key": "1970393557114570",
+        "location": "Reston, Virginia; +4 more",
+        "posted": "2026-12-04",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-04",
+        "team": "Data Science",
+        "title": "Senior Data Scientist - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114570",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069850",
+        "key": "1970393557114568",
+        "location": "Reston, Virginia; +4 more",
+        "posted": "2026-12-04",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-04",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - CTJ -POLY",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114568",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-03"
