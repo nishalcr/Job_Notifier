@@ -1604,6 +1604,16 @@
       "at": "Dec 04 04:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 04:42 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:42 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4997,6 +5007,58 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "142192538772480710",
+        "key": "142192538772480710",
+        "location": "Reston, VA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Security Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/142192538772480710",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "88754624395125446",
+        "key": "88754624395125446",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Performance",
+        "title": "Staff Software Engineer, Performance",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/88754624395125446",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352390",
+        "key": "352390",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-04",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-02",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352390",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-03"
