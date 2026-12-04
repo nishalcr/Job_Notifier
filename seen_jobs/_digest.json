@@ -519,6 +519,16 @@
       "at": "Dec 04 01:32 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 01:41 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 01:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1702,6 +1712,86 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369872",
+        "key": "JR369872",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer (PMTS), Research & Insights",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Principal-Software-Engineer--PMTS---Research---Insights_JR369872",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210787522",
+        "key": "210787522",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-04",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-04",
+        "title": "Software Engineer III (Java/AWS)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787522",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017412",
+        "key": "26017412",
+        "location": "Sunrise, FL, United States; +1 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "title": "Sr Software Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017412",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351585",
+        "key": "351585",
+        "location": "United States",
+        "posted": "2026-12-04",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-11-25",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351585",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104185659840",
+        "key": "104185659840",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-04",
+        "salary": "$140K\u2013$190K",
+        "source_posted": "",
+        "title": "Software Engineer 2 - Data Platform",
+        "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2-data-platform/27595/104185659840",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-04"
