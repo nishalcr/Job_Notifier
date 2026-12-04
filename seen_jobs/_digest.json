@@ -844,6 +844,21 @@
       "at": "Dec 03 07:02 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 07:11 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 07:11 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 07:11 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3593,6 +3608,74 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697834-0157",
+        "key": "200697834-0157",
+        "location": "Austin",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200697834-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697834-0953",
+        "key": "200697834-0953",
+        "location": "Denver",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200697834-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697834-0776",
+        "key": "200697834-0776",
+        "location": "Elk Grove",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200697834-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697834-3337",
+        "key": "200697834-3337",
+        "location": "Seattle",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200697834-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-03"
