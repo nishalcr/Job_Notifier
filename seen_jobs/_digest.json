@@ -624,6 +624,11 @@
       "at": "Dec 04 03:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:11 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2305,6 +2310,22 @@
         "years": "7+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620476",
+        "key": "10620476",
+        "location": "San Francisco, California",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Dev Engineer, Worldwide Returns & ReCommerce Seller Services",
+        "url": "https://www.amazon.jobs/en/jobs/10620476/software-dev-engineer-worldwide-returns-recommerce-seller-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-04"
