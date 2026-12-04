@@ -1054,6 +1054,11 @@
       "at": "Dec 03 10:21 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 10:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4068,6 +4073,38 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352313",
+        "key": "352313",
+        "location": "United States",
+        "posted": "2026-12-04",
+        "salary": "$79K\u2013$166K",
+        "source_posted": "2026-12-01",
+        "title": "Marketing Technology Engineer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352313",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350421",
+        "key": "350421",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-04",
+        "salary": "$96K\u2013$264K",
+        "source_posted": "2026-11-12",
+        "title": "Lead Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350421",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-03"
