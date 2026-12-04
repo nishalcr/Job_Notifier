@@ -674,6 +674,11 @@
       "at": "Dec 04 03:31 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:41 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2404,6 +2409,38 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369871",
+        "key": "JR369871",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "$218K\u2013$401K",
+        "source_posted": "Posted Today",
+        "title": "Research Systems Architect",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Research-Systems-Architect_JR369871",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370010",
+        "key": "JR370010",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering LMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-04"
