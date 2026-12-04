@@ -79,6 +79,21 @@
       "at": "Dec 04 08:32 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:41 AM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -116,6 +131,38 @@
         "years": "15+ yrs"
       },
       "slug": "cvs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619635",
+        "key": "10619635",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist III , AWS Continuum",
+        "url": "https://www.amazon.jobs/en/jobs/10619635/applied-scientist-iii-aws-continuum",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10591688",
+        "key": "10591688",
+        "location": "Hawthorne, California",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 2, 2026",
+        "title": "AI Platform Data Engineer, Ring, Agent Platform Organization",
+        "url": "https://www.amazon.jobs/en/jobs/10591688/ai-platform-data-engineer-ring-agent-platform-organization",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-04"
