@@ -469,6 +469,11 @@
       "at": "Dec 04 12:51 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 01:01 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1439,6 +1444,22 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811817",
+        "key": "210811817",
+        "location": "NY, United States",
+        "posted": "2026-12-04",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-04",
+        "title": "Software Engineer III (Java/React)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811817",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-04"
