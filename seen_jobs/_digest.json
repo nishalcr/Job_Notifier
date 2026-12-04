@@ -889,6 +889,16 @@
       "at": "Dec 03 07:41 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 08:02 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 08:02 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3754,6 +3764,23 @@
         "years": "6+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069282",
+        "key": "1970393557109260",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-04",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-04",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer, AI Gateway (AI Infrastructure & Performance)",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109260",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-03"
