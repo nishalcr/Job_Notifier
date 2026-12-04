@@ -1084,6 +1084,26 @@
       "at": "Dec 03 10:51 PM",
       "company": "Salesforce",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 11:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 11:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 11:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 11:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4130,6 +4150,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620733",
+        "key": "10620733",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
+        "url": "https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-03"
