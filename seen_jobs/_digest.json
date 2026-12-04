@@ -804,6 +804,16 @@
       "at": "Dec 03 06:39 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 06:43 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 06:44 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3535,6 +3545,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10620661/applied-scientist-internal-audit",
         "work_type": "",
         "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620667",
+        "key": "10620667",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10620667/applied-scientist-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
       },
       "slug": "amazon"
     }
