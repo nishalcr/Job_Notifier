@@ -474,6 +474,11 @@
       "at": "Dec 04 01:01 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 01:12 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1460,6 +1465,54 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619561",
+        "key": "10619561",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer, Amazon Leo e-commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10619561/software-development-engineer-amazon-leo-e-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621407",
+        "key": "10621407",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer II, AWS Global Bill Generation",
+        "url": "https://www.amazon.jobs/en/jobs/10621407/software-development-engineer-ii-aws-global-bill-generation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621406",
+        "key": "10621406",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer II, AWS Global Bill Generation",
+        "url": "https://www.amazon.jobs/en/jobs/10621406/software-development-engineer-ii-aws-global-bill-generation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-04"
