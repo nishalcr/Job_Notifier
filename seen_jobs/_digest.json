@@ -154,6 +154,26 @@
       "at": "Dec 04 09:31 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 09:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 09:51 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 09:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 09:51 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -419,6 +439,54 @@
         "years": "2+ yrs"
       },
       "slug": "stripe"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621038",
+        "key": "10621038",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
+        "url": "https://www.amazon.jobs/en/jobs/10621038/embedded-software-engineer-amazon-leo-government-alg-software",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621039",
+        "key": "10621039",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Embedded Software Engineer, Amazon Leo Government, ALG Software",
+        "url": "https://www.amazon.jobs/en/jobs/10621039/embedded-software-engineer-amazon-leo-government-alg-software",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621040",
+        "key": "10621040",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Dev Engineer II, OMHS SCS",
+        "url": "https://www.amazon.jobs/en/jobs/10621040/software-dev-engineer-ii-omhs-scs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-04"
