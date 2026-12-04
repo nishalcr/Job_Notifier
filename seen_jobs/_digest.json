@@ -3433,6 +3433,74 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620657",
+        "key": "10620657",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer, Amazon Leo Network Services",
+        "url": "https://www.amazon.jobs/en/jobs/10620657/software-development-engineer-amazon-leo-network-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Engineering at Uber means building for real world impact under real world constraints. As a Senior Software Engineer Computer Vision on the Applied AI team, you will partner with engineering, product, and data science organizations across Uber to architect and scal",
+        "job_id": "305659",
+        "key": "305659",
+        "location": "Sunnyvale, California; +2 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Engineer",
+        "title": "Sr Software Engineer - Computer Vision",
+        "url": "https://jobs.uber.com/en/jobs/305659/",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team About the Team As a Senior Software Engineer on the Uber Eats Feed team at Uber, you will play a key role in building and scaling Uber's feed products and its underlying platform. The Uber Eats Feed team is responsible for the personalized, curated experie",
+        "job_id": "305444",
+        "key": "305444",
+        "location": "San Francisco, California; +2 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-03",
+        "team": "Engineer",
+        "title": "Sr Software Engineer - Engineer",
+        "url": "https://jobs.uber.com/en/jobs/305444/",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030623",
+        "key": "JR2030623",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Infrastructure Engineer - Infrastructure Security and Core Services",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Infrastructure-Engineer---Infrastructure-Security-and-Core-Services_JR2030623",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-03"
