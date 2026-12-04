@@ -609,6 +609,21 @@
       "at": "Dec 04 02:51 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:01 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:01 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2189,6 +2204,107 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697977-3577",
+        "key": "200697977-3577",
+        "location": "San Francisco",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Software Engineer, Apple Services Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697977-3337",
+        "key": "200697977-3337",
+        "location": "Seattle",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Software Engineer, Apple Services Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697987-3577",
+        "key": "200697987-3577",
+        "location": "San Francisco",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Services Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697987-3577/senior-software-engineer-apple-services-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697987-3337",
+        "key": "200697987-3337",
+        "location": "Seattle",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Services Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697987-3337/senior-software-engineer-apple-services-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697993-0836",
+        "key": "200697993-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Senior Security Analyst - Apple Services Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210801002",
+        "key": "210801002",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-04",
+        "salary": "$195K\u2013$285K",
+        "source_posted": "2026-12-04",
+        "title": "Chief Of Staff - Client Onboarding & Documents Engineering (C.O.D.E.)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801002",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-04"
