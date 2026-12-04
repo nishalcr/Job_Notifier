@@ -1514,6 +1514,31 @@
       "at": "Dec 04 03:32 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 03:41 AM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 03:41 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:41 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 03:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4785,6 +4810,60 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "138425062179906246",
+        "key": "138425062179906246",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Embedded Systems / Silicon",
+        "title": "Senior Software Engineer, Embedded Systems, Silicon",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/138425062179906246",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Like Google's own ambitions, the work of a Software Engineer goes beyond just Search. Software Engineering Managers have not only the technical expertise to take on and provide technical leadership to major projects, but also manage a team of Engineers. You not only optimize your",
+        "job_id": "74664932640989894",
+        "key": "74664932640989894",
+        "location": "San Jose, CA, USA; +7 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Open Source Security Team",
+        "title": "Senior Staff Software Engineer, Google Open Source Security Team",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/74664932640989894",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "139428366540251846",
+        "key": "139428366540251846",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering Productivity / Google Cloud Business Platform",
+        "title": "Staff Software Engineer, Engineering Productivity, Google Cloud Business Platform",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139428366540251846",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-03"
