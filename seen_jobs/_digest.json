@@ -3796,6 +3796,22 @@
         "years": "8+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620694",
+        "key": "10620694",
+        "location": "New York, New York",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist, Sponsored Products and Brands Off-Search",
+        "url": "https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-03"
