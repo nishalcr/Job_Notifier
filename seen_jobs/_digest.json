@@ -394,6 +394,16 @@
       "at": "Dec 04 12:11 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:21 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:21 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1231,6 +1241,54 @@
         "years": "6+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621352",
+        "key": "10621352",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist, Automated Vehicle Testing",
+        "url": "https://www.amazon.jobs/en/jobs/10621352/applied-scientist-automated-vehicle-testing",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289833",
+        "key": "JR0289833",
+        "location": "US, New Mexico, Albuquerque",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "NM Cross Module Support (CMS) Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/NM-Cross-Module-Support--CMS--Engineer_JR0289833-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342756",
+        "key": "342756",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-04",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-04",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342756",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-04"
