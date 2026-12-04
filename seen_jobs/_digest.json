@@ -729,6 +729,26 @@
       "at": "Dec 03 05:35 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 05:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 05:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 05:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 05:42 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3264,6 +3284,23 @@
         "years": "7+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697414-0157",
+        "key": "200697414-0157",
+        "location": "Austin",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "DevOps Engineer, G&A Solutions Engineering (GSE)",
+        "url": "https://jobs.apple.com/en-us/details/200697414-0157/devops-engineer-g-a-solutions-engineering-gse?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-03"
