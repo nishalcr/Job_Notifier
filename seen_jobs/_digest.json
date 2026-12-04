@@ -1879,6 +1879,21 @@
       "at": "Dec 04 07:21 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 07:31 AM",
+      "company": "Salesforce",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 07:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 07:31 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5389,6 +5404,22 @@
         "source_posted": "2026-12-04",
         "title": "Senior Principal Software Engineer - Data Platform Engineering and Resiliency",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812754",
+        "work_type": "Onsite",
+        "years": "10+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812752",
+        "key": "210812752",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-04",
+        "salary": "$204K\u2013$325K",
+        "source_posted": "2026-12-04",
+        "title": "Sr. Principal Software Engineer - Applications - IAM Data Services",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812752",
         "work_type": "Onsite",
         "years": "10+ yrs"
       },
