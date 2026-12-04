@@ -364,6 +364,36 @@
       "at": "Dec 04 12:02 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 12:11 PM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:11 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:11 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1132,6 +1162,75 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697255-0670",
+        "key": "200697255-0670",
+        "location": "Culver City",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Software and Services",
+        "title": "Sr. Network Services Engineer, Infrastructure Services",
+        "url": "https://jobs.apple.com/en-us/details/200697255-0670/sr-network-services-engineer-infrastructure-services?team=SFTWR",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "77965803986526918",
+        "key": "77965803986526918",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI / Google Ads",
+        "title": "Senior Software Engineer, AI/ML GenAI, Google Ads",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77965803986526918",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "72098809940714182",
+        "key": "72098809940714182",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Search",
+        "title": "Software Engineer III, Infrastructure, Search",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/72098809940714182",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2022465",
+        "key": "JR2022465",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Research Scientist - Generative World Models for Autonomous Driving and Physical AI",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Research-Scientist---Generative-World-Models-for-Autonomous-Driving-and-Physical-AI_JR2022465",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-04"
