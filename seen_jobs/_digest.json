@@ -274,6 +274,21 @@
       "at": "Dec 04 10:52 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 11:02 AM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:02 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 11:02 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -768,6 +783,55 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370016",
+        "key": "JR370016",
+        "location": "15 Locations",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Applied AI Architect (Lead/Principal) - Consumer Business Services",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Illinois---Chicago/Applied-AI-Architect--Lead-Principal----Consumer-Business-Services_JR370016",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811392",
+        "key": "210811392",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "title": "Software Engineer III - Automation",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811392",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Atlassian",
+      "job": {
+        "job_id": "27306",
+        "key": "27306",
+        "location": "San Francisco, United States",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Sales",
+        "title": "Senior Customer Success Architect (AI - Service Management)",
+        "url": "https://careers-americas.icims.com/jobs/27306/senior-customer-success-architect-%28ai---service-management%29/job",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "atlassian"
     }
   ],
   "last_sent": "2026-12-04"
