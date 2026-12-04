@@ -1784,6 +1784,11 @@
       "at": "Dec 04 06:22 AM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5247,6 +5252,24 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "190571",
+        "key": "190571",
+        "location": "New York, United States",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198",
+        "title": "Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198",
+        "url": "https://higher.gs.com/roles/190571",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-03"
