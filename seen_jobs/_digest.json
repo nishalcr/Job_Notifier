@@ -1639,6 +1639,41 @@
       "at": "Dec 04 05:01 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 05:12 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 05:12 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 05:12 AM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 05:12 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5084,6 +5119,24 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "111403464415683270",
+        "key": "111403464415683270",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Gemini",
+        "title": "Staff Software Engineer, Gemini",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/111403464415683270",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-03"
