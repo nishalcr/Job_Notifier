@@ -1254,6 +1254,31 @@
       "at": "Dec 04 12:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 12:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 12:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 12:41 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 12:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4316,6 +4341,24 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google\u2019s advertising measurement team focuses on combining data at scale with formal science to make this possible. Our science helps make advertising useful and delightful to our users, and valuable and results-driven for our advertisers and publishers. As a Data Scientist worki",
+        "job_id": "138709560813593286",
+        "key": "138709560813593286",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Ads Insights",
+        "title": "Research Data Scientist, Ads Insights",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/138709560813593286",
+        "work_type": "Remote",
+        "years": "3+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-03"
