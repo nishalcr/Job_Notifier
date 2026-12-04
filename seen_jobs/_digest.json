@@ -1574,6 +1574,16 @@
       "at": "Dec 04 04:02 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 04:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4931,6 +4941,42 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "This high-impact role requires an experienced data scientist to drive critical insights that inform the long-term strategy, product roadmap, and business model for Google\u2019s flagship consumer AI Plus, Pro and Ultra subscriptions and our core Google One storage subscriptions. In th",
+        "job_id": "77409313663918790",
+        "key": "77409313663918790",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "G1",
+        "title": "Staff Product Data Scientist, G1",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77409313663918790",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "94368181010735814",
+        "key": "94368181010735814",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery BigSearch",
+        "title": "Software Engineer III,  BigQuery BigSearch",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94368181010735814",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-03"
