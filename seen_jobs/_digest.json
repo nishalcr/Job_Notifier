@@ -1309,6 +1309,16 @@
       "at": "Dec 04 01:11 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 01:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 01:21 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4443,6 +4453,42 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Engineering at Uber means building for real world impact under real world constraints. As a L4 Backend on the Real Time Pricing team, you will build innovative products and scalable systems that power our global marketplace. Our systems produce real time d",
+        "job_id": "302438",
+        "key": "302438",
+        "location": "San Francisco, California; +2 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Engineer",
+        "title": "Software Engineer II - Backend",
+        "url": "https://jobs.uber.com/en/jobs/302438/",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We\u2019re building out a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners. This team is focused on the hardest",
+        "job_id": "305858",
+        "key": "305858",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Engineer",
+        "title": "Software Engineer II, Data Infrastructure - AV Labs",
+        "url": "https://jobs.uber.com/en/jobs/305858/",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-03"
