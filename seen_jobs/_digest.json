@@ -774,6 +774,16 @@
       "at": "Dec 03 05:52 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 03 06:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 03 06:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3342,6 +3352,87 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620655",
+        "key": "10620655",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Development Engineer, Amazon Leo Network Services",
+        "url": "https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620656",
+        "key": "10620656",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Sr. Software Development Engineer, Leo Network Services",
+        "url": "https://www.amazon.jobs/en/jobs/10620656/sr-software-development-engineer-leo-network-services",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75244",
+        "key": "75244",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-04",
+        "salary": "$167K\u2013$317K",
+        "source_posted": "2026-12-04",
+        "title": "Senior Staff Embedded Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75244",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069905",
+        "key": "1970393557114661",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-04",
+        "salary": "$98K\u2013$206K",
+        "source_posted": "2026-12-04",
+        "team": "Compliance",
+        "title": "Risk & Compliance Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114661",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025168",
+        "key": "JR-025168",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Software Engineer \u2013 Go and PKI for Next-Gen CA (Private PKI & Identity)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-Staff-Software-Engineer---Next-Gen-CA--Private-PKI---Identity-_JR-025168",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-03"
