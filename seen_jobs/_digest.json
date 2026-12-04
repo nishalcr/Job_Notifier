@@ -509,6 +509,16 @@
       "at": "Dec 04 01:21 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 01:32 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 01:32 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1560,6 +1570,138 @@
         "years": "5+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621429",
+        "key": "10621429",
+        "location": "Atlanta, Georgia",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Dev Engineer, ASBX - Pipelines",
+        "url": "https://www.amazon.jobs/en/jobs/10621429/software-dev-engineer-asbx-pipelines",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621431",
+        "key": "10621431",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Senior Software Engineer, TopHat",
+        "url": "https://www.amazon.jobs/en/jobs/10621431/senior-software-engineer-tophat",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "29231985269791524",
+        "key": "29231985269791524",
+        "location": "New York, NY",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Research / Artificial Intelligence",
+        "title": "Research Scientist - FAIR",
+        "url": "https://www.metacareers.com/profile/job_details/29231985269791524",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007022",
+        "key": "R1007022",
+        "location": "5 Locations",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI Engineer 5 (FM Hosting, LLM inference)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006964",
+        "key": "R1006964",
+        "location": "Richmond, VA",
+        "posted": "2026-12-04",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068201",
+        "key": "1970393557076192",
+        "location": "Multiple Locations; +8 more",
+        "posted": "2026-12-04",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-04",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076192",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067855",
+        "key": "1970393557075199",
+        "location": "Multiple Locations",
+        "posted": "2026-12-04",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-04",
+        "team": "Security Operations Engineering",
+        "title": "Senior Security Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075199",
+        "work_type": "Remote",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352215",
+        "key": "352215",
+        "location": "United States",
+        "posted": "2026-12-04",
+        "salary": "$96K\u2013$264K",
+        "source_posted": "2026-12-01",
+        "title": "Lead Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352215",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-04"
