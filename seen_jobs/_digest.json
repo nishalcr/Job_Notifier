@@ -689,6 +689,31 @@
       "at": "Dec 04 03:51 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 04:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:01 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:01 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:01 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 04:01 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2468,6 +2493,22 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173230",
+        "key": "R173230",
+        "location": "10 Locations",
+        "posted": "2026-12-04",
+        "salary": "$127K\u2013$261K",
+        "source_posted": "Posted Today",
+        "title": "Threat Intelligence / Reverse Engineering Investigator",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Threat-Intelligence---Reverse-Engineering-Investigator_R173230",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-04"
