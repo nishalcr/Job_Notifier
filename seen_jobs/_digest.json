@@ -569,6 +569,31 @@
       "at": "Dec 04 02:21 PM",
       "company": "Capital One",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 02:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 02:31 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 02:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 02:31 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 02:31 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1964,6 +1989,109 @@
         "years": "7+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Delivery Logistics is the brain of the company, planning all of the actions that must come together to enable a magical experience for customers of Eats, as well as new verticals such as grocery, retail, Uber Direct, and Uber Connect. Our team optimizes the problem",
+        "job_id": "305035",
+        "key": "305035",
+        "location": "New York City, New York",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Engineer",
+        "url": "https://jobs.uber.com/en/jobs/305035/",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role of Science End to end product development from a data, analytics, modeling, and experimentation perspective. Specifically, formulating ambiguous business problems, producing data insights, prototyping various machine learning & optimization & causal inference & mar",
+        "job_id": "305519",
+        "key": "305519",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Science",
+        "title": "Scientist II - Delivery Marketplace (Multiple Teams)",
+        "url": "https://jobs.uber.com/en/jobs/305519/",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139315",
+        "key": "R0139315",
+        "location": "2 Locations",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer (iOS)",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Senior-Software-Engineer--iOS-_R0139315",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069187",
+        "key": "1970393557108809",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-04",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-04",
+        "team": "Service Engineering",
+        "title": "Service Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557108809",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070030",
+        "key": "1970393557115279",
+        "location": "Mountain View, California; +1 more",
+        "posted": "2026-12-04",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-04",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115279",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "33082967-4ade-4094-a267-9bb670c70ec7",
+        "key": "33082967-4ade-4094-a267-9bb670c70ec7",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-04",
+        "salary": "$236K\u2013$339K",
+        "source_posted": "2026-12-04",
+        "team": "Engineering",
+        "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
+        "url": "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7",
+        "work_type": "Onsite",
+        "years": "10+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-04"
