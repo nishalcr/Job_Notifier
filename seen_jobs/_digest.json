@@ -329,6 +329,21 @@
       "at": "Dec 04 11:31 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 11:41 AM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -936,6 +951,71 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617884",
+        "key": "10617884",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Sr. Software Development Engineer, Leo Production Engineering Platforms",
+        "url": "https://www.amazon.jobs/en/jobs/10617884/sr-software-development-engineer-leo-production-engineering-platforms",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068252",
+        "key": "1970393557076338",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-04",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-04",
+        "team": "Software Engineering",
+        "title": "Software Engineer II- Copilot, Agents and Platforms",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076338",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104180951632",
+        "key": "104180951632",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-04",
+        "salary": "$194K\u2013$262K",
+        "source_posted": "",
+        "title": "Staff Data Scientist, Expert Products & Experiences",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-data-scientist-expert-products-and-experiences/27595/104180951632",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104180951584",
+        "key": "104180951584",
+        "location": "San Diego; +more",
+        "posted": "2026-12-04",
+        "salary": "$150K\u2013$202K",
+        "source_posted": "",
+        "title": "Senior Data Scientist - Intuit Customer Success",
+        "url": "https://jobs.intuit.com/job/san-diego/senior-data-scientist-intuit-customer-success/27595/104180951584",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-04"
