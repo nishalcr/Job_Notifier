@@ -337,6 +337,88 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620922",
+        "key": "10620922",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Applied Scientist, Alexa For Shopping",
+        "url": "https://www.amazon.jobs/en/jobs/10620922/applied-scientist-alexa-for-shopping",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620923",
+        "key": "10620923",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Sr. Applied Scientist, Alexa For Shopping",
+        "url": "https://www.amazon.jobs/en/jobs/10620923/sr-applied-scientist-alexa-for-shopping",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10606126",
+        "key": "10606126",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "November 16, 2026",
+        "title": "Software Engineer II, DaS FinTech Science",
+        "url": "https://www.amazon.jobs/en/jobs/10606126/software-engineer-ii-das-fintech-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "112884369139344070",
+        "key": "112884369139344070",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-04",
+        "salary": "",
+        "source_posted": "",
+        "team": "Core Query Optimization",
+        "title": "Software Engineer, Core Query Optimization",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/112884369139344070",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8289422",
+        "key": "8289422",
+        "location": "N/A",
+        "posted": "2026-12-04",
+        "salary": "$157K\u2013$286K",
+        "source_posted": "2026-12-04",
+        "title": "Frontend Engineer, Payments & Risk",
+        "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "stripe"
     }
   ],
   "last_sent": "2026-12-04"
