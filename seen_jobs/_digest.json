@@ -1329,6 +1329,21 @@
       "at": "Dec 05 12:02 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 12:21 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "at": "Dec 05 12:21 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 12:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Expecting value: line 1 column 1 (char 0)"
     }
   ],
   "jobs": [
