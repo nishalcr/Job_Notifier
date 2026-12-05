@@ -884,6 +884,26 @@
       "at": "Dec 04 06:22 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 06:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:31 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2958,6 +2978,70 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032802",
+        "key": "2032802",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-05",
+        "salary": "$192K\u2013$356K",
+        "source_posted": "Posted Today",
+        "title": "Lead Backend Engineer, AI Defense (Hybrid)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139314",
+        "key": "R0139314",
+        "location": "2 Locations",
+        "posted": "2026-12-05",
+        "salary": "$106K\u2013$173K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer, Backend Python",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139311",
+        "key": "R0139311",
+        "location": "Austin, Texas, United States of America",
+        "posted": "2026-12-05",
+        "salary": "$106K\u2013$157K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer, Backend Python",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139311",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139309",
+        "key": "R0139309",
+        "location": "2 Locations",
+        "posted": "2026-12-05",
+        "salary": "$130K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer, Backend Python",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer--Backend-Python_R0139309",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-04"
