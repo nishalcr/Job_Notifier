@@ -904,6 +904,16 @@
       "at": "Dec 04 06:31 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 06:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:41 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3042,6 +3052,22 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031213",
+        "key": "JR2031213",
+        "location": "2 Locations",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior AI Tools Engineer, SRE Operations - GeForce NOW",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-AI-Tools-Engineer--SRE-Operations---GeForce-NOW_JR2031213",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-04"
