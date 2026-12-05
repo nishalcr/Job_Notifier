@@ -1294,6 +1294,26 @@
       "at": "Dec 04 11:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 11:41 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 11:41 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3738,6 +3758,22 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8448683",
+        "key": "8448683",
+        "location": "San Francisco, CA; +1 more",
+        "posted": "2026-12-05",
+        "salary": "$131K\u2013$192K",
+        "source_posted": "2026-12-05",
+        "title": "Software Engineer, Compute",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
+        "work_type": "",
+        "years": "2\u20135 yrs"
+      },
+      "slug": "doordash"
     }
   ],
   "last_sent": "2026-12-04"
