@@ -1424,6 +1424,26 @@
       "at": "Dec 05 03:12 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 03:21 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 03:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 03:21 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 03:21 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
