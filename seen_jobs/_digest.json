@@ -989,6 +989,16 @@
       "at": "Dec 04 07:21 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 07:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 07:32 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3160,6 +3170,102 @@
         "years": "3+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352866",
+        "key": "352866",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-05",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-12-04",
+        "title": "Lead Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352866",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352867",
+        "key": "352867",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-05",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-12-04",
+        "title": "Senior Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352867",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352701",
+        "key": "352701",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-05",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-03",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352701",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352702",
+        "key": "352702",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-05",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-03",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352702",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352727",
+        "key": "352727",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-05",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-03",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352727",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351983",
+        "key": "351983",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-05",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351983",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-04"
