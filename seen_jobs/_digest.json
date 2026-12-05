@@ -1084,6 +1084,31 @@
       "at": "Dec 04 08:41 PM",
       "company": "Capital One",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 08:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:52 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:52 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:52 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 08:52 PM",
+      "company": "Capital One",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3383,6 +3408,39 @@
         "years": "5+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698017-3956",
+        "key": "200698017-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "2026-12-05",
+        "team": "Software and Services",
+        "title": "Systems Software Engineer, Vision Products Team",
+        "url": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
+        "work_type": "",
+        "years": "2\u20133 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621617",
+        "key": "10621617",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "December 5, 2026",
+        "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency",
+        "url": "https://www.amazon.jobs/en/jobs/10621617/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-04"
