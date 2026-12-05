@@ -824,6 +824,16 @@
       "at": "Dec 04 05:32 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:41 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 05:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2815,6 +2825,38 @@
         "years": "4+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007038",
+        "key": "R1007038",
+        "location": "3 Locations",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Data Analyst",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Data-Analyst_R1007038-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350870",
+        "key": "350870",
+        "location": "United States",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "2026-12-05",
+        "title": "Lead Principal Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350870",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-04"
