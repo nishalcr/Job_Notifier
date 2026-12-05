@@ -864,6 +864,26 @@
       "at": "Dec 04 06:11 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 06:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:21 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 06:22 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2921,6 +2941,23 @@
         "years": "5+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070026",
+        "key": "1970393557115246",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-05",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-05",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115246",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-04"
