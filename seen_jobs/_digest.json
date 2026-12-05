@@ -849,6 +849,11 @@
       "at": "Dec 04 05:52 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 06:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2888,6 +2893,24 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Delivery Matching is the brain of the company, planning all of the actions that must come together to enable a magical experience for customers of Eats, as well as new verticals such as grocery, retail, Uber Direct, and Uber Connect. Our team optimizes the problem",
+        "job_id": "305036",
+        "key": "305036",
+        "location": "New York City, New York",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "2026-12-04",
+        "team": "Engineer",
+        "title": "Sr Software Engineer",
+        "url": "https://jobs.uber.com/en/jobs/305036/",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-04"
