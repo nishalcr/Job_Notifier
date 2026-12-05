@@ -1064,6 +1064,26 @@
       "at": "Dec 04 08:32 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 08:41 PM",
+      "company": "Salesforce",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 08:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 08:41 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3347,6 +3367,22 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104198582032",
+        "key": "104198582032",
+        "location": "Mountain View, California",
+        "posted": "2026-12-05",
+        "salary": "$180K\u2013$244K",
+        "source_posted": "",
+        "title": "Senior AI Scientist - Fintech Risk AI/ML",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-fintech-risk-ai-ml/27595/104198582032",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-04"
