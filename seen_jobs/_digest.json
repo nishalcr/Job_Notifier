@@ -804,6 +804,26 @@
       "at": "Dec 04 05:21 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 05:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:32 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 04 05:32 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2762,6 +2782,39 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698026-0836",
+        "key": "200698026-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "2026-12-05",
+        "team": "Software and Services",
+        "title": "Incubation Software Engineer - Proactive",
+        "url": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104194109104",
+        "key": "104194109104",
+        "location": "Oakland, California",
+        "posted": "2026-12-05",
+        "salary": "$162K\u2013$220K",
+        "source_posted": "",
+        "title": "Senior Data Scientist - Engagement",
+        "url": "https://jobs.intuit.com/job/oakland/senior-data-scientist-engagement/27595/104194109104",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-04"
