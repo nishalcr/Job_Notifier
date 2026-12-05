@@ -319,6 +319,31 @@
       "at": "Dec 05 12:12 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 12:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 12:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 12:21 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 12:21 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 12:21 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -404,6 +429,54 @@
         "years": ""
       },
       "slug": "cvs"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1112525",
+        "key": "R1112525",
+        "location": "5 Locations",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer (Full Stack)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Massachusetts/Software-Development-Engineer--Full-Stack-_R1112525",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1112611",
+        "key": "R1112611",
+        "location": "6 Locations",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Full-Stack Software Engineer, Specialty Pharmacy",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Senior-Full-Stack-Software-Engineer--Specialty-Pharmacy_R1112611",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352527",
+        "key": "352527",
+        "location": "United States; +2 more",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "2026-12-05",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352527",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-05"
