@@ -259,6 +259,21 @@
       "at": "Dec 05 11:11 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 11:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 11:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 11:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -325,6 +340,25 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1111532",
+        "key": "R1111532",
+        "location": "Available in 6 locations",
+        "posted": "2026-12-05",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Principal Software Engineer - Specialty Pharmacy",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1111532/Principal-Software-Engineer-Specialty-Pharmacy",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2026-12-05"
