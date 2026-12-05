@@ -184,6 +184,16 @@
       "at": "Dec 05 10:11 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 10:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 10:21 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
