@@ -1139,6 +1139,11 @@
       "at": "Dec 04 09:21 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 04 09:31 PM",
+      "company": "Capital One",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3471,6 +3476,22 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289263",
+        "key": "JR0289263",
+        "location": "3 Locations",
+        "posted": "2026-12-05",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Graphics Software Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/Graphics-Software-Development-Engineer_JR0289263",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-04"
