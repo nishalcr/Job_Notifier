@@ -204,6 +204,16 @@
       "at": "Dec 06 10:51 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 06 11:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 06 11:01 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
