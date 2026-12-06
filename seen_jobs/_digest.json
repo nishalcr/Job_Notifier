@@ -574,6 +574,21 @@
       "at": "Dec 06 04:11 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 06 04:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 06 04:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 06 04:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -608,6 +623,38 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620684",
+        "key": "10620684",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-06",
+        "salary": "",
+        "source_posted": "December 6, 2026",
+        "title": "Software Development Engineer II, Leo Production Engineering Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10620684/software-development-engineer-ii-leo-production-engineering-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620681",
+        "key": "10620681",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-06",
+        "salary": "",
+        "source_posted": "December 6, 2026",
+        "title": "Software Development Engineer II, Leo Production Engineering Platforms",
+        "url": "https://www.amazon.jobs/en/jobs/10620681/software-development-engineer-ii-leo-production-engineering-platforms",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-06"
