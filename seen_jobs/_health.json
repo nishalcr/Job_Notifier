@@ -1,10 +1,4 @@
 {
-  "adobe": {
-    "broken_since": "2026-12-06T18:41:42+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
   "cisco": {
     "broken_since": "2026-12-06T18:31:21+00:00",
     "consecutive_failures": 3,
@@ -13,12 +7,6 @@
   },
   "cvs_wd": {
     "broken_since": "2026-12-06T18:41:00+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "disney": {
-    "broken_since": "2026-12-06T18:21:24+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
@@ -42,7 +30,7 @@
     "status": "broken"
   },
   "paloalto": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "paypal": {
