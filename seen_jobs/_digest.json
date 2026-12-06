@@ -1099,6 +1099,21 @@
       "at": "Dec 05 10:21 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 10:31 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 10:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 10:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1265,6 +1280,38 @@
         "years": "8+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621651",
+        "key": "10621651",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-06",
+        "salary": "",
+        "source_posted": "December 6, 2026",
+        "title": "Applied Scientist - GenAI, Trust and Store Integrity Science",
+        "url": "https://www.amazon.jobs/en/jobs/10621651/applied-scientist-genai-trust-and-store-integrity-science",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352615",
+        "key": "352615",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-06",
+        "salary": "$59K\u2013$118K",
+        "source_posted": "2026-12-03",
+        "title": "Site Reliability Engineer 1",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352615",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-05"
