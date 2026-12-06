@@ -934,6 +934,26 @@
       "at": "Dec 05 08:22 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 08:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 08:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 08:31 PM",
+      "company": "Dell",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 08:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1083,6 +1103,23 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068712",
+        "key": "1970393557079399",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-06",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-06",
+        "team": "Software Engineering",
+        "title": "Member of Technical Staff, Principal Software Engineer - Autopilot",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557079399",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-05"
