@@ -134,8 +134,30 @@
       "at": "Dec 06 09:51 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 06 10:02 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007036",
+        "key": "R1007036",
+        "location": "McLean, VA",
+        "posted": "2026-12-06",
+        "salary": "$230K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 5, Global Payment Network",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    }
+  ],
   "last_sent": "2026-12-06"
 }
