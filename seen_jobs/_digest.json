@@ -794,6 +794,16 @@
       "at": "Dec 05 06:01 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 05 06:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 05 06:11 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -927,6 +937,22 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006944",
+        "key": "R1006944",
+        "location": "McLean, VA",
+        "posted": "2026-12-06",
+        "salary": "$197K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-05"
