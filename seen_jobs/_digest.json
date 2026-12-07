@@ -114,6 +114,21 @@
       "at": "Dec 07 09:51 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:03 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:03 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:03 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -571,6 +586,23 @@
         "years": "15+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069864",
+        "key": "1970393557114593",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-07",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-07",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114593",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-07"
