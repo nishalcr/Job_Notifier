@@ -504,6 +504,16 @@
       "at": "Dec 07 03:33 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2854,6 +2864,38 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370690",
+        "key": "JR370690",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$218K\u2013$401K",
+        "source_posted": "Posted Today",
+        "title": "Product Security Architect",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Product-Security-Architect_JR370690",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370329",
+        "key": "JR370329",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$197K\u2013$314K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering PMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR370329",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-07"
