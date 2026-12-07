@@ -149,6 +149,21 @@
       "at": "Dec 07 10:36 AM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:42 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:42 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:42 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -770,6 +785,40 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "75320714017546950",
+        "key": "75320714017546950",
+        "location": "Seattle, WA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Protection",
+        "title": "Security Engineer, AI Protection",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/75320714017546950",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8445428",
+        "key": "8445428",
+        "location": "Remote - United States",
+        "posted": "2026-12-07",
+        "salary": "$191K\u2013$267K",
+        "source_posted": "2026-12-07",
+        "title": "Senior Product Security Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8445428",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-07"
