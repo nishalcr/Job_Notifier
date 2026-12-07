@@ -1,9 +1,7 @@
 {
-  "cisco": {
-    "broken_since": "2026-12-07T05:11:46+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "adobe": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "cvs_wd": {
     "broken_since": "2026-12-07T05:21:02+00:00",
@@ -12,22 +10,16 @@
     "status": "broken"
   },
   "disney": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "hp": {
-    "broken_since": "2026-12-07T05:11:46+00:00",
+    "broken_since": "2026-12-07T05:51:16+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
   "intel": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "nvidia": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-07T05:51:23+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "paloalto": {
     "broken_since": "2026-12-07T04:51:47+00:00",
@@ -36,12 +28,16 @@
     "status": "broken"
   },
   "paypal": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-07T05:51:22+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "redhat": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-07T05:51:30+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "samsung": {
     "broken_since": "2026-12-07T04:41:20+00:00",
