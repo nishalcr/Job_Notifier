@@ -1464,6 +1464,41 @@
       "at": "Dec 07 05:01 AM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:11 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1966,6 +2001,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/104331053438509766",
         "work_type": "Remote",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "143337053067584198",
+        "key": "143337053067584198",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering Productivity / Google Cloud Business Platform",
+        "title": "Senior Software Engineer, Engineering Productivity, Google Cloud Business Platform",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/143337053067584198",
+        "work_type": "Remote",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
