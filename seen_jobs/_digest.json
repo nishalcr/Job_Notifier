@@ -1349,6 +1349,11 @@
       "at": "Dec 07 03:32 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
