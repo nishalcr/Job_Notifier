@@ -439,6 +439,16 @@
       "at": "Dec 07 02:51 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:02 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2446,6 +2456,134 @@
         "years": "1+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139261",
+        "key": "R0139261",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139260",
+        "key": "R0139260",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0139260",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139262",
+        "key": "R0139262",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$106K\u2013$173K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer - Android",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139269",
+        "key": "R0139269",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer - Android",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139269",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139254",
+        "key": "R0139254",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$160K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer, iOS",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Staff-Software-Engineer--iOS_R0139254",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139266",
+        "key": "R0139266",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer - Android",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139274",
+        "key": "R0139274",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer - iOS",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Staff-Software-Engineer---iOS_R0139274",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139270",
+        "key": "R0139270",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - iOS",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer---iOS_R0139270",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-07"
