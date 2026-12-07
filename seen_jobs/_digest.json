@@ -1379,6 +1379,21 @@
       "at": "Dec 07 04:02 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 04:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 04:11 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1863,6 +1878,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/128404207693636294",
         "work_type": "Remote",
         "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "104331053438509766",
+        "key": "104331053438509766",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML Recommendations / Rankings",
+        "title": "Staff Software Engineer, AI/ML Recommendations, Rankings, Predictions",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/104331053438509766",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
