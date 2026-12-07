@@ -144,6 +144,11 @@
       "at": "Dec 07 10:23 AM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:36 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -701,6 +706,70 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622199",
+        "key": "10622199",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Data Scientist II, PubTech Data, Insights & Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10622199/data-scientist-ii-pubtech-data-insights-analytics",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622197",
+        "key": "10622197",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting",
+        "url": "https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809837",
+        "key": "210809837",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Senior Lead Software Engineer - Design Authority",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809837",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007013",
+        "key": "R1007013",
+        "location": "San Jose, CA",
+        "posted": "2026-12-07",
+        "salary": "$230K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Full-Stack-Engineer-5_R1007013-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
