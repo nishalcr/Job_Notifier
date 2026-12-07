@@ -609,6 +609,11 @@
       "at": "Dec 07 04:32 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3191,6 +3196,22 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370457",
+        "key": "JR370457",
+        "location": "3 Locations",
+        "posted": "2026-12-07",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Principal Backend Software Engineer, Agentforce Operations",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Principal-Backend-Software-Engineer--Agentforce-Operations_JR370457",
+        "work_type": "",
+        "years": "20+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-07"
