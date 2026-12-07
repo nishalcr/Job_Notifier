@@ -299,6 +299,21 @@
       "at": "Dec 07 12:51 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:01 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1818,6 +1833,54 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622580",
+        "key": "10622580",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Dev Engineer, Amazon Leo  AI Foundations",
+        "url": "https://www.amazon.jobs/en/jobs/10622580/software-dev-engineer-amazon-leo-ai-foundations",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10614055",
+        "key": "10614055",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "November 25, 2026",
+        "title": "Business Analyst I, Export Strategy & Programs",
+        "url": "https://www.amazon.jobs/en/jobs/10614055/business-analyst-i-export-strategy-programs",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2018261",
+        "key": "JR2018261",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Machine Learning Systems Engineer, Networking",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Machine-Learning-Systems-Engineer--Networking_JR2018261",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-07"
