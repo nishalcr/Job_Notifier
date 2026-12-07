@@ -219,6 +219,21 @@
       "at": "Dec 07 11:23 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 11:32 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 11:32 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 11:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1218,6 +1233,89 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698028-0836",
+        "key": "200698028-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Home System Software - Photos and Intelligence Experiences",
+        "url": "https://jobs.apple.com/en-us/details/200698028-0836/home-system-software-photos-and-intelligence-experiences?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1074744035395074",
+        "key": "1074744035395074",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA / Software Engineering",
+        "title": "Machine Learning Engineer, Technical Leadership",
+        "url": "https://www.metacareers.com/profile/job_details/1074744035395074",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025501",
+        "key": "JR-025501",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer (Front End/Full Stack) - Prisma AIRS Agent Identity Security",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Staff-Software-Engineer--Front-End-Full-Stack----Prisma-AIRS-Agent-Identity-Security_JR-025501",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025499",
+        "key": "JR-025499",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-07",
+        "salary": "$184K\u2013$297K",
+        "source_posted": "Posted Today",
+        "title": "Senior Principal Software Engineer (Prisma AIRS - Agent Identity Security)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-Principal-Software-Engineer--Prisma-AIRS---Agent-Identity-Security-_JR-025499",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-024778",
+        "key": "JR-024778",
+        "location": "51 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Threat Researcher",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/New-York-City-United-States-of-America/Principal-Threat-Researcher_JR-024778",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-07"
