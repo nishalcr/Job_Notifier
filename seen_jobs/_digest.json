@@ -324,6 +324,36 @@
       "at": "Dec 07 01:21 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:31 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1924,6 +1954,70 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139252",
+        "key": "R0139252",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$160K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Staff-Software-Engineer_R0139252",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139251",
+        "key": "R0139251",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$160K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Staff-Software-Engineer_R0139251-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139253",
+        "key": "R0139253",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$130K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer_R0139253-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139258",
+        "key": "R0139258",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$130K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, iOS",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--iOS_R0139258",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-07"
