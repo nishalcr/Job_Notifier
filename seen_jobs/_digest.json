@@ -109,6 +109,11 @@
       "at": "Dec 07 09:45 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -532,6 +537,38 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344372",
         "work_type": "",
         "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622131",
+        "key": "10622131",
+        "location": "Palo Alto, California",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Sr. Applied Scientist, SPB Agent",
+        "url": "https://www.amazon.jobs/en/jobs/10622131/sr-applied-scientist-spb-agent",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352905",
+        "key": "352905",
+        "location": "United States; +2 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Lead Principal Applied Scientist - Robotics",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352905",
+        "work_type": "",
+        "years": "15+ yrs"
       },
       "slug": "oracle"
     }
