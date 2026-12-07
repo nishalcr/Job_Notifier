@@ -1491,6 +1491,39 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698001-0776",
+        "key": "200698001-0776",
+        "location": "Elk Grove",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Partner Success Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698001-0776/partner-success-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352099",
+        "key": "352099",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352099",
+        "work_type": "",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-07"
