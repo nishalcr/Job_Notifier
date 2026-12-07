@@ -249,6 +249,21 @@
       "at": "Dec 07 11:41 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 11:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 11:51 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 11:51 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1411,6 +1426,71 @@
         "years": "2+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698213-0836",
+        "key": "200698213-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Senior Infrastructure & AI Platform Site Reliability Engineer - Services Special Projects",
+        "url": "https://jobs.apple.com/en-us/details/200698213-0836/senior-infrastructure-ai-platform-site-reliability-engineer-services-special-projects?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622252",
+        "key": "10622252",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer, AWS Training & Certification, Lab Maker",
+        "url": "https://www.amazon.jobs/en/jobs/10622252/software-development-engineer-aws-training-certification-lab-maker",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813025",
+        "key": "210813025",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-07",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-07",
+        "title": "Sr. Lead Software Engineer - VPC",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813025",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007005",
+        "key": "R1007005",
+        "location": "3 Locations",
+        "posted": "2026-12-07",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1007005-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
