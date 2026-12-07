@@ -49,6 +49,16 @@
       "at": "Dec 07 09:02 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -279,6 +289,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "c777f6ca-09f5-477c-80d9-39d5e677de83",
+        "key": "c777f6ca-09f5-477c-80d9-39d5e677de83",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-07",
+        "salary": "$160K\u2013$230K",
+        "source_posted": "2026-12-07",
+        "team": "Engineering",
+        "title": "Software Engineer - Cortex Tools",
+        "url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-07"
