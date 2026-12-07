@@ -514,6 +514,21 @@
       "at": "Dec 07 03:41 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2896,6 +2911,38 @@
         "years": ""
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617127",
+        "key": "10617127",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Sr. Software Dev Engineer, Quick",
+        "url": "https://www.amazon.jobs/en/jobs/10617127/sr-software-dev-engineer-quick",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031234",
+        "key": "JR2031234",
+        "location": "3 Locations",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior CPU Physical Design and Timing Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-CPU-Physical-Design-and-Timing-Engineer_JR2031234",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-07"
