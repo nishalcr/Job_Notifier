@@ -319,6 +319,11 @@
       "at": "Dec 07 01:11 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:21 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1903,6 +1908,22 @@
         "years": "8+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "300030",
+        "key": "300030",
+        "location": "VA, United States",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Unified Comms Engineer - Federal Customer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/300030",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-07"
