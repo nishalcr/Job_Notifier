@@ -354,6 +354,16 @@
       "at": "Dec 07 01:31 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2018,6 +2028,105 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "3110395009313927",
+        "key": "3110395009313927",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering / Machine Learning",
+        "title": "Machine Learning Engineer (Technical Leadership), Central Growth",
+        "url": "https://www.metacareers.com/profile/job_details/3110395009313927",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR367985",
+        "key": "JR367985",
+        "location": "4 Locations",
+        "posted": "2026-12-07",
+        "salary": "$123K\u2013$186K",
+        "source_posted": "Posted Today",
+        "title": "Success Architect",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Indiana---Indianapolis/Success-Architect_JR367985",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR367981",
+        "key": "JR367981",
+        "location": "4 Locations",
+        "posted": "2026-12-07",
+        "salary": "$123K\u2013$186K",
+        "source_posted": "Posted Today",
+        "title": "Success Architect (Contentful)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Illinois---Chicago/Success-Architect--Contentful-_JR367981",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007137",
+        "key": "R1007137",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$101K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Analyst - Card",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst---Card_R1007137-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070035",
+        "key": "1970393557115307",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-07",
+        "salary": "$102K\u2013$261K",
+        "source_posted": "2026-12-07",
+        "team": "Software Engineering",
+        "title": "Software Engineer II & Sr. Software Engineer- OneFleet Team - CTJ - POLY",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115307",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104312136912",
+        "key": "104312136912",
+        "location": "Oakland; +more",
+        "posted": "2026-12-07",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/oakland/staff-software-engineer/27595/104312136912",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-07"
