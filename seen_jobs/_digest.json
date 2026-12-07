@@ -529,6 +529,16 @@
       "at": "Dec 07 03:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 04:02 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 04:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2943,6 +2953,40 @@
         "years": "6+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200067804",
+        "key": "1970393557075120",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-07",
+        "salary": "$102K\u2013$261K",
+        "source_posted": "2026-12-07",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557075120",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069694",
+        "key": "1970393557114219",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-07",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-07",
+        "team": "Firmware Engineering",
+        "title": "Firmware Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114219",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-07"
