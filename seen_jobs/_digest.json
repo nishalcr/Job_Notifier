@@ -1684,6 +1684,16 @@
       "at": "Dec 07 07:41 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 07:51 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:51 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2457,6 +2467,23 @@
         "team": "Software Engineering",
         "title": "Integration Architect",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=148280",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148204",
+        "key": "148204",
+        "location": "Multiple Cities",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "Senior Conversational AI Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148204",
         "work_type": "Hybrid",
         "years": ""
       },
