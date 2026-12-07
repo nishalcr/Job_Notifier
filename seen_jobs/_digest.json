@@ -404,6 +404,16 @@
       "at": "Dec 07 02:13 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 02:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 02:21 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2311,6 +2321,39 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695971-0836",
+        "key": "200695971-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Senior UI Software Engineer, Cocoa",
+        "url": "https://jobs.apple.com/en-us/details/200695971-0836/senior-ui-software-engineer-cocoa?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "343257",
+        "key": "343257",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-07",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-07",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343257",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-07"
