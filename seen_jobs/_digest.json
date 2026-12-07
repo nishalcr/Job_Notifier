@@ -279,6 +279,11 @@
       "at": "Dec 07 12:14 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 12:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1721,6 +1726,38 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622558",
+        "key": "10622558",
+        "location": "Irvine, California",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Sr. Software Development Engineer, Device Software, Vega OS",
+        "url": "https://www.amazon.jobs/en/jobs/10622558/sr-software-development-engineer-device-software-vega-os",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621499",
+        "key": "10621499",
+        "location": "Dublin, Ohio",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "DCEO Chief Engineer, ADC InfraOps DCEO",
+        "url": "https://www.amazon.jobs/en/jobs/10621499/dceo-chief-engineer-adc-infraops-dceo",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-07"
