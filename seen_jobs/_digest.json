@@ -284,6 +284,21 @@
       "at": "Dec 07 12:41 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 12:51 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 12:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 12:51 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1758,6 +1773,51 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "108435",
+        "key": "108435",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Silicon Design Engineer: Hardware-Software Co-Design",
+        "url": "https://careers.amd.com/careers-home/jobs/108435",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007025",
+        "key": "R1007025",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 5 (Global Payment Network)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-5--Global-Payment-Network-_R1007025",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8971681002",
+        "key": "8971681002",
+        "location": "Atlanta, Georgia; +20 more",
+        "posted": "2026-12-07",
+        "source_posted": "2026-12-07",
+        "title": "Senior Forward Deployed Engineer (Retail)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-07"
