@@ -1124,6 +1124,16 @@
       "at": "Dec 07 12:32 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 12:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 12:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1485,6 +1495,24 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "123370506022724294",
+        "key": "123370506022724294",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Core Query Processing",
+        "title": "Software Engineer, Core Query Processing",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/123370506022724294",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-06"
