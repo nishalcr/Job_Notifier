@@ -1199,6 +1199,26 @@
       "at": "Dec 07 01:41 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 01:51 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:52 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:52 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 01:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1609,6 +1629,42 @@
         "team": "AI/ML / AI and Infrastructure",
         "title": "Software Engineer III, AI/ML, AI and Infrastructure",
         "url": "https://www.google.com/about/careers/applications/jobs/results/112153150957200070",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "93594219314062022",
+        "key": "93594219314062022",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Image Search Personalization / Search Intelligence",
+        "title": "Senior Staff Software Engineer, Google Image Search Personalization, Search Intelligence",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/93594219314062022",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "89239328634348230",
+        "key": "89239328634348230",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Shopping on Gemini Personalization",
+        "title": "Software Engineer III, AI/ML, Shopping on Gemini Personalization",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89239328634348230",
         "work_type": "Remote",
         "years": "2+ yrs"
       },
