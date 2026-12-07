@@ -574,6 +574,41 @@
       "at": "Dec 07 04:21 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 04:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:31 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 04:32 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3122,6 +3157,38 @@
         "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0139304-1",
         "work_type": "Hybrid",
         "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1118279",
+        "key": "R1118279",
+        "location": "49 Locations",
+        "posted": "2026-12-07",
+        "salary": "$83K\u2013$222K",
+        "source_posted": "Posted Today",
+        "title": "Senior Full Stack Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Washington/Senior-Full-Stack-Software-Development-Engineer_R1118279",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139321",
+        "key": "R0139321",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-07",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Software-Engineer_R0139321-1",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
       },
       "slug": "paypal"
     }
