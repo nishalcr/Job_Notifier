@@ -129,6 +129,11 @@
       "at": "Dec 07 10:03 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:11 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -603,6 +608,22 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210807352",
+        "key": "210807352",
+        "location": "OH, United States; +1 more",
+        "posted": "2026-12-07",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-07",
+        "title": "Lead Software Engineer - SAP ABAP/BTP Developer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807352",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-07"
