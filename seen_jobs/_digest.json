@@ -1196,6 +1196,38 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620625",
+        "key": "10620625",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Senior Software Development Engineer, AWS Analytics Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10620625/senior-software-development-engineer-aws-analytics-engineering",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620626",
+        "key": "10620626",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer, AWS Analytics Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-06"
