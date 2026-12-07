@@ -134,6 +134,16 @@
       "at": "Dec 07 10:11 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:22 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:23 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -624,6 +634,73 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622182",
+        "key": "10622182",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer, ML Symphony, ML-Symphony",
+        "url": "https://www.amazon.jobs/en/jobs/10622182/software-development-engineer-ml-symphony-ml-symphony",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1103752",
+        "key": "R1103752",
+        "location": "FL - Work from home",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Archer Engineering",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Work-from-home/Senior-Archer-Engineering_R1103752",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1050656780699848",
+        "key": "1050656780699848",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Bellevue, WA",
+        "title": "Data Engineer, Technical Leadership (Ranking, AI)",
+        "url": "https://www.metacareers.com/profile/job_details/1050656780699848",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200049295",
+        "key": "1970393556971513",
+        "location": "Multiple Locations; +2 more",
+        "posted": "2026-12-07",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-07",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - AI Infrastructure, System Software",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556971513",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-07"
