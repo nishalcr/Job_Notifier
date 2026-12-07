@@ -164,6 +164,36 @@
       "at": "Dec 07 10:42 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:50 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:51 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:51 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -819,6 +849,190 @@
         "years": "5+ yrs"
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200692732-0157",
+        "key": "200692732-0157",
+        "location": "Austin",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Software Development Engineer (Test), Retail & Marcom Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200692732-0157/software-development-engineer-test-retail-marcom-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698207-0670",
+        "key": "200698207-0670",
+        "location": "Culver City",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Software Applications Engineer - User Interface iOS",
+        "url": "https://jobs.apple.com/en-us/details/200698207-0670/software-applications-engineer-user-interface-ios?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698207-0836",
+        "key": "200698207-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Software Applications Engineer - User Interface iOS",
+        "url": "https://jobs.apple.com/en-us/details/200698207-0836/software-applications-engineer-user-interface-ios?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698207-3543",
+        "key": "200698207-3543",
+        "location": "San Diego",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Software Applications Engineer - User Interface iOS",
+        "url": "https://jobs.apple.com/en-us/details/200698207-3543/software-applications-engineer-user-interface-ios?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698207-3337",
+        "key": "200698207-3337",
+        "location": "Seattle",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Software Applications Engineer - User Interface iOS",
+        "url": "https://jobs.apple.com/en-us/details/200698207-3337/software-applications-engineer-user-interface-ios?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8457382",
+        "key": "8457382",
+        "location": "Oakland, CA; +1 more",
+        "posted": "2026-12-07",
+        "salary": "$160K\u2013$235K",
+        "source_posted": "2026-12-07",
+        "title": "Firmware Engineer",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8457382",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "doordash"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148074",
+        "key": "148074",
+        "location": "Tempe, US",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Quality Engineer-SDET",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148074",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148423",
+        "key": "148423",
+        "location": "TUCSON, US",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Entry Level H/w Performance Engineer (QE) & Lab Admin",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148423",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139257",
+        "key": "R0139257",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-07",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, iOS",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer--iOS_R0139257",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068216",
+        "key": "1970393557076223",
+        "location": "Reston, Virginia; +1 more",
+        "posted": "2026-12-07",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-07",
+        "team": "Security Operations Engineering",
+        "title": "Software Engineer II - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076223",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025436",
+        "key": "JR-025436",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-07",
+        "salary": "$156K\u2013$253K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer (Full Stack- Prisma Browser)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Software-Engineer--Full-Stack--Prisma-Browser-_JR-025436",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-07"
