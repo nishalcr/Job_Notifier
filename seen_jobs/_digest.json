@@ -1304,6 +1304,11 @@
       "at": "Dec 07 03:02 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1770,6 +1775,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/96632169941607110",
         "work_type": "Remote",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "128404207693636294",
+        "key": "128404207693636294",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Performance",
+        "title": "Machine Learning Engineer III, Performance",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/128404207693636294",
+        "work_type": "Remote",
+        "years": "2+ yrs"
       },
       "slug": "google"
     }
