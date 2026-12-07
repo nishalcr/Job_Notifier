@@ -101,6 +101,54 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007069",
+        "key": "R1007069",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$119K\u2013$150K",
+        "source_posted": "Posted Today",
+        "title": "Principal Data Analyst - Retail Bank",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Data-Analyst---Retail-Bank_R1007069-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104301181936",
+        "key": "104301181936",
+        "location": "New York, New York",
+        "posted": "2026-12-07",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/104301181936",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104301181920",
+        "key": "104301181920",
+        "location": "Mountain View, California",
+        "posted": "2026-12-07",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104301181920",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-07"
