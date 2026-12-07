@@ -484,6 +484,26 @@
       "at": "Dec 07 03:22 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:32 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:32 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 03:33 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:33 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2684,6 +2704,156 @@
         "years": "6+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698293-0836",
+        "key": "200698293-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Agentic Memory Tools Engineer, Development Experience - PA&T",
+        "url": "https://jobs.apple.com/en-us/details/200698293-0836/agentic-memory-tools-engineer-development-experience-pa-t?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698235-3543",
+        "key": "200698235-3543",
+        "location": "San Diego",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Software Engineer, Production Systems",
+        "url": "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622726",
+        "key": "10622726",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer II, Identity Security & Abuse Prevention, MAASK",
+        "url": "https://www.amazon.jobs/en/jobs/10622726/software-development-engineer-ii-identity-security-abuse-prevention-maask",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2288273072022241",
+        "key": "2288273072022241",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Artificial Intelligence / Facebook Reality Labs / G and A",
+        "title": "Supply Chain AI Capability Architect",
+        "url": "https://www.metacareers.com/profile/job_details/2288273072022241",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We are building a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners, focused on unlocking real world, long t",
+        "job_id": "305144",
+        "key": "305144",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Engineer",
+        "title": "Sr Security Engineer - AV Labs",
+        "url": "https://jobs.uber.com/en/jobs/305144/",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031104",
+        "key": "2031104",
+        "location": "San Jose, California, US",
+        "posted": "2026-12-07",
+        "salary": "$198K\u2013$323K",
+        "source_posted": "Posted Today",
+        "title": "CX Machine Learning Engineering Technical Leader (IC)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/CX-Machine-Learning-Engineering-Technical-Leader--IC-_2031104",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2033564",
+        "key": "2033564",
+        "location": "Carlsbad, California, US",
+        "posted": "2026-12-07",
+        "salary": "$241K\u2013$417K",
+        "source_posted": "Posted Today",
+        "title": "Principal Link Modeling Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Carlsbad-California-US/Principal-Link-Modeling-Engineer_2033564",
+        "work_type": "Hybrid",
+        "years": "15+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007157",
+        "key": "R1007157",
+        "location": "4 Locations",
+        "posted": "2026-12-07",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "AI Engineer 4 (AI Foundations, Agentic Systems and Personalization)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007158",
+        "key": "R1007158",
+        "location": "4 Locations",
+        "posted": "2026-12-07",
+        "salary": "$230K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "AI Engineer 5 (AI Foundations, Agentic Systems and Personalization)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--AI-Foundations--Agentic-Systems-and-Personalization-_R1007158-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
