@@ -434,6 +434,11 @@
       "at": "Dec 07 02:42 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 02:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2424,6 +2429,23 @@
         "years": "10+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069908",
+        "key": "1970393557114664",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-07",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-07",
+        "team": "Data Science",
+        "title": "Data and Applied Scientist",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114664",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-07"
