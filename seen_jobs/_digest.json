@@ -1573,6 +1573,154 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698212-3956",
+        "key": "200698212-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Wireless System Engineer (Ranging and Sensing)",
+        "url": "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698222-0836",
+        "key": "200698222-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Senior Machine Learning Engineer - Ads Auction",
+        "url": "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200693245-0836",
+        "key": "200693245-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Home Energy Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622040",
+        "key": "10622040",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer II, SIFT",
+        "url": "https://www.amazon.jobs/en/jobs/10622040/software-development-engineer-ii-sift",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622501",
+        "key": "10622501",
+        "location": "New York, New York",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Applied Scientist, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10622501/applied-scientist-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622499",
+        "key": "10622499",
+        "location": "New York, New York",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Sr. Applied Scientist - Navigation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10622499/sr-applied-scientist-navigation-fauna",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017591",
+        "key": "26017591",
+        "location": "Phoenix, AZ, United States; +2 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Staff AI Engineering",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017591",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "9303d19f-cf79-4ec3-a071-23130e0f76d4",
+        "key": "9303d19f-cf79-4ec3-a071-23130e0f76d4",
+        "location": "US-WA-Bellevue",
+        "posted": "2026-12-07",
+        "salary": "$236K\u2013$339K",
+        "source_posted": "2026-12-07",
+        "team": "Engineering",
+        "title": "Staff Software Engineer, Continuous Integration",
+        "url": "https://jobs.ashbyhq.com/snowflake/9303d19f-cf79-4ec3-a071-23130e0f76d4",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352616",
+        "key": "352616",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352616",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-07"
