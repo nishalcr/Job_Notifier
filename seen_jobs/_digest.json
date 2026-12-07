@@ -414,6 +414,11 @@
       "at": "Dec 07 02:21 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 02:35 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2354,6 +2359,39 @@
         "years": "6+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697241-0836",
+        "key": "200697241-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "OS Performance Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200697241-0836/os-performance-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622674",
+        "key": "10622674",
+        "location": "USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Security Engineer II, Stores Red Team",
+        "url": "https://www.amazon.jobs/en/jobs/10622674/security-engineer-ii-stores-red-team",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-07"
