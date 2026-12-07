@@ -854,6 +854,11 @@
       "at": "Dec 06 08:40 PM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 06 08:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -980,6 +985,86 @@
         "source_posted": "2026-12-07",
         "title": "Lead Software Engineer - Java/Python/AWS",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782710",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210805277",
+        "key": "210805277",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-07",
+        "salary": "$114K\u2013$155K",
+        "source_posted": "2026-12-07",
+        "title": "Site Reliability Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805277",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812266",
+        "key": "210812266",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-07",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-07",
+        "title": "Software Engineer III - Fullstack(Java/AWS/React)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812266",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812274",
+        "key": "210812274",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-07",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-07",
+        "title": "Software Engineer III - Fullstack(Java/AWS/React)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812274",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812516",
+        "key": "210812516",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-07",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-07",
+        "title": "Software Engineer III - Fullstack( Java/React/Python)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812516",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812529",
+        "key": "210812529",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-07",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-07",
+        "title": "Lead Software Engineer - Fullstack(Java/AWS/SRE)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812529",
         "work_type": "Onsite",
         "years": "5+ yrs"
       },
