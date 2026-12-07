@@ -204,6 +204,11 @@
       "at": "Dec 07 11:04 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 11:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1123,6 +1128,70 @@
         "years": "1+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1111433",
+        "key": "R1111433",
+        "location": "FL - Work from home",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Epic Data and Reporting Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Work-from-home/Senior-Epic-Data-and-Reporting-Engineer_R1111433",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1122535",
+        "key": "R1122535",
+        "location": "RI - Cumberland",
+        "posted": "2026-12-07",
+        "salary": "$79K\u2013$159K",
+        "source_posted": "Posted Today",
+        "title": "Senior Analyst Network Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Cumberland/Senior-Analyst-Network-Engineer_R1122535",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1110556",
+        "key": "R1110556",
+        "location": "FL - Work from home",
+        "posted": "2026-12-07",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Senior Epic Data and Reporting Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Work-from-home/Senior-Epic-Data-and-Reporting-Engineer_R1110556",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007104",
+        "key": "R1007104",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$315K\u2013$392K",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Full-stack Engineer",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Staff-Full-stack-Engineer_R1007104-1",
+        "work_type": "Hybrid",
+        "years": "9+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
