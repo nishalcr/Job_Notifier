@@ -474,6 +474,16 @@
       "at": "Dec 07 03:11 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:21 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 03:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2609,6 +2619,71 @@
         "years": ""
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697851-3337",
+        "key": "200697851-3337",
+        "location": "Seattle",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer: Agentic Triage and Tooling",
+        "url": "https://jobs.apple.com/en-us/details/200697851-3337/senior-software-engineer-agentic-triage-and-tooling?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "70886",
+        "key": "70886",
+        "location": "United States; +1 more",
+        "posted": "2026-12-07",
+        "salary": "$115K\u2013$193K",
+        "source_posted": "2026-12-07",
+        "title": "Full Stack Data Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70886",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "109263",
+        "key": "109263",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Staff Firmware Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/109263",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5319126007",
+        "key": "5319126007",
+        "location": "Remote - USA",
+        "posted": "2026-12-07",
+        "salary": "$134K\u2013$168K",
+        "source_posted": "2026-12-07",
+        "title": "Senior Security Automation Engineer, AI & Business Processes",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5319126007",
+        "work_type": "Remote",
+        "years": "6+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-07"
