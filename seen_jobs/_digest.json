@@ -539,6 +539,11 @@
       "at": "Dec 07 04:02 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 04:11 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2987,6 +2992,76 @@
         "years": "1+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Maps Anti-Scraping Protection team is dedicated to protecting Google's valuable Geo data assets from automated exfiltration. The core mission is to protect Maps data and map details from programmatic exfiltration. A core priority is to ensure minimal friction for the legitimate u",
+        "job_id": "127969041607205574",
+        "key": "127969041607205574",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Google Maps Traffic Integrity Engineering Analyst",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/127969041607205574",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert",
+        "job_id": "104107440261210822",
+        "key": "104107440261210822",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Product / Ads Sellside",
+        "title": "Senior Data Scientist, Product, Ads Sellside",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/104107440261210822",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "120017373515129542",
+        "key": "120017373515129542",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "GPU System Software Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/120017373515129542",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210794560",
+        "key": "210794560",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-07",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-07",
+        "title": "Lead Software Engineer - Full-Stack Java",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794560",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-07"
