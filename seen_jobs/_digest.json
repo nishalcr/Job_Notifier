@@ -59,6 +59,21 @@
       "at": "Dec 07 09:11 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:21 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:21 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:21 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -304,6 +319,40 @@
         "url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
         "work_type": "Hybrid",
         "years": "3+ yrs"
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069994",
+        "key": "1970393557114896",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-07",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-07",
+        "team": "Service Engineering",
+        "title": "Service Engineer II - Service Engineer - M365 Administrator - Teams Administrator",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114896",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+        "key": "84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-07",
+        "salary": "$230K\u2013$331K",
+        "source_posted": "2026-12-07",
+        "team": "Engineering",
+        "title": "Senior Software Engineer - Cortex Tools",
+        "url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
       },
       "slug": "snowflake"
     }
