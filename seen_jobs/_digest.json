@@ -1664,6 +1664,26 @@
       "at": "Dec 07 07:22 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 07:40 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 07:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2354,6 +2374,93 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "At Google, research-focused Software Engineers are embedded throughout the company, allowing them to setup large-scale tests and deploy promising ideas quickly and broadly. Ideas may come from internal projects as well as from collaborations with research programs at partner univ",
+        "job_id": "126771261127697094",
+        "key": "126771261127697094",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Live Experiment Analysis",
+        "title": "Research Engineer, Live Experiment Analysis",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/126771261127697094",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) is what you get when you treat operations as if it\u2019s a software problem. Our mission is to progress, protect, and provide for the software and systems behind all of Google\u2019s public services - Search, Ads, Gmail, Android, YouTube, and AppEngine,",
+        "job_id": "76471902691828422",
+        "key": "76471902691828422",
+        "location": "Raleigh, NC, USA; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Site Reliability Engineering",
+        "title": "Senior Software Engineer, Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/76471902691828422",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) is what you get when you treat operations as if it\u2019s a software problem. Our mission is to progress, protect, and provide for the software and systems behind all of Google\u2019s public services - Search, Ads, Gmail, Android, YouTube, and AppEngine,",
+        "job_id": "94260901317616326",
+        "key": "94260901317616326",
+        "location": "Fremont, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Site Reliability Engineering / Raxium",
+        "title": "Staff Software Engineer, Site Reliability Engineering, Raxium",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94260901317616326",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210803142",
+        "key": "210803142",
+        "location": "Columbus, OH, United States",
+        "posted": "2026-12-07",
+        "salary": "$104K\u2013$140K",
+        "source_posted": "2026-12-07",
+        "title": "Cloud Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148280",
+        "key": "148280",
+        "location": "Multiple Cities",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Integration Architect",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148280",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-06"
