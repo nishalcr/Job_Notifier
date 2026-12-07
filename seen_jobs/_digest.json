@@ -879,6 +879,21 @@
       "at": "Dec 06 09:11 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 06 09:21 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 06 09:21 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 06 09:21 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1089,6 +1104,38 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025485",
+        "key": "JR-025485",
+        "location": "Santa Clara, United States of America",
+        "posted": "2026-12-07",
+        "salary": "$112K\u2013$180K",
+        "source_posted": "Posted Today",
+        "title": "Staff Malware Reverse Engineer (MCU)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Staff-Malware-Reverse-Engineer--MCU-_JR-025485",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025518",
+        "key": "JR-025518",
+        "location": "Santa Clara, United States of America",
+        "posted": "2026-12-07",
+        "salary": "$153K\u2013$248K",
+        "source_posted": "Posted Today",
+        "title": "Principal Data Scientist (AI-ML Data Science - ADEM)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Principal-Data-Scientist--AI-ML-Data-Science---ADEM-_JR-025518",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-06"
