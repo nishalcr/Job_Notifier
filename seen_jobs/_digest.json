@@ -4,6 +4,21 @@
       "at": "Dec 07 08:11 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 08:23 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 08:23 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 08:23 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -22,6 +37,70 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812221",
+        "key": "210812221",
+        "location": "Wilmington, DE, United States; +2 more",
+        "posted": "2026-12-07",
+        "salary": "$233K\u2013$325K",
+        "source_posted": "2026-12-07",
+        "title": "Sr. Principal Software Engineer - Architecture & Engineering",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812221",
+        "work_type": "Onsite",
+        "years": "10+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812222",
+        "key": "210812222",
+        "location": "Wilmington, DE, United States; +2 more",
+        "posted": "2026-12-07",
+        "salary": "$204K\u2013$285K",
+        "source_posted": "2026-12-07",
+        "title": "Principal Software Engineer - Architecture & Engineering",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812222",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "107808",
+        "key": "107808",
+        "location": "Austin, Texas",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Lead AI Platform Systems Debug Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/107808",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006983",
+        "key": "R1006983",
+        "location": "McLean, VA",
+        "posted": "2026-12-07",
+        "salary": "$111K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Associate, Capital Markets & Analytics",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Associate--Capital-Markets---Analytics_R1006983-2",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
