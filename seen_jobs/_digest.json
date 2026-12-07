@@ -19,6 +19,21 @@
       "at": "Dec 07 08:23 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 08:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 08:42 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 08:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -149,6 +164,90 @@
         "years": "10+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "190461",
+        "key": "190461",
+        "location": "Salt Lake City, United States",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)",
+        "title": "Product Data Engineering - Data Steward - Associate (Salt Lake City, UT)",
+        "url": "https://higher.gs.com/roles/190461",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Trust and Safety Third-Party Data Safety (3PDS) team ensures that Google's OAuth ecosystem and user data remain secure in an increasingly agentic landscape. As a Senior Engineering Analyst, you will play a critical role in scaling our defenses by standing up proactive abuse m",
+        "job_id": "141636658335228614",
+        "key": "141636658335228614",
+        "location": "Kirkland, WA, USA; +2 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Third Party Data Safety",
+        "title": "Senior Engineering Analyst, Third Party Data Safety",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/141636658335228614",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370562",
+        "key": "JR370562",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Systems Engineer, Marketing Cloud Engagement",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Systems-Engineer--Marketing-Cloud-Engagement_JR370562-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74750",
+        "key": "74750",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-07",
+        "salary": "$85K\u2013$193K",
+        "source_posted": "2026-12-07",
+        "title": "eMotor System Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74750",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007050",
+        "key": "R1007050",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-07",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco-CA/Full-Stack-Engineer-4_R1007050-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
