@@ -194,6 +194,16 @@
       "at": "Dec 07 10:51 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 11:04 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 11:04 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1033,6 +1043,86 @@
         "years": "6+ yrs"
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622229",
+        "key": "10622229",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Software Development Engineer, Fleet Telematics and Traceability",
+        "url": "https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3171504",
+        "key": "3171504",
+        "location": "San Francisco, California, United States of America",
+        "posted": "2026-12-07",
+        "salary": "$252K\u2013$336K",
+        "source_posted": "Posted Today",
+        "title": "Principal Connectivity Software Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Principal-Connectivity-Software-Engineer_3171504-2",
+        "work_type": "",
+        "years": "16+ yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810913",
+        "key": "210810913",
+        "location": "Houston, TX, United States",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Lead Software Engineer - Market Risk Tech",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810913",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139268",
+        "key": "R0139268",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer, Backend Python",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer--Backend-Python_R0139268",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139265",
+        "key": "R0139265",
+        "location": "2 Locations",
+        "posted": "2026-12-07",
+        "salary": "$116K\u2013$173K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer, Backend Python",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-07"
