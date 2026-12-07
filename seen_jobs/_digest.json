@@ -1514,6 +1514,26 @@
       "at": "Dec 07 05:31 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2034,6 +2054,60 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/143337053067584198",
         "work_type": "Remote",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Systems Development Engineering (SDE) at Google is a role where you manage services and systems at scale. SDEs creatively put their engineering discipline to use automating the mundane and reducing toil. We don\u2019t just write code to fix bugs, but emphasize the development of tools",
+        "job_id": "111366003710927558",
+        "key": "111366003710927558",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Systems Development Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/111366003710927558",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "127082422918357702",
+        "key": "127082422918357702",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Pixel Interfaces",
+        "title": "Staff Embedded Software Engineer, Pixel Interfaces",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/127082422918357702",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "77824301993992902",
+        "key": "77824301993992902",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Pixel Graphics GPU Software",
+        "title": "Staff Software Engineer, Pixel Graphics GPU Software",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77824301993992902",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
