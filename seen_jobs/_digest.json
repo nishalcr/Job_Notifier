@@ -1589,6 +1589,21 @@
       "at": "Dec 07 06:22 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 06:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 06:31 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 06:31 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2195,6 +2210,22 @@
         "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1007007-1",
         "work_type": "Hybrid",
         "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007009",
+        "key": "R1007009",
+        "location": "4 Locations",
+        "posted": "2026-12-07",
+        "salary": "$182K\u2013$250K",
+        "source_posted": "Posted Today",
+        "title": "Integration Engineer 5 (Google Workspace and Microsoft 365)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Integration-Engineer-5--Google-Workspace-and-Microsoft-365-_R1007009-1",
+        "work_type": "",
+        "years": "6+ yrs"
       },
       "slug": "capitalone"
     }
