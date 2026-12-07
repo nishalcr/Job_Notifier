@@ -1,5 +1,28 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 07 08:11 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621963",
+        "key": "10621963",
+        "location": "Austin, Texas",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Systems Development Engineer, Managed Edge Compute (Amazon Robotics)",
+        "url": "https://www.amazon.jobs/en/jobs/10621963/systems-development-engineer-managed-edge-compute-amazon-robotics",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    }
+  ],
   "last_sent": "2026-12-07"
 }
