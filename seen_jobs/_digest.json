@@ -1059,6 +1059,16 @@
       "at": "Dec 06 11:31 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 06 11:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 06 11:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1368,6 +1378,58 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "114080182523830982",
+        "key": "114080182523830982",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Labs",
+        "title": "Senior Forward Deployed Engineer, Google Labs",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/114080182523830982",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "81662044251529926",
+        "key": "81662044251529926",
+        "location": "Seattle, WA, USA",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "",
+        "team": "Geo Auto SDK Tech Lead",
+        "title": "Senior Staff Software Engineer, Geo Auto SDK Tech Lead",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/81662044251529926",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210808365",
+        "key": "210808365",
+        "location": "Houston, TX, United States",
+        "posted": "2026-12-07",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "title": "Lead Software Engineer - Java/Full Stack/React/Cloud/AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808365",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-06"
