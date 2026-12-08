@@ -199,6 +199,21 @@
       "at": "Dec 08 10:41 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 10:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 10:51 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -808,6 +823,39 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623398",
+        "key": "10623398",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer II, WW Sustainability",
+        "url": "https://www.amazon.jobs/en/jobs/10623398/software-development-engineer-ii-ww-sustainability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148077",
+        "key": "148077",
+        "location": "No City, US",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Consulting",
+        "title": "Senior Managing SAP Analytics Lead",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148077",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-08"
