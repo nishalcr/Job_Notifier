@@ -664,6 +664,16 @@
       "at": "Dec 07 05:31 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:42 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3458,6 +3468,38 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353217",
+        "key": "353217",
+        "location": "United States",
+        "posted": "2026-12-08",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Software Developer \u2013 Healthcare Education Platform",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353217",
+        "work_type": "",
+        "years": "8\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104320412864",
+        "key": "104320412864",
+        "location": ", California",
+        "posted": "2026-12-08",
+        "salary": "$188K\u2013$255K",
+        "source_posted": "",
+        "title": "Staff Software Engineer, Cloud Operations",
+        "url": "https://jobs.intuit.com/job/california/staff-software-engineer-cloud-operations/27595/104320412864",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-07"
