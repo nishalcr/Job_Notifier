@@ -404,6 +404,11 @@
       "at": "Dec 08 01:42 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2181,6 +2186,39 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006224",
+        "key": "R1006224",
+        "location": "McLean, VA",
+        "posted": "2026-12-08",
+        "salary": "$111K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Analyst - Commercial Banking",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Banking_R1006224-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR42662",
+        "key": "790318524298",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-08",
+        "salary": "$388K\u2013$558K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer 5 - Ads Creative Infrastructure",
+        "url": "https://explore.jobs.netflix.net/careers/job/790318524298",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-08"
