@@ -824,6 +824,11 @@
       "at": "Dec 07 07:32 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 07:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3780,6 +3785,38 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "297772",
+        "key": "297772",
+        "location": "Hopkinton, MA, United States",
+        "posted": "2026-12-08",
+        "salary": "$96K\u2013$132K",
+        "source_posted": "2026-12-08",
+        "title": "ISG Software Engineer 1",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297772",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353296",
+        "key": "353296",
+        "location": "United States",
+        "posted": "2026-12-08",
+        "salary": "$100K\u2013$210K",
+        "source_posted": "2026-12-08",
+        "title": "Principal Application Software Engineer- Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353296",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-07"
