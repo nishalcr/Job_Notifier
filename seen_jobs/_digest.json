@@ -1714,6 +1714,21 @@
       "at": "Dec 08 07:49 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 07:54 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 07:54 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 07:55 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5376,6 +5391,22 @@
         "years": "10+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007109",
+        "key": "R1007109",
+        "location": "Plano, TX",
+        "posted": "2026-12-08",
+        "salary": "$209K\u2013$238K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-5_R1007109-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-07"
