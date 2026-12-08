@@ -509,6 +509,11 @@
       "at": "Dec 08 03:22 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2900,6 +2905,38 @@
         "years": ""
       },
       "slug": "pinterest"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8465328",
+        "key": "8465328",
+        "location": "San Francisco; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Android Engineer, Terminal, US",
+        "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8318506",
+        "key": "8318506",
+        "location": "US - San Francisco; +2 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Software Engineer, Terminal Developer Productivity",
+        "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
     }
   ],
   "last_sent": "2026-12-08"
