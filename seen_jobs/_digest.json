@@ -29,6 +29,16 @@
       "at": "Dec 08 08:22 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 08:40 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:40 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -77,6 +87,38 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350138",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370110",
+        "key": "JR370110",
+        "location": "California - San Francisco",
+        "posted": "2026-12-08",
+        "salary": "$172K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Innovation Architect, Missionforce",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Innovation-Architect--Missionforce_JR370110",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353158",
+        "key": "353158",
+        "location": "United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Senior Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353158",
+        "work_type": "",
+        "years": "4+ yrs"
       },
       "slug": "oracle"
     }
