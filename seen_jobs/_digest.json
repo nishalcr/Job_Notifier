@@ -1,5 +1,38 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 08 08:17 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:17 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 08:18 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623142",
+        "key": "10623142",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Senior Software Development Engineer, OpenSearch UI",
+        "url": "https://www.amazon.jobs/en/jobs/10623142/senior-software-development-engineer-opensearch-ui",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    }
+  ],
   "last_sent": "2026-12-08"
 }
