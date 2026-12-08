@@ -954,6 +954,16 @@
       "at": "Dec 07 09:31 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4039,6 +4049,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622882",
+        "key": "10622882",
+        "location": "New York, New York",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer II, AWS Experience Analytics, AWS Experience Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10622882/software-development-engineer-ii-aws-experience-analytics-aws-experience-analytics",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role End to end product development from a data, analytics, modeling and experimentation perspective. Specifically, formulating ambiguous business problems, producing data insights, prototyping various machine learning & optimization & causal inference & marketplace dyn",
+        "job_id": "306015",
+        "key": "306015",
+        "location": "San Francisco, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Science",
+        "title": "Staff Scientist, Marketplace",
+        "url": "https://jobs.uber.com/en/jobs/306015/",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-07"
