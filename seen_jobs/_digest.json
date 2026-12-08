@@ -1164,6 +1164,11 @@
       "at": "Dec 08 12:32 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4429,6 +4434,60 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/79363205956018886",
         "work_type": "Remote",
         "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In Google Search, we are reimagining what it means to search for information \u2013 any way and anywhere. To do that, we need to solve complex engineering challenges and expand our infrastructure while maintaining a universally accessible experience. As a software engineer in Search D",
+        "job_id": "127589984973529798",
+        "key": "127589984973529798",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Engineering / Search",
+        "title": "Staff Software Engineer, Data Engineering, Search",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/127589984973529798",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "82553988699824838",
+        "key": "82553988699824838",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Native Storage",
+        "title": "Senior Software Engineer, BigQuery Native Storage",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/82553988699824838",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) combines software and systems engineering to build and run large-scale, massively distributed, fault-tolerant systems. SRE ensures that Google Cloud's services\u2014both our internally critical and our externally-visible systems\u2014have reliability, upt",
+        "job_id": "135726371019072198",
+        "key": "135726371019072198",
+        "location": "Raleigh, NC, USA; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Compute Foundations",
+        "title": "Staff Site Reliability Engineer, Compute Foundations",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/135726371019072198",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
