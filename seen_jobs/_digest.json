@@ -1564,6 +1564,21 @@
       "at": "Dec 08 05:51 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 06:01 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 06:02 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 06:02 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5143,6 +5158,22 @@
         "years": "4+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "93016",
+        "key": "93016",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Embedded Software Engineer - Linux,Security,C/C++",
+        "url": "https://careers.amd.com/careers-home/jobs/93016",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-07"
