@@ -274,6 +274,21 @@
       "at": "Dec 08 11:41 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:56 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:56 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:57 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1271,6 +1286,74 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200664148-3543",
+        "key": "200664148-3543",
+        "location": "San Diego",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Software Engineer - Core OS Telemetry, CoreOS",
+        "url": "https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1961448117855201",
+        "key": "1961448117855201",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Network Engineering",
+        "title": "Network Production Engineer, DC Frontier",
+        "url": "https://www.metacareers.com/profile/job_details/1961448117855201",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810995",
+        "key": "210810995",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-08",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-08",
+        "title": "Full Stack Java/AWS Senior Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810995",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070028",
+        "key": "1970393557115256",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-08",
+        "team": "Applied Sciences",
+        "title": "Principal Applied Scientist",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115256",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
