@@ -594,6 +594,11 @@
       "at": "Dec 08 04:22 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 04:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3194,6 +3199,22 @@
         "years": "6+ yrs"
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623976",
+        "key": "10623976",
+        "location": "New York, New York",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer, Brand Measurement",
+        "url": "https://www.amazon.jobs/en/jobs/10623976/software-development-engineer-brand-measurement",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-08"
