@@ -799,6 +799,16 @@
       "at": "Dec 07 07:11 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 07:21 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3723,6 +3733,22 @@
         "years": "4+ yrs"
       },
       "slug": "intel"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814978",
+        "key": "210814978",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$100K\u2013$155K",
+        "source_posted": "2026-12-08",
+        "title": "Data and Analytics Product Delivery Team - Analytics Solutions Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814978",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-07"
