@@ -644,6 +644,21 @@
       "at": "Dec 07 05:11 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 05:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:21 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:21 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3325,6 +3340,70 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622803",
+        "key": "10622803",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Applied Scientist, AWS Security",
+        "url": "https://www.amazon.jobs/en/jobs/10622803/applied-scientist-aws-security",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622804",
+        "key": "10622804",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Senior Software Development Engineer, AWS Security",
+        "url": "https://www.amazon.jobs/en/jobs/10622804/senior-software-development-engineer-aws-security",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622799",
+        "key": "10622799",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer, US ADC Security",
+        "url": "https://www.amazon.jobs/en/jobs/10622799/software-development-engineer-us-adc-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622798",
+        "key": "10622798",
+        "location": "North Reading, Massachusetts",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Robotics Systems Engineer II, Tech Deployment",
+        "url": "https://www.amazon.jobs/en/jobs/10622798/robotics-systems-engineer-ii-tech-deployment",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-07"
