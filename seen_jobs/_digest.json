@@ -1484,6 +1484,11 @@
       "at": "Dec 08 05:02 AM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:12 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4999,6 +5004,22 @@
         "years": "5+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210782210",
+        "key": "210782210",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$147K\u2013$190K",
+        "source_posted": "2026-12-08",
+        "title": "Lead Infrastructure Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782210",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-07"
