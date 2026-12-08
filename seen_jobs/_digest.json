@@ -619,6 +619,21 @@
       "at": "Dec 07 04:51 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:02 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:02 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3234,6 +3249,72 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200694595-3543",
+        "key": "200694595-3543",
+        "location": "San Diego",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-07",
+        "team": "Software and Services",
+        "title": "Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200694595-3543/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069702",
+        "key": "1970393557114227",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-07",
+        "team": "Software Engineering",
+        "title": "Senior Security Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114227",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173582",
+        "key": "R173582",
+        "location": "Seattle",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "2027 University Graduate - Research Scientist/Engineerr",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R173587",
+        "key": "R173587",
+        "location": "San Jose",
+        "posted": "2026-12-08",
+        "salary": "$128K\u2013$239K",
+        "source_posted": "Posted Today",
+        "title": "2027 University Graduate - Research Scientist",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-07"
