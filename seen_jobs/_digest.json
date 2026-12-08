@@ -14,6 +14,21 @@
       "at": "Dec 08 08:18 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 08:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:21 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 08:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -32,6 +47,38 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1015994",
+        "key": "R1015994",
+        "location": "TX - Richardson",
+        "posted": "2026-12-08",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Development Engineer (AI Architecture)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Richardson/Principal-Software-Development-Engineer--AI-Innovation-_R1015994-1",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350138",
+        "key": "350138",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-08",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350138",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
