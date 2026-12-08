@@ -409,6 +409,21 @@
       "at": "Dec 08 01:51 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:02 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2219,6 +2234,121 @@
         "years": ""
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698352-0836",
+        "key": "200698352-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Sr. Machine Learning Engineer - Apple News",
+        "url": "https://jobs.apple.com/en-us/details/200698352-0836/sr-machine-learning-engineer-apple-news?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1809126763885595",
+        "key": "1809126763885595",
+        "location": "Austin, TX",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA / Data Center",
+        "title": "Systems Integration Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1809126763885595",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3166059",
+        "key": "3166059",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Cloud Software Developer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/Senior-Cloud-Software-Developer_3166059-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170971",
+        "key": "3170971",
+        "location": "All Cities, Idaho, United States of America",
+        "posted": "2026-12-08",
+        "salary": "$131K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Embedded Systems, Platform Security & AI Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/All-Cities-Idaho-United-States-of-America/Embedded-Systems--Platform-Security---AI-Engineer_3170971-2",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814495",
+        "key": "210814495",
+        "location": "Jersey City, NJ, United States; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-08",
+        "title": "Software Engineer III (Python/React)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814495",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007251",
+        "key": "R1007251",
+        "location": "4 Locations",
+        "posted": "2026-12-08",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1007251-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353368",
+        "key": "353368",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-08",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-08",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353368",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
