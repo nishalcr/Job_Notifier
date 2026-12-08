@@ -479,6 +479,21 @@
       "at": "Dec 08 03:01 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 03:11 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 03:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2838,6 +2853,22 @@
         "years": "7+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815146",
+        "key": "210815146",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-08",
+        "salary": "$147K\u2013$190K",
+        "source_posted": "2026-12-08",
+        "title": "Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815146",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-08"
