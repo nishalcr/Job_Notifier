@@ -344,6 +344,11 @@
       "at": "Dec 08 12:41 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 12:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1772,6 +1777,38 @@
         "years": "8+ yrs"
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620086",
+        "key": "10620086",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Sr. Business Intelligence Engineer, Accounting",
+        "url": "https://www.amazon.jobs/en/jobs/10620086/sr-business-intelligence-engineer-accounting",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623754",
+        "key": "10623754",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Applied Scientist III, Supply Chain Optimization Technology - Selection Science",
+        "url": "https://www.amazon.jobs/en/jobs/10623754/applied-scientist-iii-supply-chain-optimization-technology-selection-science",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-08"
