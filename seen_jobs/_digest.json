@@ -1044,6 +1044,16 @@
       "at": "Dec 07 10:51 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 11:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 11:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4243,6 +4253,22 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342351",
+        "key": "342351",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342351",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-07"
