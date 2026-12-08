@@ -899,6 +899,26 @@
       "at": "Dec 07 09:02 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:11 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3935,6 +3955,22 @@
         "years": "7+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617727",
+        "key": "10617727",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Senior Software Development Engineer, Amazon Agentic WorkSpaces",
+        "url": "https://www.amazon.jobs/en/jobs/10617727/senior-software-development-engineer-amazon-agentic-workspaces",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-07"
