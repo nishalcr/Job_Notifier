@@ -494,6 +494,21 @@
       "at": "Dec 08 03:11 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 03:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 03:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2869,6 +2884,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Pinterest",
+      "job": {
+        "job_id": "8464429",
+        "key": "8464429",
+        "location": "San Francisco, CA, US; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "pinterest"
     }
   ],
   "last_sent": "2026-12-08"
