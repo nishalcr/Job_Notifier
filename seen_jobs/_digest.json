@@ -659,6 +659,11 @@
       "at": "Dec 07 05:21 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 05:31 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3404,6 +3409,55 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622807",
+        "key": "10622807",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer, Leo Manufacturing Software Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10622807/software-development-engineer-leo-manufacturing-software-systems",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622805",
+        "key": "10622805",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Applied Scientist, AWS Security",
+        "url": "https://www.amazon.jobs/en/jobs/10622805/applied-scientist-aws-security",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070024",
+        "key": "1970393557115234",
+        "location": "Multiple Locations; +3 more",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115234",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-07"
