@@ -1274,6 +1274,11 @@
       "at": "Dec 08 01:51 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4665,6 +4670,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/110204507115135686",
         "work_type": "Remote",
         "years": "6+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "There's no such thing as a \"safe system\" - only safer systems. Our Security team works to create and maintain the safest operating environment for Google's users and developers. As a Security Engineer, you help protect network boundaries, keep computer systems and network devices",
+        "job_id": "128359643112972998",
+        "key": "128359643112972998",
+        "location": "New York, NY, USA; +5 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Mandiant FLARE",
+        "title": "Reverse Engineer, Mandiant FLARE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/128359643112972998",
+        "work_type": "Remote",
+        "years": "2+ yrs"
       },
       "slug": "google"
     }
