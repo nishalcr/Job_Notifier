@@ -459,6 +459,11 @@
       "at": "Dec 08 02:21 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:41 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2658,6 +2663,70 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR368970",
+        "key": "JR368970",
+        "location": "California - San Francisco",
+        "posted": "2026-12-08",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer (SMTS) \u2013 Agentic Services & Salesforce Platform",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Software-Engineer--SMTS----Agentic-Services---Salesforce-Platform_JR368970",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2018162",
+        "key": "JR2018162",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Agentic Engineering",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Agentic-Engineering_JR2018162",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2024754",
+        "key": "2024754",
+        "location": "11 Locations",
+        "posted": "2026-12-08",
+        "salary": "$112K\u2013$203K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer Embedded Systems II (Full Time) - United States",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-II--Full-Time----United-States_2024754",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2024526",
+        "key": "2024526",
+        "location": "3 Locations",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer Data & AI I (Full Time) \u2013 United States",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-08"
