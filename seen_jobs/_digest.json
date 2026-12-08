@@ -154,6 +154,11 @@
       "at": "Dec 08 09:59 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 10:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -565,6 +570,123 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623357",
+        "key": "10623357",
+        "location": "Cupertino, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Applied Scientist II, Formal Verification",
+        "url": "https://www.amazon.jobs/en/jobs/10623357/applied-scientist-ii-formal-verification",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "77522073735307974",
+        "key": "77522073735307974",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure",
+        "title": "Senior Staff Software Engineer, Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77522073735307974",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) is what you get when you treat operations as if it\u2019s a software problem. Our mission is to progress, protect, and provide for the software and systems behind all of Google\u2019s public services - Search, Ads, Gmail, Android, YouTube, and AppEngine,",
+        "job_id": "85926740618027718",
+        "key": "85926740618027718",
+        "location": "Raleigh, NC, USA; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Site Reliability Engineering",
+        "title": "Senior Software Engineer, Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/85926740618027718",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814937",
+        "key": "210814937",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-08",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-08",
+        "title": "Lead Software Engineer - Full Stack",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814937",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070002",
+        "key": "1970393557114915",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-08",
+        "team": "Data Science",
+        "title": "Principal Data Scientist - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114915",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342755",
+        "key": "342755",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-08",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342755",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342758",
+        "key": "342758",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-08",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342758",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
