@@ -589,6 +589,11 @@
       "at": "Dec 08 04:11 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 04:22 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3138,6 +3143,23 @@
         "years": "15+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698042-3337",
+        "key": "200698042-3337",
+        "location": "Seattle",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Senior Security Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698042-3337/senior-security-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-08"
