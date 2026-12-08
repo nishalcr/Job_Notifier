@@ -69,6 +69,16 @@
       "at": "Dec 08 09:07 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 09:22 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 09:22 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -298,6 +308,121 @@
         "years": "5+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006622",
+        "key": "R1006622",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "$136K\u2013$169K",
+        "source_posted": "Posted Today",
+        "title": "Senior Associate, Data Scientist - Credit & Sales Intelligence Team (CSI)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist---Credit---Sales-Intelligence-Team--CSI-_R1006622-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007086",
+        "key": "R1007086",
+        "location": "3 Locations",
+        "posted": "2026-12-08",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Global Payment Network)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007086-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007090",
+        "key": "R1007090",
+        "location": "3 Locations",
+        "posted": "2026-12-08",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Global Payment Network)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007090-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8461052",
+        "key": "8461052",
+        "location": "United States",
+        "posted": "2026-12-08",
+        "salary": "$154K\u2013$231K",
+        "source_posted": "2026-12-08",
+        "title": "Market Researcher, Pricing Strategy",
+        "url": "https://stripe.com/jobs/search?gh_jid=8461052",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068872",
+        "key": "1970393557096389",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557096389",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069649",
+        "key": "1970393557113907",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113907",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200045000",
+        "key": "1970393556943137",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Metrics Infrastructure",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556943137",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
