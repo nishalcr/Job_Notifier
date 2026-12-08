@@ -974,6 +974,21 @@
       "at": "Dec 07 09:51 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 10:01 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 10:02 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4153,6 +4168,22 @@
         "source_posted": "2026-12-08",
         "title": "Software Engineer - Java/ Go, RestAPI - GNST",
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016944",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26016942",
+        "key": "26016942",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Software Engineer - Java/ Go, RestAPI - GNST",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016942",
         "work_type": "Hybrid",
         "years": ""
       },
