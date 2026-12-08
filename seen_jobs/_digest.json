@@ -384,6 +384,16 @@
       "at": "Dec 08 01:22 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 01:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2026,6 +2036,107 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697776-0836",
+        "key": "200697776-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Software Development Engineer - Frameworks & AI/ML, Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200697776-0836/software-development-engineer-frameworks-ai-ml-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "29546903104918834",
+        "key": "29546903104918834",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure / Research / Engineering",
+        "title": "Software Engineer, AI Research Infrastructure, FAIR",
+        "url": "https://www.metacareers.com/profile/job_details/29546903104918834",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031863",
+        "key": "2031863",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-08",
+        "salary": "$138K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer (Python), Hybrid, Milpitas, California",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Software-Engineer--Python---Hybrid--Milpitas--California_2031863-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815272",
+        "key": "210815272",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-08",
+        "salary": "$152K\u2013$225K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Lead Cybersecurity Architect",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815272",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069626",
+        "key": "1970393557113820",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer- CTJ - POLY",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070242",
+        "key": "1970393557130896",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ- POLY",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130896",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
