@@ -449,6 +449,16 @@
       "at": "Dec 08 02:12 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2470,6 +2480,70 @@
         "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1",
         "work_type": "",
         "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623836",
+        "key": "10623836",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Applied Scientist, FinTelligence",
+        "url": "https://www.amazon.jobs/en/jobs/10623836/applied-scientist-fintelligence",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618370",
+        "key": "10618370",
+        "location": "New York, New York",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10618370/forward-deployed-engineer-aws-forward-deployed-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007260",
+        "key": "R1007260",
+        "location": "4 Locations",
+        "posted": "2026-12-08",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1007260-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007261",
+        "key": "R1007261",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "$119K\u2013$150K",
+        "source_posted": "Posted Today",
+        "title": "Principal Data Analyst - Card",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Data-Analyst---Card_R1007261-1",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "capitalone"
     }
