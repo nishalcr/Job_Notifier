@@ -254,6 +254,21 @@
       "at": "Dec 08 11:24 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:32 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:32 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1092,6 +1107,88 @@
         "years": "1+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200696719-0836",
+        "key": "200696719-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Siri UI Quality Engineer, Siri UI Automation & Evaluation",
+        "url": "https://jobs.apple.com/en-us/details/200696719-0836/siri-ui-quality-engineer-siri-ui-automation-evaluation?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200697800-3956",
+        "key": "200697800-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Software Development Engineer \u2013 Apps, Enterprise Technology Services",
+        "url": "https://jobs.apple.com/en-us/details/200697800-3956/software-development-engineer-apps-enterprise-technology-services?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809899",
+        "key": "210809899",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809899",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74545",
+        "key": "74545",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-08",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-08",
+        "title": "Design Release Engineer-Seat Complete",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74545",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104349906048",
+        "key": "104349906048",
+        "location": "San Diego, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "title": "Software Engineer 1, Distributed Tracing Platform",
+        "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-08"
