@@ -964,6 +964,16 @@
       "at": "Dec 07 09:42 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 09:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4083,6 +4093,70 @@
         "years": "7+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032696",
+        "key": "2032696",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Tokenomics",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--Tokenomics_2032696",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032445",
+        "key": "2032445",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "$138K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer, Tokenomics",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Software-Engineer--Tokenomics_2032445",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032720",
+        "key": "2032720",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "$166K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer Technical Leader, Tokenomics",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Technical-Leader--Tokenomics_2032720",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26016944",
+        "key": "26016944",
+        "location": "CA, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Software Engineer - Java/ Go, RestAPI - GNST",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016944",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-07"
