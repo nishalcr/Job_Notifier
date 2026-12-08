@@ -514,6 +514,36 @@
       "at": "Dec 08 03:31 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 03:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2937,6 +2967,83 @@
         "years": ""
       },
       "slug": "stripe"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170361",
+        "key": "3170361",
+        "location": "Austin, Texas, United States of America",
+        "posted": "2026-12-08",
+        "salary": "$111K\u2013$162K",
+        "source_posted": "Posted Today",
+        "title": "Security Platform Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3165869",
+        "key": "3165869",
+        "location": "Austin, Texas, United States of America",
+        "posted": "2026-12-08",
+        "salary": "$83K\u2013$128K",
+        "source_posted": "Posted Today",
+        "title": "Android / Linux Networking - Software Engineer - Poly",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1",
+        "work_type": "",
+        "years": "2\u20134 yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139255",
+        "key": "R0139255",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "$130K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer - Android",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Sr-Software-Engineer---Android_R0139255",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8927855002",
+        "key": "8927855002",
+        "location": "United States",
+        "posted": "2026-12-08",
+        "source_posted": "2026-12-08",
+        "title": "AVP, Field Engineering",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-019138",
+        "key": "JR-019138",
+        "location": "3 Locations",
+        "posted": "2026-12-08",
+        "salary": "$172K\u2013$278K",
+        "source_posted": "Posted Today",
+        "title": "Principal Security Researcher",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Principal-Security-Researcher_JR-019138-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-08"
