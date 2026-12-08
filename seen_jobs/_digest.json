@@ -1299,6 +1299,16 @@
       "at": "Dec 08 02:22 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:31 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:31 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4710,6 +4720,24 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "4891941864352534",
+        "key": "4891941864352534",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Remote, US / Security",
+        "title": "Security Engineer, Nation State",
+        "url": "https://www.metacareers.com/profile/job_details/4891941864352534",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-07"
