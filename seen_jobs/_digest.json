@@ -269,6 +269,11 @@
       "at": "Dec 08 11:32 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1189,6 +1194,83 @@
         "years": ""
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR365639",
+        "key": "JR365639",
+        "location": "4 Locations",
+        "posted": "2026-12-08",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Data Infrastructure",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371284",
+        "key": "JR371284",
+        "location": "California - San Francisco",
+        "posted": "2026-12-08",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering PMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR371284",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809901",
+        "key": "210809901",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Sr Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809901",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8931449002",
+        "key": "8931449002",
+        "location": "Maryland; +2 more",
+        "posted": "2026-12-08",
+        "source_posted": "2026-12-08",
+        "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342870",
+        "key": "342870",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$70K\u2013$166K",
+        "source_posted": "2026-12-08",
+        "title": "Core Infrastructure Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342870",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
