@@ -183,6 +183,121 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698453-0836",
+        "key": "200698453-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Senior ML Data Engineer, MLO",
+        "url": "https://jobs.apple.com/en-us/details/200698453-0836/senior-ml-data-engineer-mlo?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619137",
+        "key": "10619137",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Senior Software Development Engineer, Agent Registry",
+        "url": "https://www.amazon.jobs/en/jobs/10619137/senior-software-development-engineer-agent-registry",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1700220538324513",
+        "key": "1700220538324513",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Bellevue, WA",
+        "title": "Software Engineer, Machine Learning - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/1700220538324513",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75424",
+        "key": "75424",
+        "location": "Long Beach, CA, United States",
+        "posted": "2026-12-08",
+        "salary": "$139K\u2013$284K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Closures Systems Sealing Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75424",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006789",
+        "key": "R1006789",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006789-2",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006768",
+        "key": "R1006768",
+        "location": "Richmond, VA",
+        "posted": "2026-12-08",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006768-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352524",
+        "key": "352524",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352524",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
