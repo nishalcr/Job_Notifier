@@ -229,6 +229,31 @@
       "at": "Dec 08 11:01 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:23 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:23 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:24 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:24 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:24 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -971,6 +996,102 @@
         "years": "4+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623538",
+        "key": "10623538",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Satellite GNC Engineer, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10623538/satellite-gnc-engineer-amazon-leo",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620043",
+        "key": "10620043",
+        "location": "North Reading, Massachusetts",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Sr Applied Scientist, Agentic Robotics, Amazon Robotics",
+        "url": "https://www.amazon.jobs/en/jobs/10620043/sr-applied-scientist-agentic-robotics-amazon-robotics",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623542",
+        "key": "10623542",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Applied Scientist, Amazon Devices",
+        "url": "https://www.amazon.jobs/en/jobs/10623542/applied-scientist-amazon-devices",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8318903",
+        "key": "8318903",
+        "location": "Remote - United States",
+        "posted": "2026-12-08",
+        "salary": "$191K\u2013$267K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Android Engineer, Android Platform",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006118",
+        "key": "R1006118",
+        "location": "New York, NY",
+        "posted": "2026-12-08",
+        "salary": "$148K\u2013$169K",
+        "source_posted": "Posted Today",
+        "title": "Senior Associate, Data Scientist -Gen AI (Business Cards & Payments)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist--Gen-AI--Business-Cards---Payments-_R1006118",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "349944",
+        "key": "349944",
+        "location": "United States; +8 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Junior Federal Enterprise Architect - VA",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349944",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
