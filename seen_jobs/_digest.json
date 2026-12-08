@@ -214,6 +214,21 @@
       "at": "Dec 08 10:51 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:01 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:01 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -856,6 +871,73 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623430",
+        "key": "10623430",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer II, Devices & Services Energy",
+        "url": "https://www.amazon.jobs/en/jobs/10623430/software-development-engineer-ii-devices-services-energy",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1683780993156127",
+        "key": "1683780993156127",
+        "location": "Redmond, WA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Research / Artificial Intelligence / Machine Learning",
+        "title": "AI Research Scientist, Robotics - Loco-Manipulation",
+        "url": "https://www.metacareers.com/profile/job_details/1683780993156127",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "102468",
+        "key": "102468",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Applied AI Engineer, Top Hardware Priorities",
+        "url": "https://careers.amd.com/careers-home/jobs/102468",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200047662",
+        "key": "1970393556958757",
+        "location": "Multiple Locations",
+        "posted": "2026-12-08",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Principal UX Engineering Lead",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556958757",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
