@@ -424,6 +424,31 @@
       "at": "Dec 08 02:02 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:11 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:12 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:12 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 02:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2349,6 +2374,104 @@
         "years": "2+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623829",
+        "key": "10623829",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer II, AWS Cross Domain Services (CDS)",
+        "url": "https://www.amazon.jobs/en/jobs/10623829/software-development-engineer-ii-aws-cross-domain-services-cds",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623833",
+        "key": "10623833",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer - Amazon LEO, LEO Pop Control Plane",
+        "url": "https://www.amazon.jobs/en/jobs/10623833/software-development-engineer-amazon-leo-leo-pop-control-plane",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623832",
+        "key": "10623832",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Sr Software Development Engineer, Amazon Leo, LEO Pop Control Plane",
+        "url": "https://www.amazon.jobs/en/jobs/10623832/sr-software-development-engineer-amazon-leo-leo-pop-control-plane",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "105913869146170054",
+        "key": "105913869146170054",
+        "location": "Seattle, WA, USA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Systems and Virtualization / Google Compute Engine",
+        "title": "Senior Staff Software Engineer, Systems and Virtualization, Google Compute Engine",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/105913869146170054",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007256",
+        "key": "R1007256",
+        "location": "4 Locations",
+        "posted": "2026-12-08",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5_R1007256-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007248",
+        "key": "R1007248",
+        "location": "3 Locations",
+        "posted": "2026-12-08",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Risk Tech)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-08"
