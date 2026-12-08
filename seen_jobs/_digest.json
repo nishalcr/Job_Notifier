@@ -304,6 +304,26 @@
       "at": "Dec 08 12:12 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 12:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:22 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:22 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1450,6 +1470,54 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122823",
+        "key": "R122823",
+        "location": "6625 Excellence Way, Plano, TX, USA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Quality System Innovation Engineer [Plano, TX Onsite]",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Software-Quality-System-Innovation-Engineer--Plano--TX-Onsite-_R122823-1",
+        "work_type": "Onsite",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289899",
+        "key": "JR0289899",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-08",
+        "salary": "$181K\u2013$255K",
+        "source_posted": "Posted Today",
+        "title": "Module Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0289899",
+        "work_type": "Hybrid",
+        "years": "15+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Pinterest",
+      "job": {
+        "job_id": "8402429",
+        "key": "8402429",
+        "location": "San Francisco, CA, US; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Sr. Software Engineer, Big Data, tvScientific",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "pinterest"
     }
   ],
   "last_sent": "2026-12-08"
