@@ -469,6 +469,16 @@
       "at": "Dec 08 02:51 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:01 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 03:01 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2748,6 +2758,86 @@
         "years": "6\u201310 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623889",
+        "key": "10623889",
+        "location": "Austin, Texas",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "SAP UX Design SME, Full-Stack Developer",
+        "url": "https://www.amazon.jobs/en/jobs/10623889/sap-ux-design-sme-full-stack-developer",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623882",
+        "key": "10623882",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Satellite Payload Operations Engineer, Leo Networking Software",
+        "url": "https://www.amazon.jobs/en/jobs/10623882/satellite-payload-operations-engineer-leo-networking-software",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623894",
+        "key": "10623894",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "SAP Security Architect, SAP ERP Team",
+        "url": "https://www.amazon.jobs/en/jobs/10623894/sap-security-architect-sap-erp-team",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623887",
+        "key": "10623887",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Senior Software Development Engineer, Software Defined Network Agent",
+        "url": "https://www.amazon.jobs/en/jobs/10623887/senior-software-development-engineer-software-defined-network-agent",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303332",
+        "key": "303332",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-08",
+        "salary": "$101K\u2013$139K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Software Engineer - IT",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303332",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-08"
