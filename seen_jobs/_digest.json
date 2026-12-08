@@ -1239,6 +1239,36 @@
       "at": "Dec 08 01:31 AM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:42 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:42 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 01:42 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:42 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 01:42 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 01:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4614,6 +4644,24 @@
         "years": ""
       },
       "slug": "uber"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "At Google, we \"Focus on the user and all else will follow.\" Our UX Engineers are versatile, passionate, and driven to advance the vision for our design teams. Comfortable working across discipline lines, you will develop products and prototypes that bring innovative ideas to life",
+        "job_id": "110204507115135686",
+        "key": "110204507115135686",
+        "location": "Austin, TX, USA; +3 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Cloud Learning Services",
+        "title": "Senior UX Engineer, Cloud Learning Services",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/110204507115135686",
+        "work_type": "Remote",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-07"
