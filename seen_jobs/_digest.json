@@ -349,6 +349,11 @@
       "at": "Dec 08 12:51 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:01 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1809,6 +1814,57 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698482-0836",
+        "key": "200698482-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Senior Computer Vision Software Engineer \u2014 Camera Technologies & Systems",
+        "url": "https://jobs.apple.com/en-us/details/200698482-0836/senior-computer-vision-software-engineer-camera-technologies-systems?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069912",
+        "key": "1970393557114678",
+        "location": "Multiple Locations",
+        "posted": "2026-12-08",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-08",
+        "team": "Security Research",
+        "title": "Senior Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114678",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070252",
+        "key": "1970393557130912",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-08",
+        "team": "Research Sciences",
+        "title": "Research Scientist - Economist",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130912",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
