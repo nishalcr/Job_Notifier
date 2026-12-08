@@ -864,6 +864,16 @@
       "at": "Dec 07 08:31 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 08:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 08:41 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3868,6 +3878,38 @@
         "years": "2+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10604676",
+        "key": "10604676",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer, Commerce Platform ADC, Team Mercury",
+        "url": "https://www.amazon.jobs/en/jobs/10604676/software-development-engineer-commerce-platform-adc-team-mercury",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104324859680",
+        "key": "104324859680",
+        "location": "California; +more",
+        "posted": "2026-12-08",
+        "salary": "$188K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer, Cloud Operations",
+        "url": "https://jobs.intuit.com/job/california/staff-software-engineer-cloud-operations/27595/104324859680",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-07"
