@@ -749,6 +749,26 @@
       "at": "Dec 07 06:41 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 06:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 06:51 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 06:51 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 06:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3639,6 +3659,24 @@
         "years": "12+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1707292887583918",
+        "key": "1707292887583918",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Austin, TX",
+        "title": "Product Quality Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1707292887583918",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-07"
