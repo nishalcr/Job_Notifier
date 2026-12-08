@@ -1409,6 +1409,21 @@
       "at": "Dec 08 04:02 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 04:11 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 04:12 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 04:12 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4870,6 +4885,24 @@
         "team": "Data Infrastructure and Agentic Platforms / Google Ads",
         "title": "Software Engineer III, Data Infrastructure and Agentic Platforms, Google Ads",
         "url": "https://www.google.com/about/careers/applications/jobs/results/125161163787772614",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "124598213834351302",
+        "key": "124598213834351302",
+        "location": "Mountain View, CA, USA; +2 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Generative Media AI / Apparel ML",
+        "title": "Software Engineer, Generative Media AI, Apparel ML",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/124598213834351302",
         "work_type": "Remote",
         "years": "2+ yrs"
       },
