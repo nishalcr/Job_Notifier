@@ -3160,6 +3160,40 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44026",
+        "key": "790319953523",
+        "location": "Los Angeles,California,United States of America",
+        "posted": "2026-12-08",
+        "salary": "$310K\u2013$625K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "Machine Learning Software Engineer, L4 - GenAI Engineering, AI Strategy and Innovation",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319953523",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "bdfa43b2-c989-4e7b-a0f6-7481ae9271ba",
+        "key": "bdfa43b2-c989-4e7b-a0f6-7481ae9271ba",
+        "location": "US-WA-Bellevue",
+        "posted": "2026-12-08",
+        "salary": "$200K\u2013$288K",
+        "source_posted": "2026-12-08",
+        "team": "Engineering",
+        "title": "Senior Software Engineer/Tech Lead",
+        "url": "https://jobs.ashbyhq.com/snowflake/bdfa43b2-c989-4e7b-a0f6-7481ae9271ba",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-08"
