@@ -938,6 +938,39 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698347-0836",
+        "key": "200698347-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Camera and Photos - QA Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698347-0836/camera-and-photos-qa-engineer?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26016937",
+        "key": "26016937",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Software Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016937",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-08"
