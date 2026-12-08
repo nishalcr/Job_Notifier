@@ -394,6 +394,16 @@
       "at": "Dec 08 01:31 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2137,6 +2147,40 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623792",
+        "key": "10623792",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
+        "url": "https://www.amazon.jobs/en/jobs/10623792/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "100908686058103494",
+        "key": "100908686058103494",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Search",
+        "title": "Software Engineer III, AI/ML, Search",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/100908686058103494",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-08"
