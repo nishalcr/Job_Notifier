@@ -164,6 +164,16 @@
       "at": "Dec 08 10:15 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:25 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:26 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -692,6 +702,22 @@
         "years": "6+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623377",
+        "key": "10623377",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Business Intelligence Engineer, Worldwide Customer Service Finance",
+        "url": "https://www.amazon.jobs/en/jobs/10623377/business-intelligence-engineer-worldwide-customer-service-finance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-08"
