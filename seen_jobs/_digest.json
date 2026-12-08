@@ -1614,6 +1614,21 @@
       "at": "Dec 08 06:31 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 06:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 06:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 06:41 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5243,6 +5258,22 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "109458",
+        "key": "109458",
+        "location": "Austin, Texas",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "AI/ML SW/HW CO-Design Lead",
+        "url": "https://careers.amd.com/careers-home/jobs/109458",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-07"
