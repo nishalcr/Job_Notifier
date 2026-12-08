@@ -334,6 +334,16 @@
       "at": "Dec 08 12:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 12:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1696,6 +1706,72 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR365620",
+        "key": "JR365620",
+        "location": "3 Locations",
+        "posted": "2026-12-08",
+        "salary": "$145K\u2013$268K",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer, Automation",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Network-Engineer--Automation_JR365620",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210803620",
+        "key": "210803620",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Lead Architect",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803620",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069469",
+        "key": "1970393557112921",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557112921",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "56643af8-6fc9-45d2-a8ec-bd142e25dfc8",
+        "key": "56643af8-6fc9-45d2-a8ec-bd142e25dfc8",
+        "location": "US-CA-Menlo Park; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$157K\u2013$205K",
+        "source_posted": "2026-12-08",
+        "team": "People",
+        "title": "Senior People Partner \u2013 Engineering",
+        "url": "https://jobs.ashbyhq.com/snowflake/56643af8-6fc9-45d2-a8ec-bd142e25dfc8",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-08"
