@@ -324,6 +324,16 @@
       "at": "Dec 08 12:22 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:32 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 12:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1518,6 +1528,174 @@
         "years": ""
       },
       "slug": "pinterest"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623719",
+        "key": "10623719",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "System Development Engineer, Software, Controls and Science",
+        "url": "https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1716372963526911",
+        "key": "1716372963526911",
+        "location": "New York, NY",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Research / Artificial Intelligence",
+        "title": "Research Scientist, Machine Learning for Wearables",
+        "url": "https://www.metacareers.com/profile/job_details/1716372963526911",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Engineering at Uber means building for real world impact under real world constraints. The problems are complex, the systems are massive, and the pace is fast. You\u2019ll need to make smart decisions with imperfect information \u2014 and own them. If you think in systems, s",
+        "job_id": "305990",
+        "key": "305990",
+        "location": "New York City, New York; +1 more",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Engineer",
+        "title": "Software Engineer II - Android, Mobile Networking",
+        "url": "https://jobs.uber.com/en/jobs/305990/",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070148",
+        "key": "1970393557130677",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130677",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068224",
+        "key": "1970393557076233",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-08",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076233",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070038",
+        "key": "1970393557115334",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115334",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "875b5512-fefb-4ffb-9062-d6c6c8655d76",
+        "key": "875b5512-fefb-4ffb-9062-d6c6c8655d76",
+        "location": "US-CA-Dublin",
+        "posted": "2026-12-08",
+        "salary": "$249K\u2013$374K",
+        "source_posted": "2026-12-08",
+        "team": "Engineering",
+        "title": "Principal Security Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/875b5512-fefb-4ffb-9062-d6c6c8655d76",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025548",
+        "key": "JR-025548",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Sr-Staff-Software-Engineer--Quantum-Safe-Security-_JR-025548",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025549",
+        "key": "JR-025549",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer (Quantum-Safe Security)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Software-Engineer--Quantum-Safe-Security-_JR-025549",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025550",
+        "key": "JR-025550",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Sr-Principal-Software-Engineer--Quantum-Safe-Security-_JR-025550-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-08"
