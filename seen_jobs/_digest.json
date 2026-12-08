@@ -1224,6 +1224,16 @@
       "at": "Dec 08 01:11 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 01:21 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 01:22 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4545,6 +4555,60 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We're building out a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners. This team is focused on the hardest",
+        "job_id": "306008",
+        "key": "306008",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Engineer",
+        "title": "Software Engineer II - AV Labs - Platform",
+        "url": "https://jobs.uber.com/en/jobs/306008/",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We're building out a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners. This team is focused on the hardest",
+        "job_id": "305890",
+        "key": "305890",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Engineer",
+        "title": "Software Engineer I - AV Labs - Platform",
+        "url": "https://jobs.uber.com/en/jobs/305890/",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We're building out a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners. This team is focused on the hardest",
+        "job_id": "305884",
+        "key": "305884",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Engineer",
+        "title": "Machine Learning Engineer I - Semantics, AV Labs",
+        "url": "https://jobs.uber.com/en/jobs/305884/",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-07"
