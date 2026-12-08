@@ -189,6 +189,16 @@
       "at": "Dec 08 10:32 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 10:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -765,6 +775,39 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017535",
+        "key": "26017535",
+        "location": "TX, United States",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "title": "Software Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017535",
+        "work_type": "Hybrid",
+        "years": "4\u20138 yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070172",
+        "key": "1970393557130791",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-08",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-08",
+        "team": "Software Engineering",
+        "title": "Sr Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130791",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
