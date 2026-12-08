@@ -769,6 +769,26 @@
       "at": "Dec 07 06:51 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:01 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 07 07:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 07:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3677,6 +3697,22 @@
         "years": "6+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289915",
+        "key": "JR0289915",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-08",
+        "salary": "$134K\u2013$189K",
+        "source_posted": "Posted Today",
+        "title": "Co-Packaged Optics Module Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Co-Packaged-Optics-Module-Development-Engineer_JR0289915",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-07"
