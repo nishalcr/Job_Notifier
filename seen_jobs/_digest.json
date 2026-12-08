@@ -1689,6 +1689,21 @@
       "at": "Dec 08 07:21 AM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 07:37 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 07:37 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 07:37 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5334,6 +5349,23 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "146472",
+        "key": "146472",
+        "location": "Multiple Cities",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent - Enterprise Architect,  Business Systems & Technology",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=146472",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-07"
