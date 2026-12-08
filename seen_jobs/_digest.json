@@ -1479,6 +1479,11 @@
       "at": "Dec 08 04:51 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:02 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4962,6 +4967,38 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031217",
+        "key": "JR2031217",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Systems Software Architect - NVLink",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Systems-Software-Architect---NVLink_JR2031217",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031191",
+        "key": "JR2031191",
+        "location": "2 Locations",
+        "posted": "2026-12-08",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, AI Storage Infrastructure",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--AI-Storage-Infrastructure_JR2031191",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-07"
