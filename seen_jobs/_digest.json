@@ -919,6 +919,21 @@
       "at": "Dec 07 09:11 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 07 09:21 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3971,6 +3986,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
+        "key": "2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
+        "location": "US-CA-Menlo Park; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$200K\u2013$288K",
+        "source_posted": "2026-12-08",
+        "team": "Engineering",
+        "title": "Senior Forward Deployed Engineer - AI/ML",
+        "url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-07"
