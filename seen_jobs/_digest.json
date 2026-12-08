@@ -464,6 +464,11 @@
       "at": "Dec 08 02:41 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 02:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2727,6 +2732,22 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "346771",
+        "key": "346771",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-08",
+        "salary": "$104K\u2013$235K",
+        "source_posted": "2026-12-08",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346771",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
