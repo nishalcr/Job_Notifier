@@ -704,6 +704,26 @@
       "at": "Dec 09 04:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:11 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:12 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:12 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2897,6 +2917,22 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "304225",
+        "key": "304225",
+        "location": "TX, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Senior Engineer, Solutions Architecture",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304225",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-09"
