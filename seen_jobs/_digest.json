@@ -224,6 +224,11 @@
       "at": "Dec 09 10:41 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -699,6 +704,72 @@
         "years": "1+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698597-0836",
+        "key": "200698597-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer - Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200698597-0836/senior-software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624538",
+        "key": "10624538",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "SDE II, Salesforce Success Central Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10624538/sde-ii-salesforce-success-central-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621279",
+        "key": "10621279",
+        "location": "San Francisco, California",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Engineer I, Ads",
+        "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070234",
+        "key": "1970393557130877",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-09",
+        "team": "Software Engineering",
+        "title": "Principal Cybersecurity Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130877",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-09"
