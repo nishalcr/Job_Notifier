@@ -489,6 +489,21 @@
       "at": "Dec 09 01:21 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 01:38 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 01:38 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 01:38 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1894,6 +1909,41 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1120985",
+        "key": "R1120985",
+        "location": "Work at Home, Texas, United States",
+        "posted": "2026-12-09",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Senior Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1120985/Senior-Software-Development-Engineer",
+        "work_type": "Hybrid",
+        "years": "8\u201310 yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371298",
+        "key": "JR371298",
+        "location": "3 Locations",
+        "posted": "2026-12-09",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering LMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-09"
