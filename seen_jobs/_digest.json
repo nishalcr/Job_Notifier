@@ -549,6 +549,21 @@
       "at": "Dec 09 01:52 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 02:01 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 02:01 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2005,6 +2020,71 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1114319",
+        "key": "R1114319",
+        "location": "Work At Home-Connecticut",
+        "posted": "2026-12-09",
+        "salary": "$175K\u2013$335K",
+        "source_posted": "Posted Today",
+        "title": "Distinguished Engineer, Enterprise Asset Intelligence",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Connecticut/Distinguished-Engineer--Enterprise-Asset-Intelligence_R1114319",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74546",
+        "key": "74546",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-09",
+        "salary": "$100K\u2013$193K",
+        "source_posted": "2026-12-09",
+        "title": "Senior AI Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74546",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44054",
+        "key": "790319981352",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-09",
+        "salary": "$270K\u2013$420K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Integration Engineer 5 - Ads Engineering",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319981352",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353476",
+        "key": "353476",
+        "location": "Seattle, WA, United States; +4 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Lead Principal Data Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353476",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
