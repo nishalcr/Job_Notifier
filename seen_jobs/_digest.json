@@ -564,6 +564,16 @@
       "at": "Dec 09 02:01 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 02:12 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 02:12 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2085,6 +2095,73 @@
         "years": "15+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10607715",
+        "key": "10607715",
+        "location": "New York, New York",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 4, 2026",
+        "title": "Software Developer Engineer, Omnichannel Grocery Advertising",
+        "url": "https://www.amazon.jobs/en/jobs/10607715/software-developer-engineer-omnichannel-grocery-advertising",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069480",
+        "key": "1970393557112994",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-09",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - Backend",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557112994",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069214",
+        "key": "1970393557108943",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-09",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557108943",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070426",
+        "key": "1970393557131488",
+        "location": "Reston, Virginia",
+        "posted": "2026-12-09",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-09",
+        "team": "Security Research",
+        "title": "Principal AI Security Architect - CTJ - POLY",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131488",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-09"
