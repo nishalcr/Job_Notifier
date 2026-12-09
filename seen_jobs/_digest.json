@@ -144,6 +144,21 @@
       "at": "Dec 09 09:41 AM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 09:52 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 09:52 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 09:52 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -407,6 +422,56 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Yahoo",
+      "job": {
+        "job_id": "JR0027673",
+        "key": "JR0027673",
+        "location": "United States of America",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Dev Engineer, Back End",
+        "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Principal-Software-Dev-Engineer--Back-End_JR0027673",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "yahoo"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068480",
+        "key": "1970393557078476",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-09",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - Full Stack",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078476",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069484",
+        "key": "1970393557113077",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-09",
+        "team": "Security Research",
+        "title": "Principal Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113077",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-09"
