@@ -739,6 +739,21 @@
       "at": "Dec 09 04:22 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:41 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3078,6 +3093,89 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR368953",
+        "key": "JR368953",
+        "location": "Washington - Bellevue",
+        "posted": "2026-12-09",
+        "salary": "$117K\u2013$177K",
+        "source_posted": "Posted Today",
+        "title": "Member of Technical Staff, Data Science Engineering",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Our mission is to protect, defend, and secure the company's products, infrastructure, and data by building highly available, scalable, and extensible security solutions and services. We are seeking a Senior Security Engineer, Vulnerability Management to contribute",
+        "job_id": "305047",
+        "key": "305047",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Engineer",
+        "title": "Sr Security Engineer - Engineer",
+        "url": "https://jobs.uber.com/en/jobs/305047/",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2030824",
+        "key": "2030824",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "$168K\u2013$275K",
+        "source_posted": "Posted Today",
+        "title": "Machine Learning Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Machine-Learning-Engineer_2030824",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2010705",
+        "key": "2010705",
+        "location": "RTP, North Carolina, US",
+        "posted": "2026-12-09",
+        "salary": "$129K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer_2010705-1",
+        "work_type": "Hybrid",
+        "years": "5\u20137 yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148052",
+        "key": "148052",
+        "location": "Multiple Cities",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Application Architect-AWS Cloud",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148052",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-09"
