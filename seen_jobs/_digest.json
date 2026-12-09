@@ -634,6 +634,21 @@
       "at": "Dec 08 05:42 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 05:51 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3430,6 +3445,39 @@
         "years": ""
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624019",
+        "key": "10624019",
+        "location": "Austin, Texas",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "System Development Engineer, Amazon Health Services",
+        "url": "https://www.amazon.jobs/en/jobs/10624019/system-development-engineer-amazon-health-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "58937cf4-7faf-4c91-9004-8b68bcb6a733",
+        "key": "58937cf4-7faf-4c91-9004-8b68bcb6a733",
+        "location": "US-WA-Bellevue",
+        "posted": "2026-12-09",
+        "salary": "$236K\u2013$339K",
+        "source_posted": "2026-12-09",
+        "team": "Engineering",
+        "title": "Staff Software Engineer \u2014 AI, Developer Experience",
+        "url": "https://jobs.ashbyhq.com/snowflake/58937cf4-7faf-4c91-9004-8b68bcb6a733",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-08"
