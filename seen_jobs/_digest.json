@@ -799,6 +799,36 @@
       "at": "Dec 08 07:51 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 08:00 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 08:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:01 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:01 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3924,6 +3954,24 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Team As a Senior Software Engineer (iOS) on the Eats Mobile Platform team at Uber, you will build the foundation that the Uber Eats iOS app and Uber's delivery partners run on. That includes the WebView platform that renders much of the Eats experience, the SDKs that br",
+        "job_id": "304440",
+        "key": "304440",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Engineer",
+        "title": "Sr Software Engineer, iOS- UberEat Mobile Platform",
+        "url": "https://jobs.uber.com/en/jobs/304440/",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-08"
