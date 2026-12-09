@@ -184,6 +184,16 @@
       "at": "Dec 09 10:14 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 10:21 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -529,6 +539,23 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44031",
+        "key": "790319955593",
+        "location": "Remote, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "Machine Learning Engineer 5 - Content Enterprise",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319955593",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-09"
