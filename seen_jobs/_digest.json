@@ -679,6 +679,11 @@
       "at": "Dec 09 03:41 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:52 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2744,6 +2749,103 @@
         "years": "5+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698900-0836",
+        "key": "200698900-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Sr Software Engineer, GenAI Platform & Practice",
+        "url": "https://jobs.apple.com/en-us/details/200698900-0836/sr-software-engineer-genai-platform-practice?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625105",
+        "key": "10625105",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer, AWS Context",
+        "url": "https://www.amazon.jobs/en/jobs/10625105/software-development-engineer-aws-context",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625115",
+        "key": "10625115",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Senior Applied Scientist, App Advertising",
+        "url": "https://www.amazon.jobs/en/jobs/10625115/senior-applied-scientist-app-advertising",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303241",
+        "key": "303241",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Senior Principal Engineer, Service Delivery",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303241",
+        "work_type": "Onsite",
+        "years": "10+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342780",
+        "key": "342780",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Platform Software Engineer (OCI - Developer Platform)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342780",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353360",
+        "key": "353360",
+        "location": "Reston, VA, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Principal Planning & Deployment Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353360",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
