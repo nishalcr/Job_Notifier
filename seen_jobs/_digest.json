@@ -574,6 +574,21 @@
       "at": "Dec 09 02:12 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 02:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:31 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2162,6 +2177,104 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625023",
+        "key": "10625023",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer Apprentice - Military Veterans",
+        "url": "https://www.amazon.jobs/en/jobs/10625023/software-development-engineer-apprentice-military-veterans",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031337",
+        "key": "JR2031337",
+        "location": "US, CA, Remote",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Security Engineer - NVIDIA Mission Control",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Security-Engineer---NVIDIA-Mission-Control_JR2031337",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301707",
+        "key": "301707",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "System Dev Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301707",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069477",
+        "key": "1970393557112970",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-09",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer - Commerce",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557112970",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070019",
+        "key": "1970393557115217",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-09",
+        "team": "Site Reliability Engineering",
+        "title": "Site Reliability Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115217",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "337184",
+        "key": "337184",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$89K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337184",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
