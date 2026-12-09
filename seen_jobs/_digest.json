@@ -424,6 +424,36 @@
       "at": "Dec 09 12:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 01:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 01:01 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 01:01 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 01:01 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 01:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 01:02 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1632,6 +1662,170 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624874",
+        "key": "10624874",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10624874/software-development-engineer-leo-telemetry-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624875",
+        "key": "10624875",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10624875/software-development-engineer-leo-telemetry-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624864",
+        "key": "10624864",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027",
+        "url": "https://www.amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+        "work_type": "",
+        "years": "18+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624863",
+        "key": "10624863",
+        "location": "New York, New York",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
+        "url": "https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+        "work_type": "",
+        "years": "18+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1903006220713755",
+        "key": "1903006220713755",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Enterprise Engineering / Engineering",
+        "title": "Security Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1903006220713755",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139378",
+        "key": "R0139378",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-09",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer- Backend Java",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Senior-Software-Engineer--Backend-Java_R0139378",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289866",
+        "key": "JR0289866",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-09",
+        "salary": "$164K\u2013$312K",
+        "source_posted": "Posted Today",
+        "title": "Intel Foundry Senior Customer Quality Engineer - Early Engagement",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Customer-Quality-Engineer---Early-Engagement_JR0289866",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "87682",
+        "key": "87682",
+        "location": "San Jose, California",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Applied Research Scientist",
+        "url": "https://careers.amd.com/careers-home/jobs/87682",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069577",
+        "key": "1970393557113457",
+        "location": "Mountain View, California",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-09",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113457",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Atlassian",
+      "job": {
+        "job_id": "31203",
+        "key": "31203",
+        "location": "San Francisco, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://careers-americas.icims.com/jobs/31203/senior-software-engineer/job",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "atlassian"
     }
   ],
   "last_sent": "2026-12-09"
