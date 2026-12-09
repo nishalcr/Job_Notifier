@@ -129,6 +129,21 @@
       "at": "Dec 09 09:31 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 09:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 09:41 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 09:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -376,6 +391,22 @@
         "years": "5\u20137 yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007310",
+        "key": "R1007310",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer 4 - CORE Technology (Connectivity, F5-CTS, Automation)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Network-Engineer-4---CORE-Technology--Connectivity--F5-CTS--Automation-_R1007310-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-09"
