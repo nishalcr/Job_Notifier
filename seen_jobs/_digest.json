@@ -619,6 +619,21 @@
       "at": "Dec 08 05:32 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 05:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:42 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:42 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3335,6 +3350,86 @@
         "years": "5+ yrs"
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624013",
+        "key": "10624013",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Senior Business Intelligence Engineer, TOM Central Program - Data Infra Team",
+        "url": "https://www.amazon.jobs/en/jobs/10624013/senior-business-intelligence-engineer-tom-central-program-data-infra-team",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122833",
+        "key": "R122833",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-12-09",
+        "salary": "$114K\u2013$152K",
+        "source_posted": "Posted Today",
+        "title": "Non-Enterprise Systems Engineering TR",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Non-Enterprise-Systems-Engineering-TR_R122833",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104363050448",
+        "key": "104363050448",
+        "location": "San Diego; +more",
+        "posted": "2026-12-09",
+        "salary": "$241K\u2013$326K",
+        "source_posted": "",
+        "title": "Principal Data Scientist, AI Search (GEO)",
+        "url": "https://jobs.intuit.com/job/san-diego/principal-data-scientist-ai-search-geo/27595/104363050448",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104363050432",
+        "key": "104363050432",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-09",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Senior Staff Agentic AI Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-agentic-ai-engineer/27595/104363050432",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104363044208",
+        "key": "104363044208",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-09",
+        "salary": "$207K\u2013$280K",
+        "source_posted": "",
+        "title": "Staff Security Engineer - Product Security",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-security-engineer-product-security/27595/104363044208",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-08"
