@@ -2512,6 +2512,23 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698868-0836",
+        "key": "200698868-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
+        "url": "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-09"
