@@ -619,6 +619,36 @@
       "at": "Dec 09 02:52 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 03:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 03:01 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 03:01 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 03:01 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2400,6 +2430,86 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342786",
         "work_type": "Onsite",
         "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1120175",
+        "key": "R1120175",
+        "location": "Scottsdale-9501 East Shea Blvd",
+        "posted": "2026-12-09",
+        "salary": "$72K\u2013$144K",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Scottsdale-9501-East-Shea-Blvd/Software-Development-Engineer_R1120175",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1113530",
+        "key": "R1113530",
+        "location": "5 Locations",
+        "posted": "2026-12-09",
+        "salary": "$83K\u2013$204K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Engineer - Security Automation",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/RI---Woonsocket/Senior-Data-Engineer---Security-Automation_R1113530",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139500",
+        "key": "R0139500",
+        "location": "3 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer \u2014 Reliability & Resilience",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer---Reliability---Resilience_R0139500-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139517",
+        "key": "R0139517",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-09",
+        "salary": "$196K\u2013$292K",
+        "source_posted": "Posted Today",
+        "title": "Sr Staff Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Staff-Data-Scientist_R0139517-1",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352757",
+        "key": "352757",
+        "location": "Seattle, WA, United States; +4 more",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Principal Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352757",
+        "work_type": "",
+        "years": ""
       },
       "slug": "oracle"
     }
