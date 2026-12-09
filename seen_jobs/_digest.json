@@ -689,6 +689,21 @@
       "at": "Dec 08 06:32 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 06:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 06:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 06:42 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3733,6 +3748,22 @@
         "years": "1+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3168562",
+        "key": "3168562",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Enterprise Manageability & Policy Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Senior-Enterprise-Manageability---Policy-Engineer_3168562",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
     }
   ],
   "last_sent": "2026-12-08"
