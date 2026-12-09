@@ -764,6 +764,21 @@
       "at": "Dec 08 07:31 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 07:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 07:42 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 07:42 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3873,6 +3888,22 @@
         "years": ""
       },
       "slug": "hp"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75285",
+        "key": "75285",
+        "location": "United States",
+        "posted": "2026-12-09",
+        "salary": "$95K\u2013$182K",
+        "source_posted": "2026-12-09",
+        "title": "Cloud Platform Software Engineer \u2014 Global Connected Vehicle Platform",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75285",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-08"
