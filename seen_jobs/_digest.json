@@ -384,6 +384,26 @@
       "at": "Dec 09 12:31 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1512,6 +1532,54 @@
         "years": ""
       },
       "slug": "atlassian"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369308",
+        "key": "JR369308",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Architect- M&A Post-Sales",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Texas---Dallas/Principal-Architect--M-A-Post-Sales_JR369308",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370705",
+        "key": "JR370705",
+        "location": "5 Locations",
+        "posted": "2026-12-09",
+        "salary": "$172K\u2013$333K",
+        "source_posted": "Posted Today",
+        "title": "Forward Deployed Engineering Lead, AI Research",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---Palo-Alto/Forward-Deployed-Engineering-Lead--AI-Research_JR370705",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370703",
+        "key": "JR370703",
+        "location": "5 Locations",
+        "posted": "2026-12-09",
+        "salary": "$172K\u2013$333K",
+        "source_posted": "Posted Today",
+        "title": "Forward Deployed Engineering Lead, AI Research",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---Palo-Alto/Forward-Deployed-Engineering-Lead--AI-Research_JR370703",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-09"
