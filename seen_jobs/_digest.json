@@ -1079,6 +1079,26 @@
       "at": "Dec 08 11:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:11 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 11:11 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 11:11 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4302,6 +4322,22 @@
         "years": "8\u201310 yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624153",
+        "key": "10624153",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Engineer II - AWS Elastic Block Store (EBS) Performance,  AWS Elastic Block Store (EBS) Performance",
+        "url": "https://www.amazon.jobs/en/jobs/10624153/software-engineer-ii-aws-elastic-block-store-ebs-performance-aws-elastic-block-store-ebs-performance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-08"
