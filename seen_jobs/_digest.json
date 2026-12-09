@@ -199,6 +199,31 @@
       "at": "Dec 09 10:31 AM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 10:40 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -591,6 +616,87 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353430",
         "work_type": "",
         "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624560",
+        "key": "10624560",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "System Development Engineer II, PLM",
+        "url": "https://www.amazon.jobs/en/jobs/10624560/system-development-engineer-ii-plm",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2020524",
+        "key": "JR2020524",
+        "location": "3 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Systems Software Engineer, Accelerated Kubernetes Performance and Scale - DGX Cloud",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--Accelerated-Kubernetes-Performance-and-Scale---DGX-Cloud_JR2020524-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "146424",
+        "key": "146424",
+        "location": "Multiple Cities",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Back-End Developer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=146424",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74397",
+        "key": "74397",
+        "location": "Wayne, MI, United States",
+        "posted": "2026-12-09",
+        "salary": "$74K\u2013$135K",
+        "source_posted": "2026-12-09",
+        "title": "Electrical & Software PVT Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74397",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353459",
+        "key": "353459",
+        "location": "Redwood City, CA, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353459",
+        "work_type": "",
+        "years": "1+ yrs"
       },
       "slug": "oracle"
     }
