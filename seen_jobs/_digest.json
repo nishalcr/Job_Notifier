@@ -1264,6 +1264,16 @@
       "at": "Dec 09 01:52 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:01 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:02 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4659,6 +4669,555 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353324",
+        "key": "353324",
+        "location": "United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-08",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353324",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353325",
+        "key": "353325",
+        "location": "United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-08",
+        "title": "Lead Principal Core Infrastructure - Compute Platform Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353325",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353204",
+        "key": "353204",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-12-07",
+        "title": "Lead Principal AI Systems Engineer (OCI/AI Infrastructure)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353204",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353209",
+        "key": "353209",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-07",
+        "title": "Senior Business Analyst",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353209",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353246",
+        "key": "353246",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-07",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353246",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352991",
+        "key": "352991",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352991",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352992",
+        "key": "352992",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352992",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352990",
+        "key": "352990",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352990",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353011",
+        "key": "353011",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353011",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352999",
+        "key": "352999",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352999",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353026",
+        "key": "353026",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353026",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353012",
+        "key": "353012",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353012",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353029",
+        "key": "353029",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353029",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353027",
+        "key": "353027",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353027",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353051",
+        "key": "353051",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-05",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353051",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353046",
+        "key": "353046",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353046",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353047",
+        "key": "353047",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353047",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353086",
+        "key": "353086",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$166K\u2013$355K",
+        "source_posted": "2026-12-05",
+        "title": "Lead Principal Applied Scientist",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353086",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352773",
+        "key": "352773",
+        "location": "United States",
+        "posted": "2026-12-09",
+        "salary": "$74K\u2013$148K",
+        "source_posted": "2026-12-04",
+        "title": "Senior Application Solution Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352773",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352059",
+        "key": "352059",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352059",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352079",
+        "key": "352079",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352079",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352087",
+        "key": "352087",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer, GPU Data Plane",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352087",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352098",
+        "key": "352098",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352098",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352114",
+        "key": "352114",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Core Infrastructure Engineer, OCI Compute",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352114",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352134",
+        "key": "352134",
+        "location": "Houston, TX, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352134",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352141",
+        "key": "352141",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352141",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352149",
+        "key": "352149",
+        "location": "Houston, TX, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-01",
+        "title": "Senior Principal Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352149",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352281",
+        "key": "352281",
+        "location": "Houston, TX, United States; +1 more",
+        "posted": "2026-12-09",
+        "source_posted": "2026-12-01",
+        "title": "Senior Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352281"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351668",
+        "key": "351668",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-26",
+        "title": "Principal Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351668"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351666",
+        "key": "351666",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-26",
+        "title": "Senior Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351666"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351667",
+        "key": "351667",
+        "location": "Houston, TX, United States; +1 more",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-26",
+        "title": "Principal Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351667"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351246",
+        "key": "351246",
+        "location": "United States; +1 more",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-23",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351246"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350433",
+        "key": "350433",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-12",
+        "title": "Principal Production Service Developer, Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350433"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350435",
+        "key": "350435",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-12",
+        "title": "Principal Production Service Developer, Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350435"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350434",
+        "key": "350434",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-12",
+        "title": "Principal Production Service Developer, Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350434"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350158",
+        "key": "350158",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "source_posted": "2026-11-10",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350158"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
