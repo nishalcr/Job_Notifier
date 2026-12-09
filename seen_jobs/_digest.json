@@ -404,6 +404,26 @@
       "at": "Dec 09 12:41 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:51 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1580,6 +1600,38 @@
         "years": "8+ yrs"
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624767",
+        "key": "10624767",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Applied Scientist II, Amazon Ads, Sales Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10624767/applied-scientist-ii-amazon-ads-sales-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10611061",
+        "key": "10611061",
+        "location": "Raleigh, North Carolina",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Software Development Engineer, DevX LIFT",
+        "url": "https://www.amazon.jobs/en/jobs/10611061/software-development-engineer-devx-lift",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-09"
