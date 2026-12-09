@@ -349,6 +349,26 @@
       "at": "Dec 09 12:12 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:21 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1280,6 +1300,87 @@
         "years": "4+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624803",
+        "key": "10624803",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer, Amazon MSK",
+        "url": "https://www.amazon.jobs/en/jobs/10624803/software-development-engineer-amazon-msk",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139490",
+        "key": "R0139490",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "$178K\u2013$292K",
+        "source_posted": "Posted Today",
+        "title": "Staff Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Machine-Learning-Engineer_R0139490",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139519",
+        "key": "R0139519",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "$160K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Data-Scientist_R0139519",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068414",
+        "key": "1970393557078045",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-09",
+        "team": "Site Reliability Engineering",
+        "title": "Site Reliability Engineer II - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078045",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-024572",
+        "key": "JR-024572",
+        "location": "Remote - USA - CA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "DevOps Engineer (Unit 42)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Remote---USA---CA/DevOps-Engineer--Unit-42-_JR-024572",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-09"
