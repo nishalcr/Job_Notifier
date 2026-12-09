@@ -669,6 +669,16 @@
       "at": "Dec 09 03:32 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 03:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2648,6 +2658,92 @@
         "years": "4+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As an AI Engineering Software Engineer, you will design, build, and deploy Google AI solutions tailored for national security, public sector, and high-assurance enterprise missions. You will specialize in developing autonomous agentic systems, building custom test and evaluation",
+        "job_id": "115030744685781702",
+        "key": "115030744685781702",
+        "location": "Reston, VA, USA; +1 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Technical Delivery",
+        "title": "Senior Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/115030744685781702",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As an AI Engineering Software Engineer, you will design, build, and deploy cutting-edge Google AI solutions tailored for national security, public sector, and high-assurance enterprise missions. You will specialize in developing autonomous agentic systems, building custom test an",
+        "job_id": "96840424315855558",
+        "key": "96840424315855558",
+        "location": "Reston, VA, USA; +1 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Technical Delivery",
+        "title": "Software Engineer, AI/ML, Technical Delivery, Google Public Sector",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/96840424315855558",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Be part of a team that pushes boundaries, developing custom silicon solutions that power the future of Google's direct-to-consumer products. You'll contribute to the innovation behind products loved by millions worldwide. Your expertise will shape the next generation of hardware",
+        "job_id": "113322515933078214",
+        "key": "113322515933078214",
+        "location": "Poughkeepsie, NY, USA; +3 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Staff CPU Architecture and Performance Architect",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/113322515933078214",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170748",
+        "key": "3170748",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI Automation Architect",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Fort-Collins-Colorado-United-States-of-America/AI-Automation-Architect_3170748-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303337",
+        "key": "303337",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Senior Engineer, Service Delivery",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303337",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-09"
