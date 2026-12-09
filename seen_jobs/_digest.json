@@ -944,6 +944,16 @@
       "at": "Dec 08 09:31 PM",
       "company": "JPMorgan Chase",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
+    },
+    {
+      "at": "Dec 08 09:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 09:42 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4103,6 +4113,38 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353379",
+        "key": "353379",
+        "location": "Nashville, TN, United States; +5 more",
+        "posted": "2026-12-09",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-09",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353379",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353376",
+        "key": "353376",
+        "location": "Nashville, TN, United States; +5 more",
+        "posted": "2026-12-09",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-09",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353376",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
