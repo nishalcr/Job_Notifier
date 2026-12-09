@@ -299,6 +299,16 @@
       "at": "Dec 09 11:41 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 11:51 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1198,6 +1208,38 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624753",
+        "key": "10624753",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Sr. Software Engineer, Power Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10624753/sr-software-engineer-power-systems",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815287",
+        "key": "210815287",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-09",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-09",
+        "title": "Software Engineer III- Java- Full Stack",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815287",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-09"
