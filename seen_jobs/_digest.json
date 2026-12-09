@@ -1184,6 +1184,16 @@
       "at": "Dec 09 12:32 AM",
       "company": "JPMorgan Chase",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4455,6 +4465,42 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "72444185440854726",
+        "key": "72444185440854726",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Beam",
+        "title": "Senior Software Engineer, Infrastructure, Google Beam",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/72444185440854726",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "At Google, our philosophy is build it, break it and then rebuild it better. That thinking is at the core of how we approach testing at Google. Unlike roles with similar names at the other companies, Test Engineers at Google aren't manual testers -- you write scripts to automate t",
+        "job_id": "126170721620501190",
+        "key": "126170721620501190",
+        "location": "Sunnyvale, CA, USA; +1 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Platforms Infrastructure Engineering",
+        "title": "Platforms Test Engineer, Platforms Infrastructure Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/126170721620501190",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-08"
