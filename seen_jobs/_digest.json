@@ -229,6 +229,21 @@
       "at": "Dec 09 10:52 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:01 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:01 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 11:01 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -770,6 +785,70 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624577",
+        "key": "10624577",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Security Engineer, Stores Security - Healthcare Security",
+        "url": "https://www.amazon.jobs/en/jobs/10624577/security-engineer-stores-security-healthcare-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624579",
+        "key": "10624579",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Senior Security Engineer, Stores Security- Healthcare Security",
+        "url": "https://www.amazon.jobs/en/jobs/10624579/senior-security-engineer-stores-security-healthcare-security",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624575",
+        "key": "10624575",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Sr Security Engineer , Stores Security - Healthcare Security",
+        "url": "https://www.amazon.jobs/en/jobs/10624575/sr-security-engineer-stores-security-healthcare-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353198",
+        "key": "353198",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353198",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
