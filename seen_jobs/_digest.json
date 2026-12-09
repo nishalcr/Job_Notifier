@@ -829,6 +829,11 @@
       "at": "Dec 08 08:01 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 08:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3972,6 +3977,22 @@
         "years": "5+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624102",
+        "key": "10624102",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Senior Data Engineer, Amazon Leo ProdOps",
+        "url": "https://www.amazon.jobs/en/jobs/10624102/senior-data-engineer-amazon-leo-prodops",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-08"
