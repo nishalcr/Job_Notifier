@@ -599,6 +599,21 @@
       "at": "Dec 08 04:41 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:25 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 05:25 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 05:25 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3215,6 +3230,106 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698642-3956",
+        "key": "200698642-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "iOS Software Engineer, Health Research",
+        "url": "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623997",
+        "key": "10623997",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer II, EC2 UltraServer Availability",
+        "url": "https://www.amazon.jobs/en/jobs/10623997/software-development-engineer-ii-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623998",
+        "key": "10623998",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer II, EC2 UltraServer Availability",
+        "url": "https://www.amazon.jobs/en/jobs/10623998/software-development-engineer-ii-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1782714579739330",
+        "key": "1782714579739330",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Seattle, WA / AR/VR",
+        "title": "Teamcenter Developer, Reality Labs",
+        "url": "https://www.metacareers.com/profile/job_details/1782714579739330",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1004251",
+        "key": "R1004251",
+        "location": "McLean, VA",
+        "posted": "2026-12-09",
+        "salary": "$197K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Python, Spark)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python--Spark-_R1004251-1",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "a5363c05-6def-43d1-9491-d7acea0061cf",
+        "key": "a5363c05-6def-43d1-9491-d7acea0061cf",
+        "location": "US-WA-Bellevue",
+        "posted": "2026-12-09",
+        "salary": "$200K\u2013$288K",
+        "source_posted": "2026-12-09",
+        "team": "Engineering",
+        "title": "Senior Software Engineer - Database Engineering",
+        "url": "https://jobs.ashbyhq.com/snowflake/a5363c05-6def-43d1-9491-d7acea0061cf",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-08"
