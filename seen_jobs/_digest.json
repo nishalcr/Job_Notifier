@@ -754,6 +754,21 @@
       "at": "Dec 09 04:41 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:52 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:52 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3176,6 +3191,55 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148101",
+        "key": "148101",
+        "location": "Bellevue, US",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148101",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74700",
+        "key": "74700",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-09",
+        "salary": "$68K\u2013$193K",
+        "source_posted": "2026-12-09",
+        "title": "Analytics Scientist",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74700",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8443759",
+        "key": "8443759",
+        "location": "N/A",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Staff Data Scientist, MaaS Risk",
+        "url": "https://stripe.com/jobs/search?gh_jid=8443759",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
     }
   ],
   "last_sent": "2026-12-09"
