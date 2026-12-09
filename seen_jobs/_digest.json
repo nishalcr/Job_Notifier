@@ -1004,6 +1004,31 @@
       "at": "Dec 08 10:21 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:31 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 10:31 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 10:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4211,6 +4236,22 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104371108432",
+        "key": "104371108432",
+        "location": "San Diego; +more",
+        "posted": "2026-12-09",
+        "salary": "$188K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer - Observability",
+        "url": "https://jobs.intuit.com/job/san-diego/staff-software-engineer-observability/27595/104371108432",
+        "work_type": "Hybrid",
+        "years": "8\u201310 yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-08"
