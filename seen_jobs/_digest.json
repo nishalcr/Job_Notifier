@@ -284,6 +284,21 @@
       "at": "Dec 09 11:31 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 11:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:41 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1103,6 +1118,86 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371363",
+        "key": "JR371363",
+        "location": "Illinois - Remote",
+        "posted": "2026-12-09",
+        "salary": "$218K\u2013$365K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Architect",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Illinois---Remote/Software-Engineering-Architect_JR371363-1",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "73969",
+        "key": "73969",
+        "location": "Redford, MI, United States",
+        "posted": "2026-12-09",
+        "salary": "$85K\u2013$193K",
+        "source_posted": "2026-12-09",
+        "title": "AI Evaluation and Data Quality Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73969",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139612",
+        "key": "R0139612",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-09",
+        "salary": "$175K\u2013$244K",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139612",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139611",
+        "key": "R0139611",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-09",
+        "salary": "$197K\u2013$270K",
+        "source_posted": "Posted Today",
+        "title": "Staff Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Machine-Learning-Engineer_R0139611",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139489",
+        "key": "R0139489",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "$145K\u2013$236K",
+        "source_posted": "Posted Today",
+        "title": "Sr Machine Learning Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Machine-Learning-Engineer_R0139489",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-09"
