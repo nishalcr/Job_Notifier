@@ -1549,6 +1549,11 @@
       "at": "Dec 09 06:01 AM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 06:11 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5649,6 +5654,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/87320302886757062",
         "work_type": "",
         "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "136261764462322374",
+        "key": "136261764462322374",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Google Labs",
+        "title": "Senior Software Engineer, AI/ML, Google Labs",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/136261764462322374",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
