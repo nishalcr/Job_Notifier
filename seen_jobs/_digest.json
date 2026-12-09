@@ -1619,6 +1619,16 @@
       "at": "Dec 09 06:51 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 07:01 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 07:02 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5755,6 +5765,38 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815256",
+        "key": "210815256",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-09",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-09",
+        "title": "Software Engineer III-Python/AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815256",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342850",
+        "key": "342850",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342850",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
