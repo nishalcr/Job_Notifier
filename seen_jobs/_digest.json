@@ -654,6 +654,21 @@
       "at": "Dec 09 03:21 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:31 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 03:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2599,6 +2614,40 @@
         "years": "15+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625070",
+        "key": "10625070",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Business Analyst II, FBA Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10625070/business-analyst-ii-fba-analytics",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role Presto is our main interactive big data analytics query engine at Uber. It was originally developed at Meta, and is currently managed in open source by the Presto Linux Foundation. It is the most popular SQL analytics engine at Uber, used by over 10K weekly active",
+        "job_id": "304964",
+        "key": "304964",
+        "location": "Sunnyvale, California; +1 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Engineer",
+        "title": "Sr Software Engineer - Presto Team",
+        "url": "https://jobs.uber.com/en/jobs/304964/",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-09"
