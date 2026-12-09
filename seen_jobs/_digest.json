@@ -704,6 +704,11 @@
       "at": "Dec 08 06:42 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 08 07:01 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3764,6 +3769,39 @@
         "years": ""
       },
       "slug": "hp"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623973",
+        "key": "10623973",
+        "location": "Minneapolis, Minnesota",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "System Development Engineer, STRADA",
+        "url": "https://www.amazon.jobs/en/jobs/10623973/system-development-engineer-strada",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069611",
+        "key": "1970393557113804",
+        "location": "Multiple Locations",
+        "posted": "2026-12-09",
+        "salary": "$124K\u2013$232K",
+        "source_posted": "2026-12-09",
+        "team": "Solution Architecture",
+        "title": "Security Architect - Partner Channels",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113804",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-08"
