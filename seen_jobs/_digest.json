@@ -89,6 +89,21 @@
       "at": "Dec 09 09:09 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 09:13 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 09:14 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 09:14 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -320,6 +335,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1119736",
+        "key": "R1119736",
+        "location": "MO - Work from home",
+        "posted": "2026-12-09",
+        "salary": "$83K\u2013$167K",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MO---Work-from-home/Software-Development-Engineer_R1119736",
+        "work_type": "Remote",
+        "years": "5\u20137 yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-09"
