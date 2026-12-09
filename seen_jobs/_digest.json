@@ -1159,6 +1159,31 @@
       "at": "Dec 09 12:21 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 12:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:31 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:31 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:31 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 12:32 AM",
+      "company": "JPMorgan Chase",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4414,6 +4439,22 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624200",
+        "key": "10624200",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Business Analyst, Exports Strategic Initiatives",
+        "url": "https://www.amazon.jobs/en/jobs/10624200/business-analyst-exports-strategic-initiatives",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-08"
