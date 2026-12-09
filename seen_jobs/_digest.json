@@ -1529,6 +1529,11 @@
       "at": "Dec 09 05:32 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 05:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5593,6 +5598,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/137239230299415238",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "125007163440407238",
+        "key": "125007163440407238",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Search Ads / Ads Quality Infrastructure DevAI",
+        "title": "Staff Software Engineer, Search Ads, Ads Quality Infrastructure DevAI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/125007163440407238",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google is proud to boast a network that provides service to millions of Internet users around the world. The Network Engineering team is responsible for operating that network reliably and at scale. As a member of the team, you have a direct impact on design and feature enhanceme",
+        "job_id": "87320302886757062",
+        "key": "87320302886757062",
+        "location": "Thornton, CO, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Global Network Operations",
+        "title": "Staff Network Engineer, Global Network Operations",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/87320302886757062",
+        "work_type": "",
+        "years": "10+ yrs"
       },
       "slug": "google"
     }
