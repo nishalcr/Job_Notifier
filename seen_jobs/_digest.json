@@ -4516,6 +4516,60 @@
         "years": "3+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google is proud to boast a network that provides service to millions of Internet users around the world. The Network Engineering team is responsible for operating that network reliably and at scale. As a member of the team, you have a direct impact on design and feature enhanceme",
+        "job_id": "104436400396346054",
+        "key": "104436400396346054",
+        "location": "Thornton, CO, USA; +2 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Network Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/104436400396346054",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Be part of a team that pushes boundaries, developing custom silicon solutions that power the future of Google's direct-to-consumer products. You'll contribute to the innovation behind products loved by millions worldwide. Your expertise will shape the next generation of hardware",
+        "job_id": "122450798905828038",
+        "key": "122450798905828038",
+        "location": "Mountain View, CA, USA; +3 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Low Power Design Methodology and Optimization Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/122450798905828038",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1057437797094335",
+        "key": "1057437797094335",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Austin, TX",
+        "title": "Production Systems Engineer, AI Network",
+        "url": "https://www.metacareers.com/profile/job_details/1057437797094335",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-08"
