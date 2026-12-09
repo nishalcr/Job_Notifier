@@ -589,6 +589,26 @@
       "at": "Dec 09 02:31 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 02:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 02:42 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2273,6 +2293,103 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337184",
         "work_type": "",
         "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200694539-0836",
+        "key": "200694539-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Senior Security Software Engineer - Secure Transports",
+        "url": "https://jobs.apple.com/en-us/details/200694539-0836/senior-security-software-engineer-secure-transports?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625030",
+        "key": "10625030",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Engineer, DynamoDB Performance",
+        "url": "https://www.amazon.jobs/en/jobs/10625030/software-engineer-dynamodb-performance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625037",
+        "key": "10625037",
+        "location": "New York, New York",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Senior Applied Scientist, Off-Search Relevance, Sponsored Products and Brands",
+        "url": "https://www.amazon.jobs/en/jobs/10625037/senior-applied-scientist-off-search-relevance-sponsored-products-and-brands",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371465",
+        "key": "JR371465",
+        "location": "California - Palo Alto",
+        "posted": "2026-12-09",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Senior Member of Technical Staff - AI Research (SMTS)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---Palo-Alto/Senior-Member-of-Technical-Staff---AI-Research--SMTS-_JR371465",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813709",
+        "key": "210813709",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-09",
+        "salary": "$114K\u2013$155K",
+        "source_posted": "2026-12-09",
+        "title": "Software Engineer III - Python & Java, AWS, Terraform",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342786",
+        "key": "342786",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$104K\u2013$235K",
+        "source_posted": "2026-12-09",
+        "title": "Principal Platform Software Engineer (OCI - Developer Platform)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342786",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
       },
       "slug": "oracle"
     }
