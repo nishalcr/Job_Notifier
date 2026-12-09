@@ -1694,6 +1694,21 @@
       "at": "Dec 09 07:32 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 07:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 07:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 07:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5914,6 +5929,55 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210808804",
+        "key": "210808804",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-09",
+        "salary": "$114K\u2013$155K",
+        "source_posted": "2026-12-09",
+        "title": "Software Engineer III - Full Stack",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808804",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148269",
+        "key": "148269",
+        "location": "POUGHKEEPSIE, US",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "ELH Firmware Developer - PR/SM (LPAR) - Poughkeepsie - 2027",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148269",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "97578",
+        "key": "97578",
+        "location": "San Jose, California",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Digital Forensics & Incident Response (DFIR) Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/97578",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-08"
