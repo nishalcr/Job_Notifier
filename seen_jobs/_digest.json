@@ -724,6 +724,21 @@
       "at": "Dec 09 04:12 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:21 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2933,6 +2948,56 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1644604193544137",
+        "key": "1644604193544137",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA / Software Engineering",
+        "title": "Software Engineer (Technical Leadership), Data Analytics Tooling & Agents",
+        "url": "https://www.metacareers.com/profile/job_details/1644604193544137",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030918",
+        "key": "JR2030918",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Deep Learning Computer Architect - New College Grad 2027",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5314188007",
+        "key": "5314188007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-09",
+        "salary": "$152K\u2013$190K",
+        "source_posted": "2026-12-09",
+        "title": "Staff Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314188007",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-09"
