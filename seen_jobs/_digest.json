@@ -1229,6 +1229,16 @@
       "at": "Dec 09 01:31 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 01:41 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 01:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4590,6 +4600,40 @@
         "years": "6+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "89183975095837382",
+        "key": "89183975095837382",
+        "location": "Irvine, CA, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Software Engineer III, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89183975095837382",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815148",
+        "key": "210815148",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Lead Software Engineer - Java/Full Stack",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815148",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-08"
