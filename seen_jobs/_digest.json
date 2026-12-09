@@ -3478,6 +3478,173 @@
         "years": "8+ yrs"
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624035",
+        "key": "10624035",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Principal Applied Scientist, Agentic AI",
+        "url": "https://www.amazon.jobs/en/jobs/10624035/principal-applied-scientist-agentic-ai",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1196868116535228",
+        "key": "1196868116535228",
+        "location": "Remote, US",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Center / Infrastructure / Data Center Operations",
+        "title": "Senior Production Systems Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1196868116535228",
+        "work_type": "Remote",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "cc7fedac-7dbd-4fc6-a54a-451010726911",
+        "key": "cc7fedac-7dbd-4fc6-a54a-451010726911",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-09",
+        "salary": "$206K\u2013$300K",
+        "source_posted": "2026-12-09",
+        "team": "Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/cc7fedac-7dbd-4fc6-a54a-451010726911",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "0feab5e1-6c73-4fe6-818f-22abfc064c14",
+        "key": "0feab5e1-6c73-4fe6-818f-22abfc064c14",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-09",
+        "salary": "$221K\u2013$300K",
+        "source_posted": "2026-12-09",
+        "team": "Engineering",
+        "title": "Senio Software Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "aed3879e-4337-469d-ae9a-97c9fd308f9a",
+        "key": "aed3879e-4337-469d-ae9a-97c9fd308f9a",
+        "location": "US-CA-Dublin",
+        "posted": "2026-12-09",
+        "salary": "$157K\u2013$236K",
+        "source_posted": "2026-12-09",
+        "team": "Data Analytics and AI",
+        "title": "Analytics Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+        "key": "50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+        "location": "US-WA-Bellevue",
+        "posted": "2026-12-09",
+        "salary": "$160K\u2013$240K",
+        "source_posted": "2026-12-09",
+        "team": "Engineering",
+        "title": "Software Development Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "39edc34d-fe15-47f5-a785-f527074362ba",
+        "key": "39edc34d-fe15-47f5-a785-f527074362ba",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-09",
+        "salary": "$236K\u2013$354K",
+        "source_posted": "2026-12-09",
+        "team": "Engineering",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/39edc34d-fe15-47f5-a785-f527074362ba",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352084",
+        "key": "352084",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352084",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352364",
+        "key": "352364",
+        "location": "Santa Clara, CA, United States; +3 more",
+        "posted": "2026-12-09",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-09",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352364",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353339",
+        "key": "353339",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353339",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-08"
