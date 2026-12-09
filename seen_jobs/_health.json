@@ -1,14 +1,10 @@
 {
   "adobe": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "cisco": {
     "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
-  "cvs_wd": {
-    "broken_since": "2026-12-09T04:11:49+00:00",
+  "cisco": {
+    "broken_since": "2026-12-09T04:21:12+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
@@ -20,32 +16,34 @@
     "status": "broken"
   },
   "hp": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-09T04:21:10+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "intel": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-09T04:21:24+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "jpmc": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Oracle API request failed with status 302"
   },
   "nvidia": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "paloalto": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "paypal": {
     "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
-  "redhat": {
-    "consecutive_failures": 1,
+  "paloalto": {
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "paypal": {
+    "broken_since": "2026-12-09T04:21:23+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "samsung": {
     "broken_since": "2026-12-09T03:11:51+00:00",
