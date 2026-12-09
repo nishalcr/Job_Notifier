@@ -244,6 +244,11 @@
       "at": "Dec 09 11:01 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 11:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -849,6 +854,88 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698320-3337",
+        "key": "200698320-3337",
+        "location": "Seattle",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Staff Machine Learning Research Engineer, AI Evaluation Platform",
+        "url": "https://jobs.apple.com/en-us/details/200698320-3337/staff-machine-learning-research-engineer-ai-evaluation-platform?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698588-3543",
+        "key": "200698588-3543",
+        "location": "San Diego",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Embedded Software Engineer - Thermal Management",
+        "url": "https://jobs.apple.com/en-us/details/200698588-3543/embedded-software-engineer-thermal-management?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624585",
+        "key": "10624585",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer, Amazon Customer Service",
+        "url": "https://www.amazon.jobs/en/jobs/10624585/software-development-engineer-amazon-customer-service",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624586",
+        "key": "10624586",
+        "location": "San Diego, California",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer (L5), Veritas",
+        "url": "https://www.amazon.jobs/en/jobs/10624586/software-development-engineer-l5-veritas",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007039",
+        "key": "R1007039",
+        "location": "San Jose, CA",
+        "posted": "2026-12-09",
+        "salary": "$251K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Machine Learning Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-09"
