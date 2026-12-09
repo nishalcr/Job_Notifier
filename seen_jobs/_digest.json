@@ -754,6 +754,16 @@
       "at": "Dec 08 07:22 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 07:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 08 07:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3847,6 +3857,22 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170973",
+        "key": "3170973",
+        "location": "2 Locations",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "FW Security Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Seongnam-Si-Gyeonggi-do-Korea-Republic-of/FW-Security-Engineer_3170973-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
     }
   ],
   "last_sent": "2026-12-08"
