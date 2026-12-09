@@ -249,6 +249,21 @@
       "at": "Dec 09 11:11 AM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:21 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:22 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 11:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -936,6 +951,122 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698188-0157",
+        "key": "200698188-0157",
+        "location": "Austin",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200698188-0157/senior-software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698188-0836",
+        "key": "200698188-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200698188-0836/senior-software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624587",
+        "key": "10624587",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Business Intelligence Engineer, Customer Experience Improvement",
+        "url": "https://www.amazon.jobs/en/jobs/10624587/business-intelligence-engineer-customer-experience-improvement",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role and Team The Data Ingestion Platform team is looking for a seasoned engineer to help build and maintain high performance Data Ingestion infrastructure that powers Uber\u2019s Lakehouse. In this role, you will design petabyte scale systems to ingest operational data acro",
+        "job_id": "305876",
+        "key": "305876",
+        "location": "Sunnyvale, California; +1 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Data Platform",
+        "url": "https://jobs.uber.com/en/jobs/305876/",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210808806",
+        "key": "210808806",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "2026-12-09",
+        "title": "Analytics Solutions Associate Senior - Payment Operations",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808806",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007332",
+        "key": "R1007332",
+        "location": "McLean, VA",
+        "posted": "2026-12-09",
+        "salary": "$197K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Enterprise Technology) - AWS, Java, Python, React, Agentic AI",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Enterprise-Technology----AWS--Java--Python--React--Agentic-AI_R1007332-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "304428",
+        "key": "304428",
+        "location": "Austin, TX, United States; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$80K\u2013$178K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Software Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/304428",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
