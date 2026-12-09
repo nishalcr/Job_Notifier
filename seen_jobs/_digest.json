@@ -5364,6 +5364,24 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "130543204486259398",
+        "key": "130543204486259398",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI + Security",
+        "title": "Software Engineer III, AI/ML GenAI + Security",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/130543204486259398",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-08"
