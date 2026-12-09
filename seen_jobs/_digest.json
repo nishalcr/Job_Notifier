@@ -1459,6 +1459,16 @@
       "at": "Dec 09 04:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:41 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:41 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5489,6 +5499,42 @@
         "years": "5+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "118384804906312390",
+        "key": "118384804906312390",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure",
+        "title": "Staff Software Engineer, Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/118384804906312390",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google Cloud's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distrib",
+        "job_id": "137239230299415238",
+        "key": "137239230299415238",
+        "location": "Kirkland, WA, USA; +2 more",
+        "posted": "2026-12-09",
+        "salary": "",
+        "source_posted": "",
+        "team": "Managed Spark / Agentic Data Cloud",
+        "title": "Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/137239230299415238",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-08"
