@@ -1,7 +1,9 @@
 {
   "adobe": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-09T06:02:12+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "cisco": {
     "broken_since": "2026-12-09T05:21:53+00:00",
@@ -27,32 +29,18 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "intel": {
-    "broken_since": "2026-12-09T05:31:27+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
   "jpmc": {
     "broken_since": "2026-12-09T04:31:44+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Oracle API request failed with status 302",
     "status": "broken"
   },
-  "nvidia": {
-    "broken_since": "2026-12-09T05:51:40+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "paypal": {
-    "broken_since": "2026-12-09T04:21:23+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "paloalto": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "redhat": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "samsung": {
@@ -62,11 +50,13 @@
     "status": "broken"
   },
   "spotify": {
-    "consecutive_failures": 2,
-    "last_error": "No jobs extracted. The page structure may have changed."
+    "broken_since": "2026-12-09T06:02:05+00:00",
+    "consecutive_failures": 3,
+    "last_error": "No jobs extracted. The page structure may have changed.",
+    "status": "broken"
   },
   "yahoo": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   }
 }
