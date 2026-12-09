@@ -684,6 +684,26 @@
       "at": "Dec 09 03:52 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:02 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 04:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 04:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2846,6 +2866,37 @@
         "years": "5+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698858-0836",
+        "key": "200698858-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-09",
+        "source_posted": "2026-12-09",
+        "team": "Software and Services",
+        "title": "Software QA Engineer- Siri",
+        "url": "https://jobs.apple.com/en-us/details/200698858-0836/software-qa-engineer-siri?team=SFTWR"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068415",
+        "key": "1970393557078048",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-09",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-09",
+        "team": "Site Reliability Engineering",
+        "title": "Senior Site Reliability Engineer - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557078048",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-09"
