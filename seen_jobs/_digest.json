@@ -194,6 +194,11 @@
       "at": "Dec 09 10:22 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -556,6 +561,38 @@
         "years": "7+ yrs"
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007199",
+        "key": "R1007199",
+        "location": "5 Locations",
+        "posted": "2026-12-09",
+        "salary": "$209K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 5 (Enterprise Platform Technology) (Java, Python, Scala, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Data-Engineer-5--Enterprise-Platform-Technology---Java--Python--Scala--AWS-_R1007199-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353430",
+        "key": "353430",
+        "location": "United States; +1 more",
+        "posted": "2026-12-09",
+        "salary": "$135K\u2013$306K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Principal Linux Kernel Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353430",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
