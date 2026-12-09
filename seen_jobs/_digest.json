@@ -1,5 +1,65 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 09 08:12 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 08:12 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8460679",
+        "key": "8460679",
+        "location": "New York City, NY",
+        "posted": "2026-12-09",
+        "salary": "$164K\u2013$230K",
+        "source_posted": "2026-12-09",
+        "title": "Software Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8460679",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8460600",
+        "key": "8460600",
+        "location": "New York City, NY",
+        "posted": "2026-12-09",
+        "salary": "$217K\u2013$303K",
+        "source_posted": "2026-12-09",
+        "title": "Sr. Machine Learning Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8460600",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007223",
+        "key": "R1007223",
+        "location": "5 Locations",
+        "posted": "2026-12-09",
+        "salary": "$209K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Security Engineer 5 - CORE Technologies (Enterprise Platforms, Cloud Security)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Security-Engineer-5---CORE-Technologies--Enterprise-Platforms--Cloud-Security-_R1007223-1",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "capitalone"
+    }
+  ],
   "last_sent": "2026-12-09"
 }
