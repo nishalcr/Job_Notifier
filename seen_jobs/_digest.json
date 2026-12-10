@@ -209,6 +209,11 @@
       "at": "Dec 10 11:01 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -911,6 +916,41 @@
         "years": "2+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As a Forward Deployed Engineer (FDE) on our Data Cloud team, you will be an embedded builder who bridges the gap between frontier data solutions and production-grade reality for customers. By embedding with accounts, you will serve a dual purpose: providing \"white glove\" deployme",
+        "job_id": "140180561342669510",
+        "key": "140180561342669510",
+        "location": "San Francisco, CA, USA; +4 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Cloud / Google Cloud",
+        "title": "Forward Deployed Engineer III, Data Cloud, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/140180561342669510",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43689",
+        "key": "790319554234",
+        "location": "Remote, United States",
+        "posted": "2026-12-10",
+        "salary": "$388K\u2013$619K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Live Streaming Software Engineer (L5)",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319554234",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-10"
