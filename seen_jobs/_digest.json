@@ -309,6 +309,21 @@
       "at": "Dec 10 12:22 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:34 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:34 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:35 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1371,6 +1386,134 @@
         "years": "12+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624882",
+        "key": "10624882",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Sr. Machine Learning Engineer, AWS Inference Optimization",
+        "url": "https://www.amazon.jobs/en/jobs/10624882/sr-machine-learning-engineer-aws-inference-optimization",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10610058",
+        "key": "10610058",
+        "location": "New York, New York",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer, Ads Experience Framework",
+        "url": "https://www.amazon.jobs/en/jobs/10610058/software-development-engineer-ads-experience-framework",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370566",
+        "key": "JR370566",
+        "location": "Texas - Austin",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Analytics Engineer",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Texas---Austin/Analytics-Engineer_JR370566",
+        "work_type": "",
+        "years": "7\u20138 yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "336928",
+        "key": "336928",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$170K\u2013$355K",
+        "source_posted": "2026-12-10",
+        "title": "Firmware Architect",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336928",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "349577",
+        "key": "349577",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$170K\u2013$355K",
+        "source_posted": "2026-12-10",
+        "title": "Architect Autonomous OCI",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349577",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351915",
+        "key": "351915",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$170K\u2013$355K",
+        "source_posted": "2026-12-10",
+        "title": "Security Architect Cryptographic systems / PQC design",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351915",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351939",
+        "key": "351939",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$170K\u2013$355K",
+        "source_posted": "2026-12-10",
+        "title": "Security Architect Compute platform trust / distributed systems / OT / supply chain security",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351939",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351940",
+        "key": "351940",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$170K\u2013$355K",
+        "source_posted": "2026-12-10",
+        "title": "Security Architect  Investigations and prototypes through partner teams",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351940",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
