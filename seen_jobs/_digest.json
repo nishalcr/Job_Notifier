@@ -549,6 +549,21 @@
       "at": "Dec 10 04:01 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 04:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 04:11 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 04:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2684,6 +2699,39 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353592",
         "work_type": "",
         "years": "1+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070589",
+        "key": "1970393557131993",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "$120K\u2013$304K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Senior and/or Principal Software Engineer - AI Frameworks",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131993",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342833",
+        "key": "342833",
+        "location": "Nashville, TN, United States; +6 more",
+        "posted": "2026-12-10",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-12-10",
+        "title": "Senior Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342833",
+        "work_type": "",
+        "years": ""
       },
       "slug": "oracle"
     }
