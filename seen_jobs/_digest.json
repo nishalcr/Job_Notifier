@@ -1189,6 +1189,21 @@
       "at": "Dec 09 10:12 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 10:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:21 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4484,6 +4499,38 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031325",
+        "key": "JR2031325",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior SAP AI Developer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-SAP-AI-Developer_JR2031325",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351562",
+        "key": "351562",
+        "location": "Reston, VA, United States; +2 more",
+        "posted": "2026-12-10",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-11-25",
+        "title": "Cleared Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351562",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
