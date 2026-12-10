@@ -1474,6 +1474,16 @@
       "at": "Dec 10 02:01 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 02:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 02:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5025,6 +5035,24 @@
         "years": "5+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "139622284313666246",
+        "key": "139622284313666246",
+        "location": "Seattle, WA, USA; +1 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Core Lakehouse",
+        "title": "Software Engineer, BigQuery Core Lakehouse",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139622284313666246",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-09"
