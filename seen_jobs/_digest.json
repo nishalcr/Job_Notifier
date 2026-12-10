@@ -159,6 +159,11 @@
       "at": "Dec 10 10:21 AM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:31 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -631,6 +636,22 @@
         "years": "2+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10609878",
+        "key": "10609878",
+        "location": "New York, New York",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "November 20, 2026",
+        "title": "Software Development Engineer, Ads Agent Fabric, AI Core Infrastructure (ACI)",
+        "url": "https://www.amazon.jobs/en/jobs/10609878/software-development-engineer-ads-agent-fabric-ai-core-infrastructure-aci",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-10"
