@@ -89,6 +89,21 @@
       "at": "Dec 10 09:12 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 09:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 09:21 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 09:21 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -302,6 +317,86 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625659",
+        "key": "10625659",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Dev Engineer - II, SDE - Offers Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10625659/software-dev-engineer-ii-sde-offers-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10621557",
+        "key": "10621557",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Dev Engineer, Universal Brand Catalog",
+        "url": "https://www.amazon.jobs/en/jobs/10621557/software-dev-engineer-universal-brand-catalog",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625830",
+        "key": "10625830",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer II, Data Nexus",
+        "url": "https://www.amazon.jobs/en/jobs/10625830/software-development-engineer-ii-data-nexus",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10603517",
+        "key": "10603517",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Senior Software Dev Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10603517/senior-software-dev-engineer",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74551",
+        "key": "74551",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-10",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-10",
+        "title": "Design Release Engineer-Wheel, Tire, Jack & Ornamentation (WTJO)",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74551",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-10"
