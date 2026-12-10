@@ -584,6 +584,16 @@
       "at": "Dec 10 04:22 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 04:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 04:42 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2851,6 +2861,72 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626525",
+        "key": "10626525",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Principal Applied Scientist, AWS Agentic AI",
+        "url": "https://www.amazon.jobs/en/jobs/10626525/principal-applied-scientist-aws-agentic-ai",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626522",
+        "key": "10626522",
+        "location": "Austin, Texas",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+        "url": "https://www.amazon.jobs/en/jobs/10626522/software-development-engineer-measurement-ad-tech-and-data-science-mads",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1473617350937591",
+        "key": "1473617350937591",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure / Infrastructure / Software Engineering",
+        "title": "Software Engineer, Systems ML Engineering",
+        "url": "https://www.metacareers.com/profile/job_details/1473617350937591",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371290",
+        "key": "JR371290",
+        "location": "California - San Francisco",
+        "posted": "2026-12-10",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer ( Managed Releases Team)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Software-Engineer---Managed-Releases-Team-_JR371290",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-10"
