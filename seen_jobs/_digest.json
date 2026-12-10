@@ -299,6 +299,16 @@
       "at": "Dec 10 12:11 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:21 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:22 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1281,6 +1291,86 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626270",
+        "key": "10626270",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, US ADC Security",
+        "url": "https://www.amazon.jobs/en/jobs/10626270/software-development-engineer-us-adc-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626265",
+        "key": "10626265",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Systems Development Engineer II, US Amazon Dedicated Cloud Security Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10626265/systems-development-engineer-ii-us-amazon-dedicated-cloud-security-engineering",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626268",
+        "key": "10626268",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Application Security Engineer, US ADC Security",
+        "url": "https://www.amazon.jobs/en/jobs/10626268/application-security-engineer-us-adc-security",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626266",
+        "key": "10626266",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Senior Application Security Engineer, US ADC Security",
+        "url": "https://www.amazon.jobs/en/jobs/10626266/senior-application-security-engineer-us-adc-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75172",
+        "key": "75172",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-10",
+        "salary": "$215K\u2013$245K",
+        "source_posted": "2026-12-10",
+        "title": "Infotainment Vehicle Software Integration & Launch Lead",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75172",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-10"
