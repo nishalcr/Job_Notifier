@@ -1454,6 +1454,21 @@
       "at": "Dec 10 01:41 AM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 01:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 01:51 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 01:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4987,6 +5002,24 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role In Delivery Search, we build the ML systems that power how millions of consumers find restaurants, grocery and retail stores, and items on Uber Eats. These systems understand consumers' journeys across Uber Eats, predict their intent, and surface the stores and ite",
+        "job_id": "305662",
+        "key": "305662",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Engineer",
+        "title": "Staff Machine Learning Engineer- Delivery Search",
+        "url": "https://jobs.uber.com/en/jobs/305662/",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-09"
