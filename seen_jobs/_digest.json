@@ -384,6 +384,11 @@
       "at": "Dec 10 01:31 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 01:42 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1865,6 +1870,103 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353474",
         "work_type": "Onsite",
         "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622545",
+        "key": "10622545",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Development Engineer, L7 DDoS (Shield Advanced)",
+        "url": "https://www.amazon.jobs/en/jobs/10622545/software-development-engineer-l7-ddos-shield-advanced",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626290",
+        "key": "10626290",
+        "location": "Austin, Texas",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Sr. Software Development Engineer, Agentic AI",
+        "url": "https://www.amazon.jobs/en/jobs/10626290/sr-software-development-engineer-agentic-ai",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148737",
+        "key": "148737",
+        "location": "San Jose, US",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Developer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148737",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353114",
+        "key": "353114",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353114",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352766",
+        "key": "352766",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-10",
+        "salary": "$81K\u2013$166K",
+        "source_posted": "2026-12-04",
+        "title": "Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352766",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350156",
+        "key": "350156",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-10",
+        "salary": "$81K\u2013$166K",
+        "source_posted": "2026-11-10",
+        "title": "Platform Software Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350156",
+        "work_type": "Onsite",
+        "years": "1\u20134 yrs"
       },
       "slug": "oracle"
     }
