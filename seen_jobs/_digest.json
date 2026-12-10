@@ -834,6 +834,16 @@
       "at": "Dec 09 05:32 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 05:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 05:42 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3585,6 +3595,22 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025584",
+        "key": "JR-025584",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer (Quantum-Safe Security)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Staff-Software-Engineer--Quantum-Safe-Security-_JR-025584",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-09"
