@@ -894,6 +894,21 @@
       "at": "Dec 09 06:42 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 06:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 06:52 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 06:52 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3709,6 +3724,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1655894659644493",
+        "key": "1655894659644493",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure / Engineering",
+        "title": "Software Engineer, HW/SW Co-Design",
+        "url": "https://www.metacareers.com/profile/job_details/1655894659644493",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815145",
+        "key": "210815145",
+        "location": "NY, United States",
+        "posted": "2026-12-10",
+        "salary": "$76K\u2013$145K",
+        "source_posted": "2026-12-10",
+        "title": "Citizen Developer Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815145",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-09"
