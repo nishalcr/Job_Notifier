@@ -1869,6 +1869,11 @@
       "at": "Dec 10 07:31 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:51 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5710,6 +5715,23 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "5e632192-8da3-41e6-b024-c1940e4a4010",
+        "key": "5e632192-8da3-41e6-b024-c1940e4a4010",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-10",
+        "salary": "$95K\u2013$125K",
+        "source_posted": "2026-12-10",
+        "team": "Finance",
+        "title": "Internal Audit Data Analyst",
+        "url": "https://jobs.ashbyhq.com/snowflake/5e632192-8da3-41e6-b024-c1940e4a4010",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-09"
