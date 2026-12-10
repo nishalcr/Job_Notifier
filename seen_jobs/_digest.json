@@ -1609,6 +1609,11 @@
       "at": "Dec 10 03:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5194,6 +5199,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/95413120784048838",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our computational challenges are so big and unique we can't just buy our hardware, we've got to make it ourselves. Our Platforms Team designs and builds the hardware, software and networking technologies that power all of Google's services. As a Networking Test Engineer you make",
+        "job_id": "89506544319636166",
+        "key": "89506544319636166",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Global Networking",
+        "title": "Staff Network Test Engineer, Google Global Networking",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89506544319636166",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "91483466226377414",
+        "key": "91483466226377414",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Search Ads Generative and Agentic Content",
+        "title": "Software Engineer III, Search Ads Generative and Agentic Content",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/91483466226377414",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "google"
     }
