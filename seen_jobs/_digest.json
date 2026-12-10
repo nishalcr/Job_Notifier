@@ -139,6 +139,21 @@
       "at": "Dec 10 10:02 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:11 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:12 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -529,6 +544,72 @@
         "years": "1+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625889",
+        "key": "10625889",
+        "location": "North Reading, Massachusetts",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+        "url": "https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+        "work_type": "",
+        "years": "18+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625892",
+        "key": "10625892",
+        "location": "USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Security Engineer II, Stores AppSec, SDO AppSec",
+        "url": "https://www.amazon.jobs/en/jobs/10625892/security-engineer-ii-stores-appsec-sdo-appsec",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "139513157784609478",
+        "key": "139513157784609478",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Cloud Business Platforms",
+        "title": "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139513157784609478",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303312",
+        "key": "303312",
+        "location": "TX, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Technical Staff, Software Engineer IT- Incentive Compensation",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303312",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-10"
