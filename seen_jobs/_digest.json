@@ -594,6 +594,31 @@
       "at": "Dec 10 04:42 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 04:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 04:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 04:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 04:52 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 04:52 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2927,6 +2952,23 @@
         "years": "8+ yrs"
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699189-0836",
+        "key": "200699189-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "AIML - Sr OS Software Engineer, Evaluation",
+        "url": "https://jobs.apple.com/en-us/details/200699189-0836/aiml-sr-os-software-engineer-evaluation?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-10"
