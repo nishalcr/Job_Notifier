@@ -269,6 +269,11 @@
       "at": "Dec 10 11:41 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:52 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1121,6 +1126,55 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75054",
+        "key": "75054",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-10",
+        "salary": "$87K\u2013$166K",
+        "source_posted": "2026-12-10",
+        "title": "Engineer, Power Conversion",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75054",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75076",
+        "key": "75076",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$84K\u2013$166K",
+        "source_posted": "2026-12-10",
+        "title": "STA Site Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75076",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070236",
+        "key": "1970393557130886",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130886",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-10"
