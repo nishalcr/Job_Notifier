@@ -324,6 +324,21 @@
       "at": "Dec 10 12:35 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:41 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1514,6 +1529,70 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625294",
+        "key": "10625294",
+        "location": "Austin, Texas",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, Audio Advertising",
+        "url": "https://www.amazon.jobs/en/jobs/10625294/software-development-engineer-audio-advertising",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626282",
+        "key": "10626282",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Engineer, DynamoDB Performance",
+        "url": "https://www.amazon.jobs/en/jobs/10626282/software-engineer-dynamodb-performance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626281",
+        "key": "10626281",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Engineer, DynamoDB Performance",
+        "url": "https://www.amazon.jobs/en/jobs/10626281/software-engineer-dynamodb-performance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74891",
+        "key": "74891",
+        "location": "Long Beach, CA, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Sr. Range and Performance SW Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74891",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-10"
