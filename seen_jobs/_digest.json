@@ -1284,6 +1284,11 @@
       "at": "Dec 09 11:31 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4663,6 +4668,56 @@
         "years": "5+ yrs"
       },
       "slug": "lyft"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "143423296010887878",
+        "key": "143423296010887878",
+        "location": "Reston, VA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud",
+        "title": "Security Software Engineer, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/143423296010887878",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369964",
+        "key": "JR369964",
+        "location": "2 Locations",
+        "posted": "2026-12-10",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - Management Plane Engineering",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369641",
+        "key": "JR369641",
+        "location": "2 Locations",
+        "posted": "2026-12-10",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Senior Member of Technical Staff: Autonomous AI Security",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-09"
