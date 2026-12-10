@@ -154,6 +154,11 @@
       "at": "Dec 10 10:12 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -610,6 +615,22 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1126041",
+        "key": "R1126041",
+        "location": "Work At Home-Texas",
+        "posted": "2026-12-10",
+        "salary": "$72K\u2013$144K",
+        "source_posted": "Posted Today",
+        "title": "Quality Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Quality-Engineer_R1126041",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-10"
