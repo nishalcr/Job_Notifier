@@ -2095,6 +2095,79 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1124163",
+        "key": "R1124163",
+        "location": "Work at Home, New Jersey, United States",
+        "posted": "2026-12-10",
+        "salary": "$130K\u2013$261K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Lead AI/ML Software Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1124163/Lead-AI-ML-Software-Engineer",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1115215",
+        "key": "R1115215",
+        "location": "Available in 49 locations",
+        "posted": "2026-12-10",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Principal Software Development Engineer \u2013 iOS",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1115215/Principal-Software-Development-Engineer-iOS",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1067943",
+        "key": "R1067943",
+        "location": "One CVS Drive, Woonsocket, Rhode Island,United States",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$204K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Senior DevOps Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1067943/Senior-DevOps-Engineer",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210804309",
+        "key": "210804309",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Infrastructure Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804309",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-10"
