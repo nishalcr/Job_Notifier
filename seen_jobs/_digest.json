@@ -1729,6 +1729,21 @@
       "at": "Dec 10 05:31 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 05:41 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 05:41 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 05:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5368,6 +5383,42 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "119283518223065798",
+        "key": "119283518223065798",
+        "location": "Cambridge, MA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Distributed Cloud",
+        "title": "Software Engineer III, Infrastructure, Google Distributed Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/119283518223065798",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "109322767509136070",
+        "key": "109322767509136070",
+        "location": "San Jose, CA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Red Team",
+        "title": "Staff Security Engineer, Red Team",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/109322767509136070",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-09"
