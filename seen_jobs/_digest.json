@@ -1259,6 +1259,11 @@
       "at": "Dec 09 11:02 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 11:11 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4602,6 +4607,24 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Uber is launching AV Labs to accelerate the autonomous technology ecosystem. We're building out a high velocity team of multi disciplinary experts to turn real world operations into high quality data for our autonomous partners. This team is focused on the hardest",
+        "job_id": "306132",
+        "key": "306132",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Engineer",
+        "title": "Sr Quality Engineer",
+        "url": "https://jobs.uber.com/en/jobs/306132/",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-09"
