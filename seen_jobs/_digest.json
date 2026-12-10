@@ -504,6 +504,26 @@
       "at": "Dec 10 03:31 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:42 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:42 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2480,6 +2500,38 @@
         "years": "1+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370680",
+        "key": "JR370680",
+        "location": "California - San Francisco",
+        "posted": "2026-12-10",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineering - SIEM Platform",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Software-Engineering---SIEM-Platform_JR370680",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025653",
+        "key": "JR-025653",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Principal Engineer (Device Insights)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-Principal-Engineer--Device-Insights-_JR-025653",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-10"
