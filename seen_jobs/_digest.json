@@ -979,6 +979,21 @@
       "at": "Dec 09 07:42 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 07:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 07:51 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 07:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4005,6 +4020,40 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625019",
+        "key": "10625019",
+        "location": "New York, New York",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Senior Applied Scientist, Sponsored Products and Brands",
+        "url": "https://www.amazon.jobs/en/jobs/10625019/senior-applied-scientist-sponsored-products-and-brands",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Engineering at Uber means building for real world impact under real world constraints. The problems are complex, the systems are massive, and the pace is fast. As a Software Engineer II on the Graph Platform team, you will build the core infrastructure Uber uses to",
+        "job_id": "305661",
+        "key": "305661",
+        "location": "Sunnyvale, California; +1 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Engineer",
+        "title": "Software Engineer II - Graph Platform",
+        "url": "https://jobs.uber.com/en/jobs/305661/",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-09"
