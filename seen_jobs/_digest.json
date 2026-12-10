@@ -769,6 +769,16 @@
       "at": "Dec 09 04:52 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 05:02 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 05:02 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3240,6 +3250,118 @@
         "years": ""
       },
       "slug": "stripe"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289893",
+        "key": "JR0289893",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "LTD RET Software/Research Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289893",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289897",
+        "key": "JR0289897",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-10",
+        "salary": "$111K\u2013$211K",
+        "source_posted": "Posted Today",
+        "title": "LTD RET Software/Research Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289897",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289966",
+        "key": "JR0289966",
+        "location": "4 Locations",
+        "posted": "2026-12-10",
+        "salary": "$195K\u2013$315K",
+        "source_posted": "Posted Today",
+        "title": "Senior AI Software Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-AI-Software-Development-Engineer_JR0289966",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289887",
+        "key": "JR0289887",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-10",
+        "salary": "$86K\u2013$166K",
+        "source_posted": "Posted Today",
+        "title": "Software Application Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289878",
+        "key": "JR0289878",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-10",
+        "salary": "$101K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Software Application Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289878",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289877",
+        "key": "JR0289877",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-10",
+        "salary": "$150K\u2013$276K",
+        "source_posted": "Posted Today",
+        "title": "AI Applied Research Scientist",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-Applied-Research-Scientist_JR0289877",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289629",
+        "key": "JR0289629",
+        "location": "5 Locations",
+        "posted": "2026-12-10",
+        "salary": "$150K\u2013$285K",
+        "source_posted": "Posted Today",
+        "title": "EDA Tools Software Engineer (AI enablement)",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/EDA-Tools-Software-Engineer--AI-enablement-_JR0289629",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-09"
