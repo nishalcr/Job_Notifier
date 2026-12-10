@@ -494,6 +494,16 @@
       "at": "Dec 10 03:21 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 03:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2422,6 +2432,54 @@
         "years": "1+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1103012",
+        "key": "R1103012",
+        "location": "NC - Work from home",
+        "posted": "2026-12-10",
+        "salary": "$185K\u2013$376K",
+        "source_posted": "Posted Today",
+        "title": "AVP Signify Software Engineering",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NC---Work-from-home/AVP-Signify-Software-Engineering_R1103012-1",
+        "work_type": "Remote",
+        "years": "15+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1113395",
+        "key": "R1113395",
+        "location": "TX - Work from home",
+        "posted": "2026-12-10",
+        "salary": "$118K\u2013$237K",
+        "source_posted": "Posted Today",
+        "title": "Staff Security Engineer - Cryptographic Modernization",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Work-from-home/Staff-Security-Engineer---Cryptographic-Modernization_R1113395",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353587",
+        "key": "353587",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353587",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
