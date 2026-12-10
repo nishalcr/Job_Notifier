@@ -104,6 +104,16 @@
       "at": "Dec 10 09:21 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 09:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 09:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -413,6 +423,38 @@
         "years": "3+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809861",
+        "key": "210809861",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-10",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-10",
+        "title": "Lead Software Engineer - Enterprise Technology",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809861",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303265",
+        "key": "303265",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-10",
+        "salary": "$123K\u2013$169K",
+        "source_posted": "2026-12-10",
+        "title": "Senior Software Engineer for Infrastructure Automation - IT",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303265",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-10"
