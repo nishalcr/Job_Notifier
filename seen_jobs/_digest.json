@@ -2771,6 +2771,86 @@
         "years": "5+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626512",
+        "key": "10626512",
+        "location": "New York, New York",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10626512/software-development-engineer",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353588",
+        "key": "353588",
+        "location": "United States; +1 more",
+        "posted": "2026-12-10",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-10",
+        "title": "Principal Data Systems Software Engineer - Graal Platform",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353588",
+        "work_type": "",
+        "years": "4\u201312 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353584",
+        "key": "353584",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-10",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-10",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353584",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353471",
+        "key": "353471",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-10",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353471",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352915",
+        "key": "352915",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-10",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352915",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
