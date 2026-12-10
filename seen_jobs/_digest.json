@@ -449,6 +449,16 @@
       "at": "Dec 10 02:42 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 02:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 02:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2215,6 +2225,54 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626419",
+        "key": "10626419",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, CoRe Relations",
+        "url": "https://www.amazon.jobs/en/jobs/10626419/software-development-engineer-core-relations",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303987",
+        "key": "303987",
+        "location": "TX, United States; +2 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Senior GenAI & High Performance Computing (HPC) Delivery Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303987",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "304016",
+        "key": "304016",
+        "location": "TX, United States; +4 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "GenAI & High Performance Computing (HPC) Delivery Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304016",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-10"
