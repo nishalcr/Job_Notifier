@@ -5554,6 +5554,42 @@
         "years": "8+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "114292560066683590",
+        "key": "114292560066683590",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Private Cloud Infrastructure",
+        "title": "Staff Software Engineer, Private Cloud Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/114292560066683590",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "123242584716780230",
+        "key": "123242584716780230",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Workload Management",
+        "title": "Senior Software Engineer, BigQuery Workload Management",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/123242584716780230",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-09"
