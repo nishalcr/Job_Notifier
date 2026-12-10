@@ -459,6 +459,16 @@
       "at": "Dec 10 02:51 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 03:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 03:02 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2273,6 +2283,87 @@
         "years": "5+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10605073",
+        "key": "10605073",
+        "location": "San Francisco, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Engineer I, Payments",
+        "url": "https://www.amazon.jobs/en/jobs/10605073/software-engineer-i-payments",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303333",
+        "key": "303333",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Senior Principal Software Engineer \u2013 Agentic AI Development-IT",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303333",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069299",
+        "key": "1970393557109488",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-10",
+        "team": "Security Research",
+        "title": "AI Model Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109488",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353229",
+        "key": "353229",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353229",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353585",
+        "key": "353585",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353585",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
