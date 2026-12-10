@@ -4142,6 +4142,23 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070595",
+        "key": "1970393557132022",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132022",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-09"
