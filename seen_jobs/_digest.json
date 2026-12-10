@@ -175,6 +175,22 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74954",
+        "key": "74954",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-10",
+        "salary": "$91K\u2013$166K",
+        "source_posted": "2026-12-10",
+        "title": "Senior Noise, Vibration & Harshness (NVH) /Durability Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74954",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-10"
