@@ -179,6 +179,26 @@
       "at": "Dec 10 10:43 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:51 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:51 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:52 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -781,6 +801,56 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625966",
+        "key": "10625966",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Applied Scientist - Agentic AI, Amazon Fulfillment Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10625966/applied-scientist-agentic-ai-amazon-fulfillment-technology",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10597788",
+        "key": "10597788",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, ADC2S",
+        "url": "https://www.amazon.jobs/en/jobs/10597788/software-development-engineer-adc2s",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1441954677358266",
+        "key": "1441954677358266",
+        "location": "Sturgeon County, Canada",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Center / Network Engineering",
+        "title": "Connectivity Engineer - Edge & Network Services (ENS) | Ing\u00e9nieur en connectivit\u00e9, services de p\u00e9riph\u00e9rie et de r\u00e9seau",
+        "url": "https://www.metacareers.com/profile/job_details/1441954677358266",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-10"
