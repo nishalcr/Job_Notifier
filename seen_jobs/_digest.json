@@ -114,6 +114,21 @@
       "at": "Dec 10 09:42 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 09:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 09:52 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 09:52 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -455,6 +470,55 @@
         "years": "5+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698817-0836",
+        "key": "200698817-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200698817-0836/senior-software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623048",
+        "key": "10623048",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Dev Engineer - II Prime Video, Prime Video Ads",
+        "url": "https://www.amazon.jobs/en/jobs/10623048/software-dev-engineer-ii-prime-video-prime-video-ads",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017748",
+        "key": "26017748",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-10",
+        "salary": "$193K\u2013$215K",
+        "source_posted": "2026-12-10",
+        "title": "Senior Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017748",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-10"
