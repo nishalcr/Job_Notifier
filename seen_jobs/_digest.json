@@ -259,6 +259,16 @@
       "at": "Dec 10 11:31 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1063,6 +1073,54 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626058",
+        "key": "10626058",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, Guidance Navigation and Control Software and Propulsion",
+        "url": "https://www.amazon.jobs/en/jobs/10626058/software-development-engineer-guidance-navigation-and-control-software-and-propulsion",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626059",
+        "key": "10626059",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Sr. Software Development Engineer, Amazon Leo Government, ALG Software",
+        "url": "https://www.amazon.jobs/en/jobs/10626059/sr-software-development-engineer-amazon-leo-government-alg-software",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007431",
+        "key": "R1007431",
+        "location": "McLean, VA",
+        "posted": "2026-12-10",
+        "salary": "$187K\u2013$297K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5_R1007431-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-10"
