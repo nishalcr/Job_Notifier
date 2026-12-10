@@ -1164,6 +1164,21 @@
       "at": "Dec 09 09:51 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 10:02 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:02 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 10:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4289,6 +4304,176 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-6137",
+        "key": "200680470-6137",
+        "location": "Beaufort",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-6137/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-0234",
+        "key": "200680470-0234",
+        "location": "Bethesda",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-0234/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-6178",
+        "key": "200680470-6178",
+        "location": "Bourbonnais",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-6178/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-0287",
+        "key": "200680470-0287",
+        "location": "Bridgewater",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-0287/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-0746",
+        "key": "200680470-0746",
+        "location": "Clermont",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-0746/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-0785",
+        "key": "200680470-0785",
+        "location": "Columbus",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-0785/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-6772",
+        "key": "200680470-6772",
+        "location": "Cooper City",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-6772/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-5984",
+        "key": "200680470-5984",
+        "location": "Grover Beach",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-5984/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-0966",
+        "key": "200680470-0966",
+        "location": "Lynnfield",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-0966/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200680470-6164",
+        "key": "200680470-6164",
+        "location": "Stroudsburg",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200680470-6164/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-09"
