@@ -819,6 +819,21 @@
       "at": "Dec 09 05:21 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 05:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 05:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 05:32 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3520,6 +3535,56 @@
         "years": "5+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031462",
+        "key": "JR2031462",
+        "location": "6 Locations",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior HPC AI Cluster Delivery Engineer - NVIS",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-HPC-AI-Cluster-Delivery-Engineer---NVIS_JR2031462",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068334",
+        "key": "1970393557077259",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-10",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Sr. Software Engineer - CTJ- POLY",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557077259",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068332",
+        "key": "1970393557076996",
+        "location": "Reston, Virginia",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Software Engineering IC3",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557076996",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-09"
