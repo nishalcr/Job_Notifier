@@ -1314,6 +1314,11 @@
       "at": "Dec 09 11:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:01 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4743,6 +4748,22 @@
         "years": "10+ yrs"
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625241",
+        "key": "10625241",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Senior Quality Assurance Engineer, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10625241/senior-quality-assurance-engineer-fauna",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-09"
