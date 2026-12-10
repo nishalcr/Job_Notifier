@@ -1024,6 +1024,16 @@
       "at": "Dec 09 08:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 08:11 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 08:11 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4114,6 +4124,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10608179/software-development-engineer-workshop-studio",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625252",
+        "key": "10625252",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Applied Scientist II, Selling Partner Identification Verification (SPIV) Science",
+        "url": "https://www.amazon.jobs/en/jobs/10625252/applied-scientist-ii-selling-partner-identification-verification-spiv-science",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "amazon"
     }
