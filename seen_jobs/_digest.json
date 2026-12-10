@@ -1,5 +1,72 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 10 08:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 08:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 08:11 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1122864",
+        "key": "R1122864",
+        "location": "IL - Work from home",
+        "posted": "2026-12-10",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Development Engineer (Drug, Pharmacy & AI Solutions)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Principal-Software-Development-Engineer--Drug--Pharmacy---AI-Solutions-_R1122864",
+        "work_type": "Remote",
+        "years": "12+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "112240871369253574",
+        "key": "112240871369253574",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infra Spanner",
+        "title": "Staff Software Engineer, Infra Spanner",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/112240871369253574",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210805684",
+        "key": "210805684",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Quant analytics associate - Wealth Management",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805684",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    }
+  ],
   "last_sent": "2026-12-10"
 }
