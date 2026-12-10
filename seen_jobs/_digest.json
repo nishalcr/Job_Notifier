@@ -489,6 +489,11 @@
       "at": "Dec 10 03:12 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 03:21 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2400,6 +2405,23 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069505",
+        "key": "1970393557113270",
+        "location": "Atlanta, Georgia",
+        "posted": "2026-12-10",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Software Engineer (Engineering Operations)",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113270",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-10"
