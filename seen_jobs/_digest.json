@@ -164,6 +164,21 @@
       "at": "Dec 10 10:31 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:43 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:43 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:43 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -652,6 +667,120 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370149",
+        "key": "JR370149",
+        "location": "California - San Francisco",
+        "posted": "2026-12-10",
+        "salary": "$148K\u2013$247K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Engineer, Salesforce Data Health Insights",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR368706",
+        "key": "JR368706",
+        "location": "2 Locations",
+        "posted": "2026-12-10",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Lead Data Engineer,  Salesforce Health Insights",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Lead-Data-Engineer---Salesforce-Health-Insights_JR368706",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303308",
+        "key": "303308",
+        "location": "TX, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Senior Principal Software Engineer IT - Incentive Compensation",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303308",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "147416",
+        "key": "147416",
+        "location": "Multiple Cities",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Confluent, Product Security Access Management",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=147416",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289935",
+        "key": "JR0289935",
+        "location": "US, Arizona, Phoenix",
+        "posted": "2026-12-10",
+        "salary": "$96K\u2013$157K",
+        "source_posted": "Posted Today",
+        "title": "Robotics Software Developer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Robotics-Software-Developer_JR0289935",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070412",
+        "key": "1970393557131473",
+        "location": "Redmond, Washington; +4 more",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-10",
+        "team": "Firmware Engineering",
+        "title": "Firmware Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131473",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353252",
+        "key": "353252",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-07",
+        "title": "Principal Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353252",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
