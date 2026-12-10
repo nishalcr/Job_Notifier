@@ -1738,6 +1738,22 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626301",
+        "key": "10626301",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Applied Scientist I, Amazon Lists",
+        "url": "https://www.amazon.jobs/en/jobs/10626301/applied-scientist-i-amazon-lists",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-10"
