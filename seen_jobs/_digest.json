@@ -74,6 +74,21 @@
       "at": "Dec 10 08:52 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 09:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 09:12 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 09:12 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -191,6 +206,102 @@
         "years": "10+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625808",
+        "key": "10625808",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Business Intelligence Engineer, External Fulfillment, External Fulfillment",
+        "url": "https://www.amazon.jobs/en/jobs/10625808/business-intelligence-engineer-external-fulfillment-external-fulfillment",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625825",
+        "key": "10625825",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer II, Data Nexus",
+        "url": "https://www.amazon.jobs/en/jobs/10625825/software-development-engineer-ii-data-nexus",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625824",
+        "key": "10625824",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer II, Data Nexus",
+        "url": "https://www.amazon.jobs/en/jobs/10625824/software-development-engineer-ii-data-nexus",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625819",
+        "key": "10625819",
+        "location": "Austin, Texas",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Business Intelligence Engineer II, ORBIT - Capacity Planning BI",
+        "url": "https://www.amazon.jobs/en/jobs/10625819/business-intelligence-engineer-ii-orbit-capacity-planning-bi",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007351",
+        "key": "R1007351",
+        "location": "2 Locations",
+        "posted": "2026-12-10",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Site-Reliability-Engineer-5--Shopping-Tech--Remote---Eligible-_R1007351",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007358",
+        "key": "R1007358",
+        "location": "2 Locations",
+        "posted": "2026-12-10",
+        "salary": "$150K\u2013$188K",
+        "source_posted": "Posted Today",
+        "title": "Integration Engineer 4, Shopping Tech (Remote- Eligible)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Integration-Engineer-4--Shopping-Tech--Remote--Eligible-_R1007358",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-10"
