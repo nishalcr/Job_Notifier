@@ -397,6 +397,22 @@
         "years": "1+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007403",
+        "key": "R1007403",
+        "location": "San Jose, CA",
+        "posted": "2026-12-10",
+        "salary": "$187K\u2013$199K",
+        "source_posted": "Posted Today",
+        "title": "AI Engineer 3",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-3_R1007403-1",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-10"
