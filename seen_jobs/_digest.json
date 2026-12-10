@@ -3758,6 +3758,22 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625233",
+        "key": "10625233",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Dev Engineer III, AWS CX - Cloudscape",
+        "url": "https://www.amazon.jobs/en/jobs/10625233/software-dev-engineer-iii-aws-cx-cloudscape",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-09"
