@@ -1279,6 +1279,11 @@
       "at": "Dec 09 11:21 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 11:31 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4640,6 +4645,24 @@
         "years": ""
       },
       "slug": "uber"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>Lyft is looking for software engineers from a scope of disciplines. We are growing our team with peop",
+        "job_id": "8979067002",
+        "key": "8979067002",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-10",
+        "salary": "$148K\u2013$185K",
+        "source_posted": "2026-12-10T06:22:13.638Z",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer, Rider",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8979067002",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "lyft"
     }
   ],
   "last_sent": "2026-12-09"
