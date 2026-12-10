@@ -349,6 +349,11 @@
       "at": "Dec 10 12:51 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 01:02 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1651,6 +1656,88 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698602-2926",
+        "key": "200698602-2926",
+        "location": "Pittsburgh",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "Sr. Software Frameworks Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698602-2926/sr-software-frameworks-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699096-3337",
+        "key": "200699096-3337",
+        "location": "Seattle",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "Sr Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699096-3337/sr-software-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10619983",
+        "key": "10619983",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 3, 2026",
+        "title": "Machine Learning Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10619983/machine-learning-engineer",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301627",
+        "key": "301627",
+        "location": "Hopkinton, MA, United States; +1 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Principal Software Engineer - UEFI/BIOS",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301627",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "109425",
+        "key": "109425",
+        "location": "Austin, Texas",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Advanced PPA Methodology Development Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/109425",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-10"
