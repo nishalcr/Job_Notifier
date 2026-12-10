@@ -1319,6 +1319,26 @@
       "at": "Dec 10 12:01 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:11 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4764,6 +4784,24 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "73454774065734342",
+        "key": "73454774065734342",
+        "location": "Kirkland, WA, USA; +1 more",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Distributed Cloud",
+        "title": "Software Engineer III, Infrastructure, Google Distributed Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/73454774065734342",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-09"
