@@ -24,6 +24,26 @@
       "at": "Dec 10 08:21 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 08:32 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 08:32 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 08:32 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 08:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -76,6 +96,39 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069257",
+        "key": "1970393557109202",
+        "location": "Reston, Virginia; +1 more",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Software Engineer II - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557109202",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353524",
+        "key": "353524",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353524",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
