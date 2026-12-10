@@ -339,6 +339,16 @@
       "at": "Dec 10 12:41 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 12:51 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1593,6 +1603,54 @@
         "years": "7+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626289",
+        "key": "10626289",
+        "location": "New York, New York",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Applied Scientist II, Sponsored Products and Brands - Advertiser Growth and Strategies",
+        "url": "https://www.amazon.jobs/en/jobs/10626289/applied-scientist-ii-sponsored-products-and-brands-advertiser-growth-and-strategies",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139624",
+        "key": "R0139624",
+        "location": "Scottsdale, Arizona, United States of America",
+        "posted": "2026-12-10",
+        "salary": "$100K\u2013$150K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289990",
+        "key": "JR0289990",
+        "location": "3 Locations",
+        "posted": "2026-12-10",
+        "salary": "$138K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "AI Platforms Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/AI-Platforms-Engineer_JR0289990",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-10"
