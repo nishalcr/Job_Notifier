@@ -389,6 +389,11 @@
       "at": "Dec 10 01:42 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 01:51 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1969,6 +1974,22 @@
         "years": "1\u20134 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007245",
+        "key": "R1007245",
+        "location": "4 Locations",
+        "posted": "2026-12-10",
+        "salary": "$209K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Full-Stack Engineer 5 (Risk Tech)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5--Risk-Tech-_R1007245-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-10"
