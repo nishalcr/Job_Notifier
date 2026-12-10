@@ -199,6 +199,16 @@
       "at": "Dec 10 10:52 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:01 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:01 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -851,6 +861,56 @@
         "years": "7+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698930-3956",
+        "key": "200698930-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software",
+        "url": "https://jobs.apple.com/en-us/details/200698930-3956/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814880",
+        "key": "210814880",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814880",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148607",
+        "key": "148607",
+        "location": "Reston, US",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "Data Analytics Engineer (TS//SCI)",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148607",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-10"
