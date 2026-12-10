@@ -849,6 +849,11 @@
       "at": "Dec 09 05:51 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 06:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3632,6 +3637,22 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5292841007",
+        "key": "5292841007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-10",
+        "salary": "$180K\u2013$225K",
+        "source_posted": "2026-12-09",
+        "title": "Sr. Staff Machine Learning Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292841007",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-09"
