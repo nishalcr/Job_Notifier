@@ -214,6 +214,31 @@
       "at": "Dec 10 11:11 AM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:22 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:22 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:22 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:22 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:22 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -951,6 +976,57 @@
         "years": ""
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698792-0836",
+        "key": "200698792-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "Camera & Photos Performance Automation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698792-0836/camera-photos-performance-automation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "1\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10606482",
+        "key": "10606482",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "November 16, 2026",
+        "title": "Software Development Engineer, Amazon Search",
+        "url": "https://www.amazon.jobs/en/jobs/10606482/software-development-engineer-amazon-search",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1873922377063043",
+        "key": "1873922377063043",
+        "location": "Burlingame, CA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Facebook Reality Labs / Engineering",
+        "title": "QA Engineering Lead, Product Quality Assurance",
+        "url": "https://www.metacareers.com/profile/job_details/1873922377063043",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-10"
