@@ -434,6 +434,21 @@
       "at": "Dec 10 02:22 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 02:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 02:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 02:42 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2166,6 +2181,38 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804309",
         "work_type": "Onsite",
         "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813212",
+        "key": "210813212",
+        "location": "Columbus, OH, United States",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Strategic Analytics & Risk \u2013 Mortgage Servicing - Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813212",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815127",
+        "key": "210815127",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-10",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-10",
+        "title": "Lead Software Engineer - Fullstack Java & JavaScript, Payments Technology",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815127",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
       },
       "slug": "jpmc"
     }
