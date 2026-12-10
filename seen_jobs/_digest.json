@@ -284,6 +284,21 @@
       "at": "Dec 10 12:01 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:11 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 12:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1201,6 +1216,71 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626256",
+        "key": "10626256",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Security Engineer, AWS Security",
+        "url": "https://www.amazon.jobs/en/jobs/10626256/security-engineer-aws-security",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626259",
+        "key": "10626259",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Security Engineer II, Vulnerability Management, US ADC Security",
+        "url": "https://www.amazon.jobs/en/jobs/10626259/security-engineer-ii-vulnerability-management-us-adc-security",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625902",
+        "key": "10625902",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Dev Engineer II, Amazon Financials Foundation Services (AFFS)",
+        "url": "https://www.amazon.jobs/en/jobs/10625902/software-dev-engineer-ii-amazon-financials-foundation-services-affs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069515",
+        "key": "1970393557113286",
+        "location": "Reston, Virginia; +1 more",
+        "posted": "2026-12-10",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-10",
+        "team": "Security Operations Engineering",
+        "title": "Sr Security Detection Engineer - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113286",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-10"
