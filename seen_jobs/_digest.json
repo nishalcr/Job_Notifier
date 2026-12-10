@@ -1569,6 +1569,21 @@
       "at": "Dec 10 03:02 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 03:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 03:11 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5136,6 +5151,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/139622284313666246",
         "work_type": "",
         "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Google Workspace team helps customers transform how they work through the use of Google's productivity and collaboration tools including Gmail, Drive, and Hangouts. As part of an entrepreneurial team in this rapidly growing business, you will help shape the future of how tech",
+        "job_id": "95413120784048838",
+        "key": "95413120784048838",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Engineering / Workspace",
+        "title": "Senior Software Engineer, Data Engineering, Workspace",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/95413120784048838",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
