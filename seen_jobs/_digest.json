@@ -354,6 +354,26 @@
       "at": "Dec 10 01:02 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 01:22 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 01:22 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 01:22 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 01:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1754,6 +1774,57 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070709",
+        "key": "1970393557132460",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Software Engineer 2 - CoreAI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132460",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070324",
+        "key": "1970393557131142",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131142",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070327",
+        "key": "1970393557131146",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-10",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-10",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131146",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-10"
