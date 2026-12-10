@@ -954,6 +954,16 @@
       "at": "Dec 09 07:21 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 09 07:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 09 07:31 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3819,6 +3829,150 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353508",
+        "key": "353508",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-10",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-10",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353508",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353107",
+        "key": "353107",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-10",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353107",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352759",
+        "key": "352759",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$166K\u2013$355K",
+        "source_posted": "2026-12-04",
+        "title": "Lead Principal Applied Scientist (Remote)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352759",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351462",
+        "key": "351462",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$86K\u2013$187K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351462",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351464",
+        "key": "351464",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$74K\u2013$148K",
+        "source_posted": "2026-11-25",
+        "title": "Application Software Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351464",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351466",
+        "key": "351466",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$61K\u2013$132K",
+        "source_posted": "2026-11-25",
+        "title": "Application Software Engineer 1",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351461",
+        "key": "351461",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$96K\u2013$210K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Data Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351461",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351465",
+        "key": "351465",
+        "location": "United States",
+        "posted": "2026-12-10",
+        "salary": "$61K\u2013$132K",
+        "source_posted": "2026-11-25",
+        "title": "Application Software Engineer 1",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351465",
+        "work_type": "",
+        "years": "1\u20132 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "350171",
+        "key": "350171",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-10",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-11-10",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350171",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-09"
