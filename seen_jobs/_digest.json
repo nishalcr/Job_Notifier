@@ -1829,6 +1829,21 @@
       "at": "Dec 10 07:02 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:11 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5620,6 +5635,40 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1842784793609993",
+        "key": "1842784793609993",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-10",
+        "salary": "",
+        "source_posted": "",
+        "team": "Facebook / Infrastructure / Network Engineering",
+        "title": "AI/HPC Systems Performance Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1842784793609993",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289953",
+        "key": "JR0289953",
+        "location": "US, New Mexico, Albuquerque",
+        "posted": "2026-12-10",
+        "salary": "$89K\u2013$171K",
+        "source_posted": "Posted Today",
+        "title": "Wafer Sort Module Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-09"
