@@ -434,6 +434,16 @@
       "at": "Dec 11 02:22 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 02:32 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1772,6 +1782,23 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200053943",
+        "key": "1970393556989680",
+        "location": "Multiple Locations",
+        "posted": "2026-12-11",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556989680",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
