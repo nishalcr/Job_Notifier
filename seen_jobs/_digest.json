@@ -64,6 +64,11 @@
       "at": "Dec 11 08:32 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:51 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -164,6 +169,54 @@
         "years": "6+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10612220",
+        "key": "10612220",
+        "location": "New York, New York",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Senior Software Development Engineer, Ads Agent Identity and Authorization Infrastructure",
+        "url": "https://www.amazon.jobs/en/jobs/10612220/senior-software-development-engineer-ads-agent-identity-and-authorization-infrastructure",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "107974",
+        "key": "107974",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Principal Server Platform Architect",
+        "url": "https://careers.amd.com/careers-home/jobs/107974",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8476557",
+        "key": "8476557",
+        "location": "Remote - United States",
+        "posted": "2026-12-11",
+        "salary": "$230K\u2013$322K",
+        "source_posted": "2026-12-11",
+        "title": "Staff Machine Learning Engineer, Ads Measurement",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8476557",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-11"
