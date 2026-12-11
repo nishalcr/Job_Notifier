@@ -594,6 +594,11 @@
       "at": "Dec 11 04:11 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 04:22 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2390,6 +2395,72 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557131135",
         "work_type": "Onsite",
         "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627390",
+        "key": "10627390",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Sr Forward Deployed Engineer, Forward Deployment Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10627390/sr-forward-deployed-engineer-forward-deployment-engineering",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031218",
+        "key": "JR2031218",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Cloud Software Engineer, Developer Tools",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Cloud-Software-Engineer--Developer-Tools_JR2031218",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069988",
+        "key": "1970393557114887",
+        "location": "Atlanta, Georgia",
+        "posted": "2026-12-11",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-11",
+        "team": "Customer Experience Engineering",
+        "title": "Senior Customer Experience Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114887",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069981",
+        "key": "1970393557114874",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-11",
+        "team": "Customer Experience Engineering",
+        "title": "Senior Customer Experience Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114874",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
       },
       "slug": "microsoft"
     }
