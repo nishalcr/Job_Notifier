@@ -344,6 +344,16 @@
       "at": "Dec 11 12:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 01:02 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1246,6 +1256,105 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698779-0157",
+        "key": "200698779-0157",
+        "location": "Austin",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Software Engineer: DevOps/Automation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698779-0157/software-engineer-devops-automation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698779-0836",
+        "key": "200698779-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Software Engineer: DevOps/Automation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698779-0836/software-engineer-devops-automation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698779-3543",
+        "key": "200698779-3543",
+        "location": "San Diego",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Software Engineer: DevOps/Automation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698779-3543/software-engineer-devops-automation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139331",
+        "key": "R0139331",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Backend Engineer, Fraud Protection",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139332",
+        "key": "R0139332",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-11",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Backend Engineer, Fraud Protection",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer--Fraud-Protection_R0139332",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289840",
+        "key": "JR0289840",
+        "location": "US, Arizona, Phoenix",
+        "posted": "2026-12-11",
+        "salary": "$89K\u2013$146K",
+        "source_posted": "Posted Today",
+        "title": "Production Line Engineer (Operations)",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Production-Line-Engineer--Operations-_JR0289840",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-11"
