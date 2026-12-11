@@ -319,6 +319,11 @@
       "at": "Dec 11 12:21 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:31 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1089,6 +1094,38 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007519",
+        "key": "R1007519",
+        "location": "2 Locations",
+        "posted": "2026-12-11",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007519-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352142",
+        "key": "352142",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Principal Supply Chain Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352142",
+        "work_type": "",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-11"
