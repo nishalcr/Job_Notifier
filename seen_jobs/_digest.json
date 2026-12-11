@@ -934,6 +934,36 @@
       "at": "Dec 10 10:21 PM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:30 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:31 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:31 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:31 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:31 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3852,6 +3882,70 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353244",
         "work_type": "",
         "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371711",
+        "key": "JR371711",
+        "location": "New York - New York",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Endpoint Security",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/New-York---New-York/Senior-Software-Engineer--Endpoint-Security_JR371711",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353225",
+        "key": "353225",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-07",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353225",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352926",
+        "key": "352926",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352926",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352147",
+        "key": "352147",
+        "location": "Houston, TX, United States",
+        "posted": "2026-12-11",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Product Engineer \u2013 Storage/DB Platforms",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352147",
+        "work_type": "",
+        "years": ""
       },
       "slug": "oracle"
     }
