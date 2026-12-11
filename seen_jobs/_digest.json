@@ -639,6 +639,11 @@
       "at": "Dec 10 05:22 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 05:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3054,6 +3059,38 @@
         "years": ""
       },
       "slug": "pinterest"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2016887",
+        "key": "JR2016887",
+        "location": "6 Locations",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior AI and ML HPC Cluster Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-AI-and-ML-HPC-Cluster-Engineer_JR2016887-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031585",
+        "key": "JR2031585",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Machine Learning Engineer - Humanoid Robotics",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Machine-Learning-Engineer---Humanoid-Robotics_JR2031585",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-10"
