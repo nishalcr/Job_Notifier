@@ -1204,6 +1204,16 @@
       "at": "Dec 11 01:22 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 01:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4377,6 +4387,58 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/119889950425391814",
         "work_type": "",
         "years": "15+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626605",
+        "key": "10626605",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer, Data Center Life Cycle (DCLC)",
+        "url": "https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "108949809729020614",
+        "key": "108949809729020614",
+        "location": "Cambridge, MA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Android Formal Verification",
+        "title": "Senior Software Engineer, Android Formal Verification",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/108949809729020614",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "110022245882962630",
+        "key": "110022245882962630",
+        "location": "Austin, TX, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Security and Supply Chain",
+        "title": "Senior Security Engineer, Data Security and Supply Chain",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/110022245882962630",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
