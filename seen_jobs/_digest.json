@@ -489,6 +489,16 @@
       "at": "Dec 11 03:02 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 03:11 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 03:11 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1957,6 +1967,38 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627336",
+        "key": "10627336",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Systems Development Engineer, Early Career \u2013 2027 (US)",
+        "url": "https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007567",
+        "key": "R1007567",
+        "location": "3 Locations",
+        "posted": "2026-12-11",
+        "salary": "$101K\u2013$138K",
+        "source_posted": "Posted Today",
+        "title": "Senior Business Analyst- Enterprise Services & Supplier Product, Risk & Ops",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Analyst--Enterprise-Services---Supplier-Product--Risk---Ops_R1007567-1",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-11"
