@@ -264,6 +264,21 @@
       "at": "Dec 11 11:22 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:41 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 11:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -805,6 +820,106 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699327-0836",
+        "key": "200699327-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Back End Engineer (MSO)",
+        "url": "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627162",
+        "key": "10627162",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer, Amazon People Insights and Experiences",
+        "url": "https://www.amazon.jobs/en/jobs/10627162/software-development-engineer-amazon-people-insights-and-experiences",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Engineering at Uber means building for real world impact under real world constraints. The problems are complex, the systems are massive, and the pace is fast. You\u2019ll need to make smart decisions with imperfect information \u2014 and own them. If you think in systems, s",
+        "job_id": "305856",
+        "key": "305856",
+        "location": "San Francisco, California; +2 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Engineer",
+        "title": "Sr Software Engineer - Streaming Network",
+        "url": "https://jobs.uber.com/en/jobs/305856/",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007414",
+        "key": "R1007414",
+        "location": "2 Locations",
+        "posted": "2026-12-11",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Bank Tech)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007414-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200014123",
+        "key": "1970393556639567",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393556639567",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104481381568",
+        "key": "104481381568",
+        "location": "Mountain View, California",
+        "posted": "2026-12-11",
+        "salary": "$210K\u2013$284K",
+        "source_posted": "",
+        "title": "Staff AI Scientist",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-ai-scientist/27595/104481381568",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-11"
