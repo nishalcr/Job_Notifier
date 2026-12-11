@@ -459,6 +459,21 @@
       "at": "Dec 11 02:42 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1846,6 +1861,22 @@
         "years": ""
       },
       "slug": "redhat"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10607190",
+        "key": "10607190",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer, AWS OpenSearch, OpenSearch Security",
+        "url": "https://www.amazon.jobs/en/jobs/10607190/software-development-engineer-aws-opensearch-opensearch-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-11"
