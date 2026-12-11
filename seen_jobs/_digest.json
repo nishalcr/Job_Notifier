@@ -1,5 +1,45 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 11 08:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 08:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:11 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "95853320572150470",
+        "key": "95853320572150470",
+        "location": "Irvine, CA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Senior Software Engineer, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/95853320572150470",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    }
+  ],
   "last_sent": "2026-12-11"
 }
