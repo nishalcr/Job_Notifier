@@ -3641,6 +3641,39 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699093-0836",
+        "key": "200699093-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Senior Machine Learning Engineer, Proactive - AI & Runtime Systems",
+        "url": "https://jobs.apple.com/en-us/details/200699093-0836/senior-machine-learning-engineer-proactive-ai-runtime-systems?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626380",
+        "key": "10626380",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Development Engineer, AWS Quick",
+        "url": "https://www.amazon.jobs/en/jobs/10626380/software-development-engineer-aws-quick",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-10"
