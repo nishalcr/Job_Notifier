@@ -1244,6 +1244,11 @@
       "at": "Dec 11 02:02 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4469,6 +4474,96 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/110022245882962630",
         "work_type": "Onsite",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our team helps the business make informed decisions by performing rigorous analysis, generating objective insights, and aligning stakeholders to facts. We provide a variety of services, from basic visibility and performance insights to strategic initiative support and critical bu",
+        "job_id": "115667825774731974",
+        "key": "115667825774731974",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Platform Journey Analytics and Measurement for Support",
+        "title": "Business Data Scientist, Platform Journey Analytics and Measurement for Support",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/115667825774731974",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "108124626252374726",
+        "key": "108124626252374726",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Managed Lakehouse Catalog Migrations",
+        "title": "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/108124626252374726",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Be part of a team that pushes boundaries, developing custom silicon solutions that power the future of Google's direct-to-consumer products. You'll contribute to the innovation behind products loved by millions worldwide. Your expertise will shape the next generation of hardware",
+        "job_id": "78886413046555334",
+        "key": "78886413046555334",
+        "location": "Sunnyvale, CA, USA; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud",
+        "title": "Staff Product Quality Engineer, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/78886413046555334",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As a Senior Supplier Quality Engineer for Raxium, based in Fremont, you will own the supplier quality of critical semiconductor and micro-display fabrication materials, components, and services critical to Raxium's manufacturing processes. You will serve as the primary supplier q",
+        "job_id": "107905273682633414",
+        "key": "107905273682633414",
+        "location": "Fremont, CA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Raxium",
+        "title": "Senior Supplier Quality Engineer, Raxium",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/107905273682633414",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "90053602894062278",
+        "key": "90053602894062278",
+        "location": "Seattle, WA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Core Lakehouse",
+        "title": "Software Engineer, BigQuery Core Lakehouse",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/90053602894062278",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "google"
     }
