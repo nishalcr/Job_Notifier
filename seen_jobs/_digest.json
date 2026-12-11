@@ -1694,6 +1694,11 @@
       "at": "Dec 11 07:31 AM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 07:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5174,6 +5179,77 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "89856584154260166",
+        "key": "89856584154260166",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Software Engineer III, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89856584154260166",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "92730707549266630",
+        "key": "92730707549266630",
+        "location": "Boulder, CO, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Software Engineer III, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/92730707549266630",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "83635547364303558",
+        "key": "83635547364303558",
+        "location": "Cambridge, MA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Software Engineer III, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/83635547364303558",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148606",
+        "key": "148606",
+        "location": "Reston, US",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Sr. Data Engineer (TS//SCI)",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148606",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-10"
