@@ -1574,6 +1574,16 @@
       "at": "Dec 11 06:01 AM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 06:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 06:11 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
