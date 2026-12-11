@@ -719,6 +719,26 @@
       "at": "Dec 10 06:51 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 07:01 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3295,6 +3315,38 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2033293",
+        "key": "2033293",
+        "location": "2 Locations",
+        "posted": "2026-12-11",
+        "salary": "$152K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Leader (Remote), Splunk Unified Dashboard",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Boulder-Colorado-US/Software-Engineering-Technical-Leader--Remote---Splunk-Unified-Dashboard_2033293",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75119",
+        "key": "75119",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-11",
+        "salary": "$74K\u2013$156K",
+        "source_posted": "2026-12-11",
+        "title": "Functional Safety Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75119",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-10"
