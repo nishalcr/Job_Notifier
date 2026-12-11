@@ -444,6 +444,21 @@
       "at": "Dec 11 02:32 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 02:42 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1799,6 +1814,38 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Red Hat",
+      "job": {
+        "job_id": "R-061050",
+        "key": "R-061050",
+        "location": "Raleigh",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Site Reliability Engineer",
+        "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Raleigh/Site-Reliability-Engineer_R-061050",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "redhat"
+    },
+    {
+      "company": "Red Hat",
+      "job": {
+        "job_id": "R-061051",
+        "key": "R-061051",
+        "location": "Plano - MSO",
+        "posted": "2026-12-11",
+        "salary": "$126K\u2013$196K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Quality Engineer",
+        "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Plano---MSO/Principal-Software-Quality-Engineer_R-061051",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "redhat"
     }
   ],
   "last_sent": "2026-12-11"
