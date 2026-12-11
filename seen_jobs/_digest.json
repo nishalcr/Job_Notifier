@@ -1124,6 +1124,11 @@
       "at": "Dec 11 12:22 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4229,6 +4234,22 @@
         "years": "10+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8473973",
+        "key": "8473973",
+        "location": "San Francisco, CA; +2 more",
+        "posted": "2026-12-11",
+        "salary": "$269K\u2013$395K",
+        "source_posted": "2026-12-11",
+        "title": "Principal Engineer, Data Platform",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473973",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "doordash"
     }
   ],
   "last_sent": "2026-12-10"
