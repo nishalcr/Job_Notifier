@@ -354,6 +354,16 @@
       "at": "Dec 11 01:02 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:11 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1355,6 +1365,54 @@
         "years": "2+ yrs"
       },
       "slug": "intel"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210808080",
+        "key": "210808080",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-11",
+        "salary": "$124K\u2013$150K",
+        "source_posted": "2026-12-11",
+        "title": "Salesforce Software Engineer II",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808080",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Pinterest",
+      "job": {
+        "job_id": "8400917",
+        "key": "8400917",
+        "location": "Chicago, IL, US",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Staff Software Engineer, Content Team",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "pinterest"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353222",
+        "key": "353222",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353222",
+        "work_type": "",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-11"
