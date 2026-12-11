@@ -2201,6 +2201,54 @@
         "years": ""
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627366",
+        "key": "10627366",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Senior Applied Scientist, New Initiatives",
+        "url": "https://www.amazon.jobs/en/jobs/10627366/senior-applied-scientist-new-initiatives",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626494",
+        "key": "10626494",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Senior Software Dev Engineer, Leo Avionics Test Software",
+        "url": "https://www.amazon.jobs/en/jobs/10626494/senior-software-dev-engineer-leo-avionics-test-software",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626495",
+        "key": "10626495",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Senior Software Dev Engineer, Leo Avionics Test Software",
+        "url": "https://www.amazon.jobs/en/jobs/10626495/senior-software-dev-engineer-leo-avionics-test-software",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-11"
