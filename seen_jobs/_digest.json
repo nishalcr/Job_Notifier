@@ -457,6 +457,71 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627022",
+        "key": "10627022",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Data Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10627022/data-engineer",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007494",
+        "key": "R1007494",
+        "location": "4 Locations",
+        "posted": "2026-12-11",
+        "salary": "$179K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Typescript/Angular/Node JS/ AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Typescript-Angular-Node-JS--AWS-_R1007494-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017737",
+        "key": "26017737",
+        "location": "Phoenix, AZ, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Sr AI Engineer II - GSGT Corporate Technology",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017737",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2",
+        "key": "7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2",
+        "location": "US-GA-Atlanta",
+        "posted": "2026-12-11",
+        "salary": "$108K\u2013$142K",
+        "source_posted": "2026-12-11",
+        "team": "Solution Engineering",
+        "title": "Account Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-11"
