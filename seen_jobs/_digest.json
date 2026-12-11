@@ -179,6 +179,11 @@
       "at": "Dec 11 10:11 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 10:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -522,6 +527,40 @@
         "years": ""
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1186801060360569",
+        "key": "1186801060360569",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Bellevue, WA",
+        "title": "Software Engineer, Ads Capacity Management (Technical Leadership)",
+        "url": "https://www.metacareers.com/profile/job_details/1186801060360569",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017568",
+        "key": "26017568",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Senior Data Engineer I",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017568",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-11"
