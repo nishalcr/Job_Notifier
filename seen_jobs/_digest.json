@@ -739,6 +739,21 @@
       "at": "Dec 10 07:02 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 07:11 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3347,6 +3362,24 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team The Merchant Leads Engagement team helps prospective Uber Eats merchants discover our platform, understand its value, and get started. We build web experiences and services that guide merchants from initial interest through signup, using AI to make engagem",
+        "job_id": "305926",
+        "key": "305926",
+        "location": "San Francisco, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Merchant Leads Engagement",
+        "url": "https://jobs.uber.com/en/jobs/305926/",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-10"
