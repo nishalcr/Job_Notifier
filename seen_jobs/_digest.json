@@ -929,6 +929,11 @@
       "at": "Dec 10 10:12 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 10:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3817,6 +3822,38 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353363",
+        "key": "353363",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$70K\u2013$148K",
+        "source_posted": "2026-12-08",
+        "title": "Oracle Site Reliability Engineer - ONSR",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353363",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353244",
+        "key": "353244",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-07",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353244",
+        "work_type": "",
+        "years": "6\u201310 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
