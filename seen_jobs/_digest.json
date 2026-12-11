@@ -259,6 +259,11 @@
       "at": "Dec 11 11:12 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:22 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -751,6 +756,23 @@
         "years": ""
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698229-0836",
+        "key": "200698229-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Senior Machine Learning Engineer - Ads Bidding & Pacing",
+        "url": "https://jobs.apple.com/en-us/details/200698229-0836/senior-machine-learning-engineer-ads-bidding-pacing?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-11"
