@@ -759,6 +759,21 @@
       "at": "Dec 10 07:21 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 07:31 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 07:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 07:31 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3402,6 +3417,118 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353461",
+        "key": "353461",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-09",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353461",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353268",
+        "key": "353268",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-08",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353268",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352939",
+        "key": "352939",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352939",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352940",
+        "key": "352940",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352940",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352938",
+        "key": "352938",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352938",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352954",
+        "key": "352954",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352954",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352482",
+        "key": "352482",
+        "location": "United States; +3 more",
+        "posted": "2026-12-11",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-02",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352482",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-10"
