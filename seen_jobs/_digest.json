@@ -399,6 +399,11 @@
       "at": "Dec 11 01:41 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 02:01 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1575,6 +1580,54 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353257",
         "work_type": "Onsite",
         "years": "7+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031434",
+        "key": "JR2031434",
+        "location": "2 Locations",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - Physical AI",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Senior-Software-Engineer---Physical-AI_JR2031434-1",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75034",
+        "key": "75034",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-11",
+        "salary": "$74K\u2013$166K",
+        "source_posted": "2026-12-11",
+        "title": "Exterior Lighting Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75034",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351601",
+        "key": "351601",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-25",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351601",
+        "work_type": "",
+        "years": ""
       },
       "slug": "oracle"
     }
