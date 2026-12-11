@@ -1413,6 +1413,39 @@
         "years": "11+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622548",
+        "key": "10622548",
+        "location": "San Diego, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Applied Scientist II, Buyer Abuse Prevention Machine Learning, Buyer Abuse Prevention Machine Learning",
+        "url": "https://www.amazon.jobs/en/jobs/10622548/applied-scientist-ii-buyer-abuse-prevention-machine-learning-buyer-abuse-prevention-machine-learning",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200066211",
+        "key": "1970393557055807",
+        "location": "Multiple Locations",
+        "posted": "2026-12-11",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557055807",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
