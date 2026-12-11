@@ -629,6 +629,16 @@
       "at": "Dec 10 05:12 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 05:22 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 05:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3012,6 +3022,38 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617942",
+        "key": "10617942",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Software Development Engineer II, AWS ECS",
+        "url": "https://www.amazon.jobs/en/jobs/10617942/software-development-engineer-ii-aws-ecs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Pinterest",
+      "job": {
+        "job_id": "8359577",
+        "key": "8359577",
+        "location": "San Francisco, CA, US; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "title": "Staff Systems Engineer, People Data",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "pinterest"
     }
   ],
   "last_sent": "2026-12-10"
