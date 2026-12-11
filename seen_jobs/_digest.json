@@ -1104,6 +1104,16 @@
       "at": "Dec 11 12:02 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:11 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:11 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4153,6 +4163,60 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/140457689812476614",
         "work_type": "Hybrid",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's leadership team hand-picks thorny business challenges, and members of BizOps work in small teams to find solutions. As part of this team you fully immerse yourself in data collection, draw insight from analysis, and then zoom out to develop compelling, synthesized recomm",
+        "job_id": "113546043211031238",
+        "key": "113546043211031238",
+        "location": "New York, NY, USA; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Marketing",
+        "title": "Senior Business Data Scientist, Marketing",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/113546043211031238",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "128318806563922630",
+        "key": "128318806563922630",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Embedded Systems / Firmware",
+        "title": "Senior Staff Software Engineer, Embedded Systems, Firmware",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/128318806563922630",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Google Cloud Consulting Professional Services team guides customers through the moments that matter most in their cloud journey to help businesses thrive. We help customers transform and evolve their business through the use of Google\u2019s global network, web-scale data centers,",
+        "job_id": "140940100539163334",
+        "key": "140940100539163334",
+        "location": "Addison, TX, USA; +3 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud",
+        "title": "Agentic Data Cloud Database Engineer, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/140940100539163334",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
       },
       "slug": "google"
     }
