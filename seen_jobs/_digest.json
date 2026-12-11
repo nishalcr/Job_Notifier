@@ -148,6 +148,22 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104475111808",
+        "key": "104475111808",
+        "location": "Mountain View, California",
+        "posted": "2026-12-11",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Fintech Data Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/fintech-data-staff-software-engineer/27595/104475111808",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-11"
