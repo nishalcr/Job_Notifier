@@ -1169,6 +1169,11 @@
       "at": "Dec 11 01:01 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4324,6 +4329,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/139208369725416134",
         "work_type": "",
         "years": "7+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As a Global GTM Practice Architect for Agentic Data Cloud within Google Cloud, you will bring technical depth, commercial GTM mastery, and a proven track record to drive and scale the Go-To-Market (GTM) motion. Your goal is to own the global strategy and business goals for this b",
+        "job_id": "119889950425391814",
+        "key": "119889950425391814",
+        "location": "Sunnyvale, CA, USA; +3 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Agentic Data Cloud",
+        "title": "Practice Architect, Agentic Data Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/119889950425391814",
+        "work_type": "",
+        "years": "15+ yrs"
       },
       "slug": "google"
     }
