@@ -34,6 +34,36 @@
       "at": "Dec 11 08:21 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:31 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 08:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 08:32 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -54,6 +84,70 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1118136",
+        "key": "R1118136",
+        "location": "FL - Work from home",
+        "posted": "2026-12-11",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Digital Senior Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Work-from-home/Digital-Senior-Development-Engineer_R1118136",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1115961",
+        "key": "R1115961",
+        "location": "FL - Tampa",
+        "posted": "2026-12-11",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Senior Anaplan Developer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Tampa/Senior-Anaplan-Developer_R1115961",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007455",
+        "key": "R1007455",
+        "location": "Richmond, VA",
+        "posted": "2026-12-11",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (TypeScript, Node.js)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007373",
+        "key": "R1007373",
+        "location": "Plano, TX",
+        "posted": "2026-12-11",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Java, Golang, AWS) (Enterprise Platforms Technology)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS---Enterprise-Platforms-Technology-_R1007373-1",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-11"
