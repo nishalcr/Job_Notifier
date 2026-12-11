@@ -324,6 +324,16 @@
       "at": "Dec 11 12:31 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 12:41 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1126,6 +1136,56 @@
         "years": "11+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627195",
+        "key": "10627195",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "SDE, Constellation Operations, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10627195/sde-constellation-operations-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "127931847190422214",
+        "key": "127931847190422214",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "NetSoft Design / Google Global Infrastructure",
+        "title": "Senior Staff Software Engineer, NetSoft Design, Google Global Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/127931847190422214",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8474306",
+        "key": "8474306",
+        "location": "San Francisco; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$224K\u2013$336K",
+        "source_posted": "2026-12-11",
+        "title": "Staff Software Engineer, Terminal Developer Productivity",
+        "url": "https://stripe.com/jobs/search?gh_jid=8474306",
+        "work_type": "Onsite",
+        "years": "10+ yrs"
+      },
+      "slug": "stripe"
     }
   ],
   "last_sent": "2026-12-11"
