@@ -334,6 +334,16 @@
       "at": "Dec 11 12:41 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:51 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1186,6 +1196,56 @@
         "years": "10+ yrs"
       },
       "slug": "stripe"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "110349",
+        "key": "110349",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "GPU Performance Architect",
+        "url": "https://careers.amd.com/careers-home/jobs/110349",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068915",
+        "key": "1970393557098591",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-11",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Software Engineer - CTJ - TS/SCI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070613",
+        "key": "1970393557132054",
+        "location": "Multiple Locations; +3 more",
+        "posted": "2026-12-11",
+        "salary": "$102K\u2013$261K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Software Engineer - CTJ - TS/SCI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132054",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
