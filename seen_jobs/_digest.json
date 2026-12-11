@@ -134,6 +134,21 @@
       "at": "Dec 11 09:32 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 09:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 09:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:42 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -364,6 +379,22 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75600",
+        "key": "75600",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-11",
+        "salary": "$97K\u2013$162K",
+        "source_posted": "2026-12-11",
+        "title": "Knowledge Management Process Architect",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75600",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-11"
