@@ -619,6 +619,11 @@
       "at": "Dec 10 04:52 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 05:01 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2969,6 +2974,39 @@
         "years": "7+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200690264-0836",
+        "key": "200690264-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-10",
+        "team": "Software and Services",
+        "title": "Software Development Engineer, System Experience - Proactive",
+        "url": "https://jobs.apple.com/en-us/details/200690264-0836/software-development-engineer-system-experience-proactive?team=SFTWR",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007467",
+        "key": "R1007467",
+        "location": "5 Locations",
+        "posted": "2026-12-11",
+        "salary": "$209K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "AI Engineer 5 (FM Hosting, LLM Inference)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-Inference-_R1007467-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-10"
