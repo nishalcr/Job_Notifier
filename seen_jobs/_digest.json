@@ -234,6 +234,31 @@
       "at": "Dec 11 11:02 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 11:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 11:12 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:12 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -661,6 +686,71 @@
         "years": "8+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627138",
+        "key": "10627138",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer II, Elastic Block Store (EBS), Elastic Block Store, Provisioning",
+        "url": "https://www.amazon.jobs/en/jobs/10627138/software-development-engineer-ii-elastic-block-store-ebs-elastic-block-store-provisioning",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031493",
+        "key": "JR2031493",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior CPU Performance Architect",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-CPU-Performance-Architect_JR2031493",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8477185",
+        "key": "8477185",
+        "location": "Seattle; +2 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Staff Software Engineer, Core Infrastructure",
+        "url": "https://stripe.com/jobs/search?gh_jid=8477185",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR43033",
+        "key": "790318981529",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-11",
+        "salary": "$388K\u2013$619K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Distributed Systems Engineer (L5+6) - Cloud App Platform",
+        "url": "https://explore.jobs.netflix.net/careers/job/790318981529",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-11"
