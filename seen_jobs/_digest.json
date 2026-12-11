@@ -424,6 +424,16 @@
       "at": "Dec 11 02:12 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 02:21 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 02:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1648,6 +1658,118 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351601",
         "work_type": "",
         "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627296",
+        "key": "10627296",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Principal System Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10627296/principal-system-development-engineer",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352066",
+        "key": "352066",
+        "location": "Nashville, TN, United States; +3 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352066",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352065",
+        "key": "352065",
+        "location": "Nashville, TN, United States; +3 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352065",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352722",
+        "key": "352722",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Lead Principal Core Infrastructure Engineer (Nashville, TN)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352722",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352721",
+        "key": "352721",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Lead Principal Core Infrastructure Engineer (Nashville, TN)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352721",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352064",
+        "key": "352064",
+        "location": "Nashville, TN, United States; +3 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352064",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352723",
+        "key": "352723",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Principal Core Infrastructure Engineer (Nashville, TN)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352723",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "oracle"
     }
