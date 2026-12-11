@@ -499,6 +499,16 @@
       "at": "Dec 11 03:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 03:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 03:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1999,6 +2009,89 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627340",
+        "key": "10627340",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Business Intelligence Engineer, Amazon Games",
+        "url": "https://www.amazon.jobs/en/jobs/10627340/business-intelligence-engineer-amazon-games",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627344",
+        "key": "10627344",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer, Amazon People Insights and Experiences",
+        "url": "https://www.amazon.jobs/en/jobs/10627344/software-development-engineer-amazon-people-insights-and-experiences",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627345",
+        "key": "10627345",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Sr. Software Development Engineer, Amazon People Insights and Experiences",
+        "url": "https://www.amazon.jobs/en/jobs/10627345/sr-software-development-engineer-amazon-people-insights-and-experiences",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role We are looking for a backend and data engineer to help build the systems that measure and optimize Uber's paid marketing spend. You will work on KPI 2.0, Cortex and Marky/MAP: the platforms that calculate ROAS for every line of business, ship measurement changes sa",
+        "job_id": "305740",
+        "key": "305740",
+        "location": "Sunnyvale, California; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Engineer",
+        "title": "Software Engineer II",
+        "url": "https://jobs.uber.com/en/jobs/305740/",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070146",
+        "key": "1970393557130673",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130673",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
