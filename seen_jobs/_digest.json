@@ -589,6 +589,11 @@
       "at": "Dec 11 04:01 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 04:11 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2302,6 +2307,91 @@
         "years": "5+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699352-0836",
+        "key": "200699352-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Software Engineer, Streaming Media Ecosystem Tech",
+        "url": "https://jobs.apple.com/en-us/details/200699352-0836/software-engineer-streaming-media-ecosystem-tech?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699346-0836",
+        "key": "200699346-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Kernel Driver Engineer - Graphics, Games, & ML",
+        "url": "https://jobs.apple.com/en-us/details/200699346-0836/kernel-driver-engineer-graphics-games-ml?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10601499",
+        "key": "10601499",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer, AI Foundations, Amazon Leo Networking Software",
+        "url": "https://www.amazon.jobs/en/jobs/10601499/software-development-engineer-ai-foundations-amazon-leo-networking-software",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1182422647651082",
+        "key": "1182422647651082",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Burlingame, CA / Facebook Reality Labs",
+        "title": "Product Cost Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1182422647651082",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070320",
+        "key": "1970393557131135",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-11",
+        "team": "Software Engineering",
+        "title": "Principal Data Architect",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131135",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
