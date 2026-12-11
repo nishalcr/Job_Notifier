@@ -919,6 +919,16 @@
       "at": "Dec 10 10:01 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 10:12 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3757,6 +3767,56 @@
         "years": ""
       },
       "slug": "meta"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699218-0836",
+        "key": "200699218-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Data Platform",
+        "url": "https://jobs.apple.com/en-us/details/200699218-0836/senior-software-engineer-apple-data-platform?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699215-3337",
+        "key": "200699215-3337",
+        "location": "Seattle",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Data Platform",
+        "url": "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210806952",
+        "key": "210806952",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-11",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-11",
+        "title": "Full-Stack Java React Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806952",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-10"
