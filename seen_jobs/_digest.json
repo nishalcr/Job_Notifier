@@ -569,6 +569,26 @@
       "at": "Dec 11 03:41 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 04:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 04:01 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 04:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 04:01 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2249,6 +2269,39 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200691280-3577",
+        "key": "200691280-3577",
+        "location": "San Francisco",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Software Engineer - Storage Substrate",
+        "url": "https://jobs.apple.com/en-us/details/200691280-3577/software-engineer-storage-substrate?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2023090",
+        "key": "JR2023090",
+        "location": "5 Locations",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Applied Research Scientist \u2013 Computational Geometry and Meshing",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Applied-Research-Scientist---Computational-Geometry-and-Meshing_JR2023090",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-11"
