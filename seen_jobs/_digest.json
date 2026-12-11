@@ -1014,6 +1014,31 @@
       "at": "Dec 10 11:12 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:21 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:22 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:22 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:22 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4015,6 +4040,38 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032659",
+        "key": "2032659",
+        "location": "6 Locations",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI Security Engineer (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/New-York-New-York-US/AI-Security-Engineer--Remote-_2032659",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032770",
+        "key": "2032770",
+        "location": "Holmdel, New Jersey, US",
+        "posted": "2026-12-11",
+        "salary": "$151K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Laser Test Engineer - Acacia (Onsite)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Holmdel-New-Jersey-US/Laser-Test-Engineer---Acacia--Onsite-_2032770",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-10"
