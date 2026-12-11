@@ -364,6 +364,21 @@
       "at": "Dec 11 01:11 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 01:32 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:32 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 01:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1446,6 +1461,70 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627232",
+        "key": "10627232",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Software Development Engineer II, Recipient Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10627232/software-development-engineer-ii-recipient-experience",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5292849007",
+        "key": "5292849007",
+        "location": "Bellevue, Washington, USA; +1 more",
+        "posted": "2026-12-11",
+        "salary": "$152K\u2013$190K",
+        "source_posted": "2026-12-11",
+        "title": "Staff Software Engineer - Infrastructure & Cloud Platform",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292849007",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025591",
+        "key": "JR-025591",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Software Engineer (Configuration Management)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-Staff-Software-Engineer--Configuration-Management-_JR-025591",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025589",
+        "key": "JR-025589",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-11",
+        "salary": "$156K\u2013$253K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer (CM & Infra)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Software-Engineer--CM---Infra-_JR-025589",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-11"
