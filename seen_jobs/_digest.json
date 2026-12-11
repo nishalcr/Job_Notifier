@@ -773,6 +773,38 @@
         "years": "6+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10620096",
+        "key": "10620096",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Senior Software Engineer \u2013 Distributed PostgreSQL Engine, Aurora DSQL, Aurora Distributed SQL Query Processing",
+        "url": "https://www.amazon.jobs/en/jobs/10620096/senior-software-engineer-distributed-postgresql-engine-aurora-dsql-aurora-distributed-sql-query-processing",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210804146",
+        "key": "210804146",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804146",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-11"
