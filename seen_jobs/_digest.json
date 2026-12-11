@@ -299,6 +299,11 @@
       "at": "Dec 11 11:51 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 12:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1020,6 +1025,38 @@
         "years": "8+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1128510",
+        "key": "R1128510",
+        "location": "TX - Irving",
+        "posted": "2026-12-11",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Senior AI/ML Software Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Irving/Senior-AI-ML-Software-Engineer_R1128510",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007057",
+        "key": "R1007057",
+        "location": "Richmond, VA",
+        "posted": "2026-12-11",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1007057",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-11"
