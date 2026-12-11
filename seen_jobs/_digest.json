@@ -1009,6 +1009,11 @@
       "at": "Dec 10 11:01 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 11:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3993,6 +3998,23 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070404",
+        "key": "1970393557131457",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-11",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-11",
+        "team": "Security Research",
+        "title": "Principal Architect - Threat Intelligence",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131457",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-10"
