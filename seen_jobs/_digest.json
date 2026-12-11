@@ -474,6 +474,21 @@
       "at": "Dec 11 02:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 03:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 03:02 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 03:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1877,6 +1892,71 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627329",
+        "key": "10627329",
+        "location": "New York, New York",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Applied Scientist- Simulation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10627329/applied-scientist-simulation-fauna",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627324",
+        "key": "10627324",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "Applied Scientist II",
+        "url": "https://www.amazon.jobs/en/jobs/10627324/applied-scientist-ii",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10607191",
+        "key": "10607191",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "December 11, 2026",
+        "title": "SDE-II, AWS OpenSearch, OpenSearch Security",
+        "url": "https://www.amazon.jobs/en/jobs/10607191/sde-ii-aws-opensearch-opensearch-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200068912",
+        "key": "1970393557098220",
+        "location": "Reston, Virginia; +2 more",
+        "posted": "2026-12-11",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-11",
+        "team": "Cloud Network Engineering",
+        "title": "Cloud Network Engineer - CTJ - Top Secret",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557098220",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
