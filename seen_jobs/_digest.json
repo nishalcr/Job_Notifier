@@ -279,6 +279,26 @@
       "at": "Dec 11 11:41 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 11:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 11:51 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 11:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 11:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -920,6 +940,86 @@
         "years": "7+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290041",
+        "key": "JR0290041",
+        "location": "Virtual US",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr. Principal Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-US/Sr-Principal-Engineer_JR0290041-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "111280",
+        "key": "111280",
+        "location": "San Jose, California",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Principal Software Engineer - GPU Performance Optimization and Reliability",
+        "url": "https://careers.amd.com/careers-home/jobs/111280",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007197",
+        "key": "R1007197",
+        "location": "Riverwoods, IL",
+        "posted": "2026-12-11",
+        "salary": "$150K\u2013$171K",
+        "source_posted": "Posted Today",
+        "title": "Salesforce Engineer 4, Partner Experience Technology (Global Payment Network)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Salesforce-Engineer-4--Partner-Experience-Technology--Global-Payment-Network-_R1007197-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007420",
+        "key": "R1007420",
+        "location": "2 Locations",
+        "posted": "2026-12-11",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Bank Tech)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-Stack-Engineer-4--Bank-Tech-_R1007420-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017603",
+        "key": "26017603",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "title": "Site Reliability Engineer III",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017603",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-11"
