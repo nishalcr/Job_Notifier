@@ -1129,6 +1129,26 @@
       "at": "Dec 11 12:31 AM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 12:41 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 12:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4250,6 +4270,42 @@
         "years": "12+ yrs"
       },
       "slug": "doordash"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "76105198384095942",
+        "key": "76105198384095942",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Dynamic Query Execution",
+        "title": "Software Engineer, BigQuery Dynamic Query Execution",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/76105198384095942",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As a Business Intelligence (BI) Developer, you will be instrumental in driving data-driven decision-making across our organization. You will design, develop, and implement robust BI solutions that provide actionable insights to leadership. This involves architecting data marts, c",
+        "job_id": "139208369725416134",
+        "key": "139208369725416134",
+        "location": "San Francisco, CA, USA; +3 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud",
+        "title": "Business Intelligence Developer II, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139208369725416134",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-10"
