@@ -119,6 +119,21 @@
       "at": "Dec 11 09:22 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:32 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:32 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -299,6 +314,56 @@
         "years": ""
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200698665-0157",
+        "key": "200698665-0157",
+        "location": "Austin",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "DevOps Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200698665-0157/devops-engineer?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699300-0157",
+        "key": "200699300-0157",
+        "location": "Austin",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Software and Services",
+        "title": "Software Engineer Security Server Applications, Enterprise Technology Services",
+        "url": "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007499",
+        "key": "R1007499",
+        "location": "5 Locations",
+        "posted": "2026-12-11",
+        "salary": "$230K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--MLX--Agentic-AI--Gen-AI-platform-Services-_R1007499-1",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-11"
