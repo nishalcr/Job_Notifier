@@ -1054,6 +1054,11 @@
       "at": "Dec 10 11:32 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 11:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4087,6 +4092,24 @@
         "years": "8+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "140457689812476614",
+        "key": "140457689812476614",
+        "location": "Reston, VA, USA; +1 more",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Infrastructure Software Engineer (SRE/Platform)",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/140457689812476614",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-10"
