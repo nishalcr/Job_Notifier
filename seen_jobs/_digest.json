@@ -804,6 +804,26 @@
       "at": "Dec 10 08:02 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 10 08:11 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 08:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 08:11 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 08:11 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3559,6 +3579,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031576",
+        "key": "JR2031576",
+        "location": "4 Locations",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer Data Ingestion - AV and Software Infrastucture",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Senior-Software-Engineer-Data-Ingestion---AV-and-Software-Infrastucture_JR2031576",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-10"
