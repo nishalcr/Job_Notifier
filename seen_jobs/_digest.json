@@ -184,6 +184,11 @@
       "at": "Dec 11 10:31 AM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 10:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -561,6 +566,40 @@
         "years": "10+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert",
+        "job_id": "79799901050806982",
+        "key": "79799901050806982",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-11",
+        "salary": "",
+        "source_posted": "",
+        "team": "Product",
+        "title": "Staff Data Scientist, Product",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/79799901050806982",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371273",
+        "key": "JR371273",
+        "location": "5 Locations",
+        "posted": "2026-12-11",
+        "salary": "$117K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Site Reliability Engineer - Gov Cloud",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Virginia---Herndon/Site-Reliability-Engineer---Gov-Cloud_JR371273",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-11"
