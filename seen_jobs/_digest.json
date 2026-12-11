@@ -644,6 +644,11 @@
       "at": "Dec 10 05:31 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 10 05:42 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3091,6 +3096,54 @@
         "years": "3+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104450694832",
+        "key": "104450694832",
+        "location": "Mountain View, California",
+        "posted": "2026-12-11",
+        "salary": "$171K\u2013$232K",
+        "source_posted": "",
+        "title": "Senior Machine Learning Engineer (Fintech Risk AI/ML)",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-machine-learning-engineer-fintech-risk-ai-ml/27595/104450694832",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104450687840",
+        "key": "104450687840",
+        "location": "Mountain View, California",
+        "posted": "2026-12-11",
+        "salary": "$180K\u2013$244K",
+        "source_posted": "",
+        "title": "Senior AI Scientist, Lending AI",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-ai-scientist-lending-ai/27595/104450687840",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104450684128",
+        "key": "104450684128",
+        "location": "Mountain View, California",
+        "posted": "2026-12-11",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Senior Staff Software Engineer, Full Stack (Frontend Focus) | Fintech Invoicing & Payments",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-software-engineer-full-stack-frontend-focus-fintech-invoicing-and-payments/27595/104450684128",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-10"
