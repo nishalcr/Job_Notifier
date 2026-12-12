@@ -1004,6 +1004,26 @@
       "at": "Dec 11 09:32 PM",
       "company": "JPMorgan Chase",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:41 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 09:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 09:41 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3548,6 +3568,23 @@
         "years": "3\u20135 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699228-0836",
+        "key": "200699228-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "2026-12-12",
+        "team": "Software and Services",
+        "title": "AIML Search Architect - Services Special Projects",
+        "url": "https://jobs.apple.com/en-us/details/200699228-0836/aiml-search-architect-services-special-projects?team=SFTWR",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-11"
