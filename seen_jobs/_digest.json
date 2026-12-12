@@ -629,6 +629,36 @@
       "at": "Dec 11 04:51 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 05:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 05:01 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 05:01 PM",
+      "company": "JPMorgan Chase",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 403"
+    },
+    {
+      "at": "Dec 11 05:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 05:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 05:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2782,6 +2812,54 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031058",
+        "key": "2031058",
+        "location": "3 Locations",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr. Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Plano-Texas-US/Sr-Software-Engineer_2031058-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032778",
+        "key": "2032778",
+        "location": "San Jose, California, US",
+        "posted": "2026-12-12",
+        "salary": "$166K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Leader",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Software-Engineering-Technical-Leader_2032778",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025673",
+        "key": "JR-025673",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-12",
+        "salary": "$156K\u2013$253K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer (API)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Software-Engineer--API-_JR-025673",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-11"
