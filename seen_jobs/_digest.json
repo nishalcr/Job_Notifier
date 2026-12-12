@@ -3964,6 +3964,38 @@
         "years": "15+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353243",
+        "key": "353243",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-12",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-07",
+        "title": "Principal Network Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353243",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352760",
+        "key": "352760",
+        "location": "United States",
+        "posted": "2026-12-12",
+        "salary": "$100K\u2013$210K",
+        "source_posted": "2026-12-04",
+        "title": "Principal Application Software Engineer (IC4) \u2014 Clinical AI Product, Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352760",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-11"
