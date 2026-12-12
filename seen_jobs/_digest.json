@@ -3996,6 +3996,22 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627458",
+        "key": "10627458",
+        "location": "Cupertino, California",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "December 12, 2026",
+        "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+        "url": "https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-11"
