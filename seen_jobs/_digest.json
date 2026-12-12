@@ -1249,6 +1249,11 @@
       "at": "Dec 12 12:22 AM",
       "company": "Oracle",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 503"
+    },
+    {
+      "at": "Dec 12 12:31 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
