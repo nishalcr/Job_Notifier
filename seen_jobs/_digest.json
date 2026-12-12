@@ -1259,6 +1259,11 @@
       "at": "Dec 12 12:44 AM",
       "company": "Oracle",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 12 02:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4010,6 +4015,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627487",
+        "key": "10627487",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "December 12, 2026",
+        "title": "Senior Robot Deployment Engineer, Deployment Service & Support",
+        "url": "https://www.amazon.jobs/en/jobs/10627487/senior-robot-deployment-engineer-deployment-service-support",
+        "work_type": "Onsite",
+        "years": ""
       },
       "slug": "amazon"
     }
