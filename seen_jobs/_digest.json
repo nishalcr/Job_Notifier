@@ -659,6 +659,11 @@
       "at": "Dec 11 05:02 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 05:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2860,6 +2865,22 @@
         "years": "10+ yrs"
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627427",
+        "key": "10627427",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "December 12, 2026",
+        "title": "Applied Scientist, Amazon Agentic WorkSpaces",
+        "url": "https://www.amazon.jobs/en/jobs/10627427/applied-scientist-amazon-agentic-workspaces",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-11"
