@@ -789,6 +789,26 @@
       "at": "Dec 11 06:32 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 06:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 06:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 06:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 06:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3076,6 +3096,38 @@
         "years": "5+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627452",
+        "key": "10627452",
+        "location": "San Diego, California",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "December 12, 2026",
+        "title": "Senior Applied Scientist, Sandstone",
+        "url": "https://www.amazon.jobs/en/jobs/10627452/senior-applied-scientist-sandstone",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR368683",
+        "key": "JR368683",
+        "location": "Georgia - Remote",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Data Scientist Architect (Security Risk Assurance)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Georgia---Remote/Data-Scientist-Architect--Security-Risk-Assurance-_JR368683",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-11"
