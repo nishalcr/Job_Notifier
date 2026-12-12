@@ -734,6 +734,11 @@
       "at": "Dec 11 06:01 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 11 06:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2951,6 +2956,59 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Role Production Engineering advances the reliability, efficiency, and resilience of Uber\u2019s technology platforms. We build and evolve the systems that keep Uber available at global scale, supporting millions of users and the services they rely on every day. We\u2019re looking",
+        "job_id": "306128",
+        "key": "306128",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "2026-12-12",
+        "team": "Engineer",
+        "title": "Sr Staff Engineer - Production Engineering",
+        "url": "https://jobs.uber.com/en/jobs/306128/",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "Staff Software Engineer, Mobility Applied AI About the Role We're hiring engineers to supercharge how Uber's Mobility teams work with AI internally and externally. Some of our agents do engineering and operations work, and others plan and book Uber services for a customer. You'll",
+        "job_id": "305984",
+        "key": "305984",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "2026-12-11",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Engineer",
+        "url": "https://jobs.uber.com/en/jobs/305984/",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070816",
+        "key": "1970393557133849",
+        "location": "Multiple Locations",
+        "posted": "2026-12-12",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-12",
+        "team": "Data Science",
+        "title": "Principal Data Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557133849",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-11"
