@@ -874,6 +874,11 @@
       "at": "Dec 11 07:42 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 11 07:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3370,6 +3375,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353365",
+        "key": "353365",
+        "location": "Santa Clara, CA, United States; +5 more",
+        "posted": "2026-12-12",
+        "salary": "",
+        "source_posted": "2026-12-12",
+        "title": "Lead Principal Network Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353365",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351669",
+        "key": "351669",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-12",
+        "salary": "$126K\u2013$264K",
+        "source_posted": "2026-11-26",
+        "title": "Senior Principal Data Scientist",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351669",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351670",
+        "key": "351670",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-12",
+        "salary": "$126K\u2013$264K",
+        "source_posted": "2026-11-26",
+        "title": "Senior Principal Data Scientist",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351670",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-11"
