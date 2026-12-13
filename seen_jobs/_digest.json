@@ -524,6 +524,26 @@
       "at": "Dec 13 03:51 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 13 04:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 13 04:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 13 04:01 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 13 04:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -559,6 +579,22 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1125559",
+        "key": "R1125559",
+        "location": "IRL - Galway",
+        "posted": "2026-12-13",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Software-Development-Engineer_R1125559",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-13"
