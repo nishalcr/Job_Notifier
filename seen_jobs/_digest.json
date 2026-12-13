@@ -399,6 +399,16 @@
       "at": "Dec 13 01:51 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 13 02:01 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 13 02:02 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -418,6 +428,22 @@
         "years": ""
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816164",
+        "key": "210816164",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-13",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-13",
+        "title": "Software Engineer III - AIML",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816164",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-13"
