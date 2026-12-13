@@ -1524,6 +1524,11 @@
       "at": "Dec 13 03:32 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 13 03:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1574,6 +1579,22 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627520",
+        "key": "10627520",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-13",
+        "salary": "",
+        "source_posted": "December 13, 2026",
+        "title": "Data Scientist, Central Data Engineering and Analytics, NA Stores",
+        "url": "https://www.amazon.jobs/en/jobs/10627520/data-scientist-central-data-engineering-and-analytics-na-stores",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-12"
