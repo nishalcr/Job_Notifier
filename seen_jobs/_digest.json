@@ -269,6 +269,21 @@
       "at": "Dec 14 11:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:42 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:42 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1151,6 +1166,86 @@
         "years": ""
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75221",
+        "key": "75221",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-14",
+        "salary": "$99K\u2013$166K",
+        "source_posted": "2026-12-14",
+        "title": "Senior Engineer, Occupational Safety",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75221",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007598",
+        "key": "R1007598",
+        "location": "Chicago, IL",
+        "posted": "2026-12-14",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 - Managing Individual Contributor - Enterprise Technologies (Java, Jenkins, Kubernetes)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Full-Stack-Engineer-4---Managing-Individual-Contributor---Enterprise-Technologies--Java--Jenkins--Kubernetes-_R1007598-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007529",
+        "key": "R1007529",
+        "location": "2 Locations",
+        "posted": "2026-12-14",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 5",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1007529-2",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342721",
+        "key": "342721",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$97K\u2013$306K",
+        "source_posted": "2026-12-14",
+        "title": "Lead Principal Platform Software Engineer, AI Acceleration, Developer Tools",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342721",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353873",
+        "key": "353873",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353873",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
