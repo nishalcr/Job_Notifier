@@ -1614,6 +1614,21 @@
       "at": "Dec 14 06:31 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1962,6 +1977,22 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Red Hat",
+      "job": {
+        "job_id": "R-061086",
+        "key": "R-061086",
+        "location": "Boston",
+        "posted": "2026-12-14",
+        "salary": "$114K\u2013$177K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Boston/Software-Engineer_R-061086",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "redhat"
     }
   ],
   "last_sent": "2026-12-13"
