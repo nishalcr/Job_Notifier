@@ -134,6 +134,21 @@
       "at": "Dec 14 10:02 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -555,6 +570,24 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1149590921138924",
+        "key": "1149590921138924",
+        "location": "Montgomery, AL",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / New Albany, OH / Data Center",
+        "title": "Connectivity Engineer - Edge & Network Services (ENS)",
+        "url": "https://www.metacareers.com/profile/job_details/1149590921138924",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-14"
