@@ -309,6 +309,16 @@
       "at": "Dec 14 12:11 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 12:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 12:22 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1449,6 +1459,70 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290073",
+        "key": "JR0290073",
+        "location": "3 Locations",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Principal Engineer, Device Design",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Principal-Engineer--Device-Design_JR0290073",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8338841",
+        "key": "8338841",
+        "location": "Seattle; +2 more",
+        "posted": "2026-12-14",
+        "salary": "$225K\u2013$337K",
+        "source_posted": "2026-12-14",
+        "title": "Integration Engineer, Metronome (Resident Technical Architect)",
+        "url": "https://stripe.com/jobs/search?gh_jid=8338841",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353897",
+        "key": "353897",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353897",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353899",
+        "key": "353899",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353899",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
