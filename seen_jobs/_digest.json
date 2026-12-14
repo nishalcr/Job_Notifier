@@ -1694,6 +1694,16 @@
       "at": "Dec 14 07:42 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:51 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2206,6 +2216,23 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070617",
+        "key": "1970393557132058",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-14",
+        "salary": "$102K\u2013$261K",
+        "source_posted": "2026-12-14",
+        "team": "Software Engineering",
+        "title": "Software Engineer II & Sr. Software Engineer - CTJ - Poly",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132058",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-13"
