@@ -9,6 +9,26 @@
       "at": "Dec 14 08:11 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:21 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 08:22 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 08:22 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 08:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -29,6 +49,39 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813248",
+        "key": "210813248",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-14",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-14",
+        "title": "Full Stack Software Engineer III - React/Typescript/Java",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070785",
+        "key": "1970393557132608",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "$120K\u2013$304K",
+        "source_posted": "2026-12-14",
+        "team": "Applied Sciences",
+        "title": "Senior Applied Scientist - CoreAI Foundry Observability",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132608",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-14"
