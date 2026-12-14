@@ -554,6 +554,11 @@
       "at": "Dec 14 03:41 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2959,6 +2964,55 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816426",
+        "key": "210816426",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-14",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-14",
+        "title": "Lead Software Engineer - Full Stack Java or Python, AWS, AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816426",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007445",
+        "key": "R1007445",
+        "location": "2 Locations",
+        "posted": "2026-12-14",
+        "salary": "$269K\u2013$335K",
+        "source_posted": "Posted Today",
+        "title": "Staff Full-Stack Engineer",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Staff-Full-Stack-Engineer_R1007445-1",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44024",
+        "key": "790319953001",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Principal Software Engineer (L7) -  Member Experience Core Systems",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319953001",
+        "work_type": "Onsite",
+        "years": "12+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-14"
