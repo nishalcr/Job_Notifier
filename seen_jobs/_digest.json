@@ -559,6 +559,16 @@
       "at": "Dec 14 04:01 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 04:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 04:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3013,6 +3023,38 @@
         "years": "12+ yrs"
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75386",
+        "key": "75386",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-14",
+        "salary": "$150K\u2013$284K",
+        "source_posted": "2026-12-14",
+        "title": "Staff Software Test Automation Engineer \u2013 Mapping",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75386",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018027",
+        "key": "26018027",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Senior Software Engineer I - Java - GNST",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018027",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-14"
