@@ -284,6 +284,16 @@
       "at": "Dec 14 11:42 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1244,6 +1254,168 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353873",
         "work_type": "",
         "years": "1+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1825938675214521",
+        "key": "1825938675214521",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Software Engineer, iOS - Standalone Apps",
+        "url": "https://www.metacareers.com/profile/job_details/1825938675214521",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210810905",
+        "key": "210810905",
+        "location": "Columbus, OH, United States; +2 more",
+        "posted": "2026-12-14",
+        "salary": "$147K\u2013$190K",
+        "source_posted": "2026-12-14",
+        "title": "Lead Infrastructure Engineer - Network Perimeter Risk Remediation",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810905",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "296275",
+        "key": "296275",
+        "location": "El Paso, TX, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Senior Quality Assurance Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/296275",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303262",
+        "key": "303262",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Analyst, Data Science",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303262",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303258",
+        "key": "303258",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Senior Analyst, Data Science",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303258",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303260",
+        "key": "303260",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Analyst, Data Science",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303260",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303264",
+        "key": "303264",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Advisor, Data Science",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303264",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75038",
+        "key": "75038",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-14",
+        "salary": "$115K\u2013$193K",
+        "source_posted": "2026-12-14",
+        "title": "Data Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75038",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "335372",
+        "key": "335372",
+        "location": "United States",
+        "posted": "2026-12-14",
+        "salary": "$60K\u2013$132K",
+        "source_posted": "2026-12-14",
+        "title": "Integrated Technologies Architect - Network Assurance (Oracle Health)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/335372",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353882",
+        "key": "353882",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353882",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "oracle"
     }
