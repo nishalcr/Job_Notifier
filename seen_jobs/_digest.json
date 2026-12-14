@@ -1674,6 +1674,26 @@
       "at": "Dec 14 07:32 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 07:42 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:42 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:42 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2148,6 +2168,40 @@
         "source_posted": "Posted Today",
         "title": "Full-stack Engineer 4",
         "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005230-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As an organization, Google maintains a portfolio of research projects driven by fundamental research, new product innovation, product contribution and infrastructure goals, while providing individuals and teams the freedom to emphasize specific types of work. As a Research Scient",
+        "job_id": "76958385047511750",
+        "key": "76958385047511750",
+        "location": "United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Research",
+        "title": "Research Scientist, Google Research",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/76958385047511750",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1006998",
+        "key": "R1006998",
+        "location": "3 Locations",
+        "posted": "2026-12-14",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006998-1",
         "work_type": "Hybrid",
         "years": "4+ yrs"
       },
