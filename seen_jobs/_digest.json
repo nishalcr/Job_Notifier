@@ -3094,6 +3094,38 @@
         "years": "7+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627439",
+        "key": "10627439",
+        "location": "San Francisco, California",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Security Incident Response Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10627439/security-incident-response-engineer",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353887",
+        "key": "353887",
+        "location": "United States",
+        "posted": "2026-12-14",
+        "salary": "$166K\u2013$355K",
+        "source_posted": "2026-12-14",
+        "title": "Lead Principal Applied Scientist (Remote)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353887",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
