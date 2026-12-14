@@ -109,6 +109,11 @@
       "at": "Dec 14 09:31 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -450,6 +455,22 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628283",
+        "key": "10628283",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Sr. Front End Engineer, Amazon Leo e-commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10628283/sr-front-end-engineer-amazon-leo-e-commerce",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-14"
