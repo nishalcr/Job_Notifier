@@ -64,6 +64,16 @@
       "at": "Dec 14 08:51 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:01 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:02 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -227,6 +237,70 @@
         "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4--Java--Python--Nodejs--AWS-_R1007254-1",
         "work_type": "Hybrid",
         "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628227",
+        "key": "10628227",
+        "location": "Atlanta, Georgia",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Jr. Software Development Engineer - Atlanta, GA, Jr. Developer Program",
+        "url": "https://www.amazon.jobs/en/jobs/10628227/jr-software-development-engineer-atlanta-ga-jr-developer-program",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628219",
+        "key": "10628219",
+        "location": "New York, New York",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer II, AWS GuardDuty",
+        "url": "https://www.amazon.jobs/en/jobs/10628219/software-development-engineer-ii-aws-guardduty",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812005",
+        "key": "210812005",
+        "location": "Wilmington, DE, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$88K\u2013$132K",
+        "source_posted": "2026-12-14",
+        "title": "Regulatory Governance Business Analyst Assoc II",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812005",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007546",
+        "key": "R1007546",
+        "location": "New York, NY",
+        "posted": "2026-12-14",
+        "salary": "$148K\u2013$169K",
+        "source_posted": "Posted Today",
+        "title": "Senior Associate, Data Scientist - Applied AI",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Senior-Associate--Data-Scientist---Applied-AI_R1007546-2",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
       },
       "slug": "capitalone"
     }
