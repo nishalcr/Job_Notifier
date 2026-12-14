@@ -324,6 +324,11 @@
       "at": "Dec 14 12:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 12:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1593,6 +1598,70 @@
         "years": "3+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628697",
+        "key": "10628697",
+        "location": "Cupertino, California",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, AWS Neuron, Annapurna Labs",
+        "url": "https://www.amazon.jobs/en/jobs/10628697/software-development-engineer-aws-neuron-annapurna-labs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627529",
+        "key": "10627529",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, Ads AI Core Infra",
+        "url": "https://www.amazon.jobs/en/jobs/10627529/software-development-engineer-ads-ai-core-infra",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628705",
+        "key": "10628705",
+        "location": "Austin, Texas",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer II, Last Mile - UTX",
+        "url": "https://www.amazon.jobs/en/jobs/10628705/software-development-engineer-ii-last-mile-utx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814082",
+        "key": "210814082",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-14",
+        "salary": "$124K\u2013$170K",
+        "source_posted": "2026-12-14",
+        "title": "Applied Artificial Intelligence and Machine Learning Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814082",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-14"
