@@ -519,6 +519,16 @@
       "at": "Dec 14 02:41 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 02:51 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 02:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2512,6 +2522,100 @@
         "years": "2+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628846",
+        "key": "10628846",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, EGSE",
+        "url": "https://www.amazon.jobs/en/jobs/10628846/software-development-engineer-egse",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628847",
+        "key": "10628847",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, EGSE",
+        "url": "https://www.amazon.jobs/en/jobs/10628847/software-development-engineer-egse",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628851",
+        "key": "10628851",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Wireless Embedded Software Developer, KMM, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10628851/wireless-embedded-software-developer-kmm-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628850",
+        "key": "10628850",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Senior Embedded Software Developer, KMM Infra, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10628850/senior-embedded-software-developer-kmm-infra-amazon-leo",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070354",
+        "key": "1970393557131257",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-14",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-14",
+        "team": "Software Engineering",
+        "title": "Senior Accelerator SW Tools Development Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131257",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8410762002",
+        "key": "8410762002",
+        "location": "United States",
+        "posted": "2026-12-14",
+        "source_posted": "2026-12-14",
+        "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-14"
