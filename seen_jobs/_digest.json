@@ -1,5 +1,35 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 14 08:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "84857276581454534",
+        "key": "84857276581454534",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Geo / Computer Vision",
+        "title": "Software Engineer, Geo, Computer Vision",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/84857276581454534",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    }
+  ],
   "last_sent": "2026-12-14"
 }
