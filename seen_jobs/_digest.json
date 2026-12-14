@@ -94,6 +94,21 @@
       "at": "Dec 14 09:21 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:31 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:31 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -419,6 +434,22 @@
         "years": ""
       },
       "slug": "samsung"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290066",
+        "key": "JR0290066",
+        "location": "3 Locations",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Firmware Development Undergraduate Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-14"
