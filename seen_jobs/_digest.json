@@ -349,6 +349,26 @@
       "at": "Dec 14 01:05 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1813,6 +1833,102 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628145",
+        "key": "10628145",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, Central Tracking OTA",
+        "url": "https://www.amazon.jobs/en/jobs/10628145/software-development-engineer-central-tracking-ota",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628747",
+        "key": "10628747",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Applied Scientist II, Reinforcement Learning",
+        "url": "https://www.amazon.jobs/en/jobs/10628747/applied-scientist-ii-reinforcement-learning",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR370723",
+        "key": "JR370723",
+        "location": "4 Locations",
+        "posted": "2026-12-14",
+        "salary": "$117K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Platform Trust and Safety Analyst (MTS) - Platform Defense and Safety (CSIRT)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Platform-Trust-and-Safety-Analyst--MTS----Platform-Defense-and-Safety--CSIRT-_JR370723",
+        "work_type": "",
+        "years": "1\u20133 yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815353",
+        "key": "210815353",
+        "location": "Wilmington, DE, United States; +5 more",
+        "posted": "2026-12-14",
+        "salary": "$152K\u2013$260K",
+        "source_posted": "2026-12-14",
+        "title": "Sr Lead Cybersecurity Architect - CES Agentic AI Security",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815353",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "110549",
+        "key": "110549",
+        "location": "Austin, Texas",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "ROCm Compiler Optimization Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/110549",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007551",
+        "key": "R1007551",
+        "location": "Chicago, IL",
+        "posted": "2026-12-14",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Data-Engineer-4_R1007551-1",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-14"
