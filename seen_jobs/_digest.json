@@ -114,6 +114,16 @@
       "at": "Dec 14 09:41 AM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:51 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -467,6 +477,54 @@
         "source_posted": "December 14, 2026",
         "title": "Sr. Front End Engineer, Amazon Leo e-commerce",
         "url": "https://www.amazon.jobs/en/jobs/10628283/sr-front-end-engineer-amazon-leo-e-commerce",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628296",
+        "key": "10628296",
+        "location": "New York, New York",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Jr. Software Development Engineer - New York, NY, Jr. Developer Program",
+        "url": "https://www.amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617301",
+        "key": "10617301",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Salesforce Engineer II, PUMP BPA",
+        "url": "https://www.amazon.jobs/en/jobs/10617301/salesforce-engineer-ii-pump-bpa",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617299",
+        "key": "10617299",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Salesforce Engineer II, PUMP BPA",
+        "url": "https://www.amazon.jobs/en/jobs/10617299/salesforce-engineer-ii-pump-bpa",
         "work_type": "",
         "years": ""
       },
