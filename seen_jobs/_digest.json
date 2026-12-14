@@ -369,6 +369,16 @@
       "at": "Dec 14 01:11 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:22 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1929,6 +1939,39 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628748",
+        "key": "10628748",
+        "location": "New York, New York",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10628748/software-development-engineer-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071028",
+        "key": "1970393557136849",
+        "location": "Multiple Locations",
+        "posted": "2026-12-14",
+        "salary": "$106K\u2013$223K",
+        "source_posted": "2026-12-14",
+        "team": "Digital Solution Engineering",
+        "title": "Digital Security Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557136849",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-14"
