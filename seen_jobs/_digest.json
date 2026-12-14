@@ -529,6 +529,16 @@
       "at": "Dec 14 02:51 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 03:11 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 03:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2665,6 +2675,107 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699213-0157",
+        "key": "200699213-0157",
+        "location": "Austin",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test - Retail & Marcom Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200699213-0157/software-development-engineer-in-test-retail-marcom-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628867",
+        "key": "10628867",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Embedded Senior Software Engineer, Project Leo Customer Terminals",
+        "url": "https://www.amazon.jobs/en/jobs/10628867/embedded-senior-software-engineer-project-leo-customer-terminals",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As an organization, Google maintains a portfolio of research projects driven by fundamental research, new product innovation, product contribution and infrastructure goals, while providing individuals and teams the freedom to emphasize specific types of work. As a Research Scient",
+        "job_id": "108541306799563462",
+        "key": "108541306799563462",
+        "location": "Goleta, CA, USA; +1 more",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "QEC Physics Design / Quantum AI",
+        "title": "Senior Research Scientist, QEC Physics Design, Quantum AI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/108541306799563462",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "138021412563493574",
+        "key": "138021412563493574",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Transformation",
+        "title": "Senior Accelerators Systems Software Architect, AI Transformation",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/138021412563493574",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371481",
+        "key": "JR371481",
+        "location": "2 Locations",
+        "posted": "2026-12-14",
+        "salary": "$117K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering, (MTS) Identity Access Management (Mulesoft)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75293",
+        "key": "75293",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-14",
+        "salary": "$87K\u2013$166K",
+        "source_posted": "2026-12-14",
+        "title": "Joining Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75293",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-14"
