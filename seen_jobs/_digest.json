@@ -244,6 +244,31 @@
       "at": "Dec 14 11:12 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:32 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:32 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:32 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1010,6 +1035,122 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699588-0157",
+        "key": "200699588-0157",
+        "location": "Austin",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "CAD Software Engineer, Silicon Design Infrastructure",
+        "url": "https://jobs.apple.com/en-us/details/200699588-0157/cad-software-engineer-silicon-design-infrastructure?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699588-0836",
+        "key": "200699588-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "CAD Software Engineer, Silicon Design Infrastructure",
+        "url": "https://jobs.apple.com/en-us/details/200699588-0836/cad-software-engineer-silicon-design-infrastructure?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699586-0157",
+        "key": "200699586-0157",
+        "location": "Austin",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "CAD Software Engineer, Silicon Design Infrastructure",
+        "url": "https://jobs.apple.com/en-us/details/200699586-0157/cad-software-engineer-silicon-design-infrastructure?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699586-0836",
+        "key": "200699586-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "CAD Software Engineer, Silicon Design Infrastructure",
+        "url": "https://jobs.apple.com/en-us/details/200699586-0836/cad-software-engineer-silicon-design-infrastructure?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816847",
+        "key": "210816847",
+        "location": "Columbus, OH, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Consumer Bank Data Scientist Associate Sr - Digital Shopping Analytics",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816847",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5316748007",
+        "key": "5316748007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-14",
+        "salary": "$158K\u2013$225K",
+        "source_posted": "2026-12-14",
+        "title": "Sr. Staff Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316748007",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5316746007",
+        "key": "5316746007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-14",
+        "salary": "$158K\u2013$225K",
+        "source_posted": "2026-12-14",
+        "title": "Sr. Staff Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316746007",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-14"
