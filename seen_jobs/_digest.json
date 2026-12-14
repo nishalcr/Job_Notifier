@@ -174,6 +174,11 @@
       "at": "Dec 14 10:32 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -661,6 +666,91 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1118068",
+        "key": "R1118068",
+        "location": "Available in 3 locations",
+        "posted": "2026-12-14",
+        "salary": "$118K\u2013$261K",
+        "source_posted": "",
+        "team": "Enterprise Information Security",
+        "title": "Staff Security Engineer Core Application Security Engineering",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1118068/Staff-Security-Engineer-Core-Application-Security-Engineering",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148985",
+        "key": "148985",
+        "location": "Dallas, US",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Application Developer-RDBMS",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148985",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149039",
+        "key": "149039",
+        "location": "Dallas, US",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Application Architect-Red Hat Cloud",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149039",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74901",
+        "key": "74901",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-14",
+        "salary": "$68K\u2013$193K",
+        "source_posted": "2026-12-14",
+        "title": "Full Stack Data Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74901",
+        "work_type": "Hybrid",
+        "years": "5\u20137 yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "343187",
+        "key": "343187",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-14",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343187",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
