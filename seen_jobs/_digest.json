@@ -164,6 +164,16 @@
       "at": "Dec 14 10:22 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 10:31 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:32 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -617,6 +627,38 @@
         "url": "https://www.amazon.jobs/en/jobs/10628385/sr-software-dev-engineer-amazon-leo-customer-terminal-software",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628397",
+        "key": "10628397",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Senior Software Development Engineer, Route 53 Propagation",
+        "url": "https://www.amazon.jobs/en/jobs/10628397/senior-software-development-engineer-route-53-propagation",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628407",
+        "key": "10628407",
+        "location": "Austin, Texas",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "System Development Engineer, Amazon Health Services",
+        "url": "https://www.amazon.jobs/en/jobs/10628407/system-development-engineer-amazon-health-services",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "amazon"
     }
