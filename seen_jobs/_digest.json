@@ -619,6 +619,16 @@
       "at": "Dec 14 04:41 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3281,6 +3291,102 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353237",
         "work_type": "",
         "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303302",
+        "key": "303302",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Technical Staff; Networking Software Engineers",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303302",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303336",
+        "key": "303336",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Software Senior Principal Engineers, Network Security",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303336",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303339",
+        "key": "303339",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "Principal Software Engineers, Platform",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303339",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352052",
+        "key": "352052",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-01",
+        "title": "Lead Principal Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352052",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352197",
+        "key": "352197",
+        "location": "Port Washington, WI, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Power Delivery Engineer, Power Systems Integration",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352197",
+        "work_type": "Onsite",
+        "years": "12+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352196",
+        "key": "352196",
+        "location": "Port Washington, WI, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-01",
+        "title": "Principal Power Delivery Engineer, Project Execution",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352196",
+        "work_type": "Onsite",
+        "years": "12+ yrs"
       },
       "slug": "oracle"
     }
