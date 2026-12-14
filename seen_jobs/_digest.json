@@ -379,6 +379,21 @@
       "at": "Dec 14 01:22 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:32 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1972,6 +1987,86 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628776",
+        "key": "10628776",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Senior Software Dev Engineer, AWS CloudWatch, AWS Observability Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10628776/senior-software-dev-engineer-aws-cloudwatch-aws-observability-analytics",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628771",
+        "key": "10628771",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, CloudTrail",
+        "url": "https://www.amazon.jobs/en/jobs/10628771/software-development-engineer-cloudtrail",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75374",
+        "key": "75374",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-14",
+        "salary": "$139K\u2013$233K",
+        "source_posted": "2026-12-14",
+        "title": "Senior Software Developer in Test",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75374",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025507",
+        "key": "JR-025507",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Security Researcher, AI Red Teaming \u2014 Prisma AIRS",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Security-Researcher--AI-Red-Teaming---Prisma-AIRS_JR-025507",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353631",
+        "key": "353631",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-11",
+        "title": "Principal Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353631",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
