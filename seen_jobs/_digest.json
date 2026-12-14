@@ -474,6 +474,16 @@
       "at": "Dec 14 02:12 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 02:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 02:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2355,6 +2365,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628821",
+        "key": "10628821",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer II, Amazon Foundational Security Services",
+        "url": "https://www.amazon.jobs/en/jobs/10628821/software-development-engineer-ii-amazon-foundational-security-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371447",
+        "key": "JR371447",
+        "location": "4 Locations",
+        "posted": "2026-12-14",
+        "salary": "$117K\u2013$194K",
+        "source_posted": "Posted Today",
+        "title": "Enterprise Application Security Engineer (MTS)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Enterprise-Application-Security-Engineer--MTS-_JR371447",
+        "work_type": "",
+        "years": "2\u20134 yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74743",
+        "key": "74743",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-14",
+        "salary": "$115K\u2013$193K",
+        "source_posted": "2026-12-14",
+        "title": "Data Architect",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74743",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-14"
