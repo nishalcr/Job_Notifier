@@ -329,6 +329,21 @@
       "at": "Dec 14 12:41 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 12:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 12:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 12:51 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1660,6 +1675,104 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814082",
         "work_type": "Onsite",
         "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695839-0157",
+        "key": "200695839-0157",
+        "location": "Austin",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "Senior Security Engineer - Security Assurance Scaling",
+        "url": "https://jobs.apple.com/en-us/details/200695839-0157/senior-security-engineer-security-assurance-scaling?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695839-3337",
+        "key": "200695839-3337",
+        "location": "Seattle",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "Senior Security Engineer - Security Assurance Scaling",
+        "url": "https://jobs.apple.com/en-us/details/200695839-3337/senior-security-engineer-security-assurance-scaling?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628715",
+        "key": "10628715",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Sr. Applied Scientist, Last Mile Science",
+        "url": "https://www.amazon.jobs/en/jobs/10628715/sr-applied-scientist-last-mile-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625791",
+        "key": "10625791",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Senior Applied Scientist, Specialist Technology Team (STT), Specialist Data & Analytics (SDA)",
+        "url": "https://www.amazon.jobs/en/jobs/10625791/senior-applied-scientist-specialist-technology-team-stt-specialist-data-analytics-sda",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R120809",
+        "key": "R120809",
+        "location": "12100 Samsung Blvd, Austin, TX, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Customer Quality Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Senior-Customer-Quality-Engineer_R120809",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210806411",
+        "key": "210806411",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-14",
+        "title": "Senior Software Engineer - Java/Python",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806411",
+        "work_type": "Onsite",
+        "years": ""
       },
       "slug": "jpmc"
     }
