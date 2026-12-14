@@ -79,6 +79,21 @@
       "at": "Dec 14 09:11 AM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:21 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:21 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:21 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -372,6 +387,38 @@
         "years": "3\u20135 yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628250",
+        "key": "10628250",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Senior Software Development Engineer, Amazon Leo Commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10628250/senior-software-development-engineer-amazon-leo-commerce",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122857",
+        "key": "R122857",
+        "location": "12100 Samsung Blvd, Austin, TX, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Engineer, Cleans Engineering",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Senior-Engineer--Cleans-Engineering_R122857",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
     }
   ],
   "last_sent": "2026-12-14"
