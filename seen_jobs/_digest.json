@@ -1399,6 +1399,11 @@
       "at": "Dec 14 03:01 AM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 03:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1620,6 +1625,24 @@
         "team": "Embedded Systems (SONIC)",
         "title": "Staff Software Engineer, Embedded Systems (SONIC)",
         "url": "https://www.google.com/about/careers/applications/jobs/results/87659863001178822",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "111543729457636038",
+        "key": "111543729457636038",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure",
+        "title": "Staff Software Engineer, Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/111543729457636038",
         "work_type": "",
         "years": "8+ yrs"
       },
