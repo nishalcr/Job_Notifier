@@ -29,6 +29,16 @@
       "at": "Dec 14 08:22 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 08:31 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:32 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -82,6 +92,38 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813242",
+        "key": "210813242",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-14",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-14",
+        "title": "Software Engineer III (Java/React)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017810",
+        "key": "26017810",
+        "location": "New York, NY, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "AI Engineer III",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017810",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-14"
