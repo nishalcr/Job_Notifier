@@ -344,6 +344,11 @@
       "at": "Dec 14 12:51 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:05 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1775,6 +1780,39 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699585-2459",
+        "key": "200699585-2459",
+        "location": "New York City",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "Senior Cloud Traffic Engineer, Apple Pay",
+        "url": "https://jobs.apple.com/en-us/details/200699585-2459/senior-cloud-traffic-engineer-apple-pay?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353870",
+        "key": "353870",
+        "location": "United States",
+        "posted": "2026-12-14",
+        "salary": "$105K\u2013$264K",
+        "source_posted": "2026-12-14",
+        "title": "Lead Principal Application Software Engineer- Oracle Health",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353870",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
