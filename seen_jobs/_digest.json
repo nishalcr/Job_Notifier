@@ -574,6 +574,51 @@
       "at": "Dec 14 04:21 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 04:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3124,6 +3169,118 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353887",
         "work_type": "Remote",
         "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139288",
+        "key": "R0139288",
+        "location": "2 Locations",
+        "posted": "2026-12-14",
+        "salary": "$160K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer, iOS",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--iOS_R0139288",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139804",
+        "key": "R0139804",
+        "location": "2 Locations",
+        "posted": "2026-12-14",
+        "salary": "$130K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer (iOS)",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--iOS-_R0139804",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139805",
+        "key": "R0139805",
+        "location": "2 Locations",
+        "posted": "2026-12-14",
+        "salary": "$130K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer (iOS)",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--iOS-_R0139805",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290031",
+        "key": "JR0290031",
+        "location": "US, Arizona, Phoenix",
+        "posted": "2026-12-14",
+        "salary": "$161K\u2013$311K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Application Architect",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Senior-Software-Application-Architect_JR0290031",
+        "work_type": "Hybrid",
+        "years": "9+ yrs"
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353709",
+        "key": "353709",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353709",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353355",
+        "key": "353355",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$126K\u2013$264K",
+        "source_posted": "2026-12-08",
+        "title": "Lead Principal Network Developer - AI Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353355",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353237",
+        "key": "353237",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-14",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-07",
+        "title": "Lead Principal Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353237",
+        "work_type": "",
+        "years": "10+ yrs"
       },
       "slug": "oracle"
     }
