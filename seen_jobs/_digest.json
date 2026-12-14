@@ -1244,6 +1244,36 @@
       "at": "Dec 14 12:52 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 01:11 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:11 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:12 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 01:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1413,6 +1443,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/119824976160137926",
         "work_type": "",
         "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "139000458948551366",
+        "key": "139000458948551366",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Applied ML Modeling / Google Store/Google Fi",
+        "title": "Staff Software Engineer, Applied ML Modeling, Google Store/Google Fi",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139000458948551366",
+        "work_type": "",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
