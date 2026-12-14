@@ -2776,6 +2776,56 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699620-0836",
+        "key": "200699620-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "System Software Performance Engineer,  Home Platforms Software",
+        "url": "https://jobs.apple.com/en-us/details/200699620-0836/system-software-performance-engineer-home-platforms-software?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699591-0836",
+        "key": "200699591-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "File Systems Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699591-0836/file-systems-software-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627307",
+        "key": "10627307",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Dev Engineer II, Amazon DocumentDB",
+        "url": "https://www.amazon.jobs/en/jobs/10627307/software-dev-engineer-ii-amazon-documentdb",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-14"
