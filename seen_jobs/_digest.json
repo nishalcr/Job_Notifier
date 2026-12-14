@@ -1199,6 +1199,31 @@
       "at": "Dec 14 12:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 12:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 12:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 12:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 12:41 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 12:41 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1298,6 +1323,78 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "117669933369696966",
+        "key": "117669933369696966",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Core Caching",
+        "title": "Senior Staff Software Engineer, Core Caching",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/117669933369696966",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "89117815419609798",
+        "key": "89117815419609798",
+        "location": "San Jose, CA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI and Modular Infrastructure",
+        "title": "Staff Software Engineer, AI and Modular Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89117815419609798",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google Cloud's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distrib",
+        "job_id": "82406396443665094",
+        "key": "82406396443665094",
+        "location": "Sunnyvale, CA, USA; +1 more",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Software Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/82406396443665094",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "119824976160137926",
+        "key": "119824976160137926",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Core",
+        "title": "Software Engineer III, AI/ML, Core",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/119824976160137926",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-13"
