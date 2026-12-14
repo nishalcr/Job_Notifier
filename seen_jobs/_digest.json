@@ -319,6 +319,11 @@
       "at": "Dec 14 12:22 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 12:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1523,6 +1528,71 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699408-3956",
+        "key": "200699408-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "AR/VR Software Engineer - Capture, Vision Products Software",
+        "url": "https://jobs.apple.com/en-us/details/200699408-3956/ar-vr-software-engineer-capture-vision-products-software?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628690",
+        "key": "10628690",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Applied Scientist, Grocery In-Store Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10628690/applied-scientist-grocery-in-store-technology",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814993",
+        "key": "210814993",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-14",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-14",
+        "title": "Lead Software Engineer - Payments Technology, Backend Java",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814993",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75173",
+        "key": "75173",
+        "location": "Glendale, KY, United States",
+        "posted": "2026-12-14",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-14",
+        "title": "Client Platform & M365 Systems Engineer, Ford Energy",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75173",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-14"
