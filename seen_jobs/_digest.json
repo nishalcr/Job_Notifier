@@ -2910,6 +2910,55 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699405-0836",
+        "key": "200699405-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "team": "Software and Services",
+        "title": "Machine Learning Research Engineer, Text Generation",
+        "url": "https://jobs.apple.com/en-us/details/200699405-0836/machine-learning-research-engineer-text-generation?team=SFTWR",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628909",
+        "key": "10628909",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer, Tax and Account Compliance Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10628909/software-development-engineer-tax-and-account-compliance-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75768",
+        "key": "75768",
+        "location": "United States",
+        "posted": "2026-12-14",
+        "salary": "$87K\u2013$166K",
+        "source_posted": "2026-12-14",
+        "title": "Site Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75768",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-14"
