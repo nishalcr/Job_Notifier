@@ -39,6 +39,26 @@
       "at": "Dec 14 08:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 08:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 08:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -124,6 +144,70 @@
         "years": "3+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210807550",
+        "key": "210807550",
+        "location": "NY, United States",
+        "posted": "2026-12-14",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-14",
+        "title": "Java Full Stack Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807550",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809596",
+        "key": "210809596",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-14",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-14",
+        "title": "Full Stack / AWS Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809596",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813232",
+        "key": "210813232",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-14",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-14",
+        "title": "Automation Test Software Engineer III - Accessibility / ADA Testing",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813232",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75253",
+        "key": "75253",
+        "location": "Louisville, KY, United States",
+        "posted": "2026-12-14",
+        "salary": "$72K\u2013$141K",
+        "source_posted": "2026-12-14",
+        "title": "Engineering Change Coordinator (KTP)",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75253",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-14"
