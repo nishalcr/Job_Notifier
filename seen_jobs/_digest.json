@@ -1634,6 +1634,31 @@
       "at": "Dec 14 06:51 AM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 07:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 07:11 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 07:11 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 07:11 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1998,6 +2023,56 @@
         "years": ""
       },
       "slug": "redhat"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "89695127743668934",
+        "key": "89695127743668934",
+        "location": "Cambridge, MA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Core",
+        "title": "Software Engineer III, Infrastructure, Core",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89695127743668934",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811313",
+        "key": "210811313",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-14",
+        "salary": "$145K\u2013$170K",
+        "source_posted": "2026-12-14",
+        "title": "Data Scientist [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811313",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813283",
+        "key": "210813283",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-14",
+        "salary": "$153K\u2013$165K",
+        "source_posted": "2026-12-14",
+        "title": "Quant Analytics [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813283",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-13"
