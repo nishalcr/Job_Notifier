@@ -1524,6 +1524,11 @@
       "at": "Dec 14 05:02 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 05:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1836,6 +1841,42 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "125527868095505094",
+        "key": "125527868095505094",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Workspace",
+        "title": "Senior Software Engineer, Infrastructure, Google Workspace",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/125527868095505094",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "79901159199777478",
+        "key": "79901159199777478",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "",
+        "team": "Core Maps Platform / Map Tiling",
+        "title": "Staff Software Engineer, Core Maps Platform, Map Tiling",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/79901159199777478",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-13"
