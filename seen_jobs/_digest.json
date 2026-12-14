@@ -199,6 +199,26 @@
       "at": "Dec 14 10:52 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:01 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:01 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:02 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:02 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -804,6 +824,38 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10618314",
+        "key": "10618314",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 1, 2026",
+        "title": "Security Engineer II, Devices & Services Security",
+        "url": "https://www.amazon.jobs/en/jobs/10618314/security-engineer-ii-devices-services-security",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "110448",
+        "key": "110448",
+        "location": "Boxborough, Massachusetts",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "2026-12-14",
+        "title": "DDR PHY AMS Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/110448",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-14"
