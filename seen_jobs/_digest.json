@@ -219,6 +219,31 @@
       "at": "Dec 14 11:02 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:12 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:12 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:12 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -856,6 +881,103 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628469",
+        "key": "10628469",
+        "location": "Austin, Texas",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer II, CLS Infrastructure and Product Security",
+        "url": "https://www.amazon.jobs/en/jobs/10628469/software-development-engineer-ii-cls-infrastructure-and-product-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628471",
+        "key": "10628471",
+        "location": "Austin, Texas",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Software Development Engineer II, CLS Infrastructure and Product Security",
+        "url": "https://www.amazon.jobs/en/jobs/10628471/software-development-engineer-ii-cls-infrastructure-and-product-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122860",
+        "key": "R122860",
+        "location": "12100 Samsung Blvd, Austin, TX, USA",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Engineer, Site Reliability Engineering",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Site-Reliability-Engineering_R122860",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122869",
+        "key": "R122869",
+        "location": "12100 Samsung Blvd, Austin, TX, USA",
+        "posted": "2026-12-14",
+        "salary": "$102K\u2013$122K",
+        "source_posted": "Posted Today",
+        "title": "Engineer, Capacity Planning",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Capacity-Planning_R122869",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139798",
+        "key": "R0139798",
+        "location": "Scottsdale, Arizona, United States of America",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer- Backend Java",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Senior-Software-Engineer--Backend-Java_R0139798",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070273",
+        "key": "1970393557130935",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-14",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-14",
+        "team": "Security Operations Engineering",
+        "title": "Security Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130935",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-14"
