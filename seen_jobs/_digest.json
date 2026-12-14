@@ -434,6 +434,21 @@
       "at": "Dec 14 01:51 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 02:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 02:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 02:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2251,6 +2266,38 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10625956",
+        "key": "10625956",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-14",
+        "salary": "",
+        "source_posted": "December 14, 2026",
+        "title": "Systems Development Engineer, Amazon Leo Government",
+        "url": "https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007646",
+        "key": "R1007646",
+        "location": "5 Locations",
+        "posted": "2026-12-14",
+        "salary": "$101K\u2013$138K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Business Analyst - Global Payment Network",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Sr-Business-Analyst---Global-Payment-Network_R1007646-1",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-14"
