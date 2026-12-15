@@ -810,6 +810,54 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629606",
+        "key": "10629606",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Jr. Software Development Engineer - Arlington/Herndon, VA, Jr. Developer Program",
+        "url": "https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1128559",
+        "key": "R1128559",
+        "location": "CT - Work from home",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Architect - Payer Insights",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Work-from-home/Principal-Software-Architect---Payer-Insights_R1128559",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007708",
+        "key": "R1007708",
+        "location": "2 Locations",
+        "posted": "2026-12-15",
+        "salary": "$119K\u2013$150K",
+        "source_posted": "Posted Today",
+        "title": "Principal Data Analyst - US Card",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Data-Analyst---US-Card_R1007708-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-15"
