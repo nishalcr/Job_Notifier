@@ -484,6 +484,16 @@
       "at": "Dec 15 02:31 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 02:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2487,6 +2497,72 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "142721562779230918",
+        "key": "142721562779230918",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Cloud Data Management",
+        "title": "Software Engineer III, Infrastructure, Google Cloud Data Management",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/142721562779230918",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75823",
+        "key": "75823",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-15",
+        "salary": "$109K\u2013$190K",
+        "source_posted": "2026-12-15",
+        "title": "SRE Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75823",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025629",
+        "key": "JR-025629",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-15",
+        "salary": "$172K\u2013$278K",
+        "source_posted": "Posted Today",
+        "title": "Principal AI Security Researcher (Cloud Delivered Security Services)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-AI-Security-Researcher--Cloud-Delivered-Security-Services-_JR-025629",
+        "work_type": "",
+        "years": "6\u20138 yrs"
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025787",
+        "key": "JR-025787",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-15",
+        "salary": "$202K\u2013$327K",
+        "source_posted": "Posted Today",
+        "title": "Sr Principal Security Researcher (Cloud Delivered Security Services)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Sr-Principal-Security-Researcher--Cloud-Delivered-Security-Services-_JR-025787",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-15"
