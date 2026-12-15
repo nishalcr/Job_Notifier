@@ -74,6 +74,21 @@
       "at": "Dec 15 08:52 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 09:02 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 09:02 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 09:02 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -384,6 +399,38 @@
         "years": ""
       },
       "slug": "redhat"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629426",
+        "key": "10629426",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Applied Scientist, Center for Quantum Computing (CQC)",
+        "url": "https://www.amazon.jobs/en/jobs/10629426/applied-scientist-center-for-quantum-computing-cqc",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025438",
+        "key": "JR-025438",
+        "location": "Remote - USA - TX",
+        "posted": "2026-12-15",
+        "salary": "$142K\u2013$230K",
+        "source_posted": "Posted Today",
+        "title": "Staff Customer Success Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Remote---USA---TX/Staff-Customer-Success-Engineer_JR-025438",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-15"
