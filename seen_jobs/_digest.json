@@ -1204,6 +1204,21 @@
       "at": "Dec 15 12:22 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 12:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 12:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4602,6 +4617,38 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8486997",
+        "key": "8486997",
+        "location": "Remote - United States",
+        "posted": "2026-12-15",
+        "salary": "$186K\u2013$260K",
+        "source_posted": "2026-12-15",
+        "title": "Machine Learning Platform Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997",
+        "work_type": "Remote",
+        "years": "3\u20134 yrs"
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8486996",
+        "key": "8486996",
+        "location": "Remote - United States",
+        "posted": "2026-12-15",
+        "salary": "$217K\u2013$303K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Machine Learning Platform Engineer",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8486996",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-14"
