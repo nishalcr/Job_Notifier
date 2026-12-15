@@ -839,6 +839,11 @@
       "at": "Dec 14 07:41 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4035,6 +4040,22 @@
         "years": "4\u20135 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R249695",
+        "key": "R249695",
+        "location": "McLean, VA",
+        "posted": "2026-12-15",
+        "salary": "$111K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Senior Business Analyst - Card Loss Forecasting and Allowance",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Analyst---Card-Loss-Forecasting-and-Allowance_R249695-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-14"
