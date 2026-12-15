@@ -859,6 +859,16 @@
       "at": "Dec 14 08:01 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 08:12 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4071,6 +4081,24 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Uber is looking for a Senior Staff Scientist to solve complex marketplace challenges and are building the future of Uber's mobility platforms. A central pillar of Uber\u2019s mobility products, serving as the \"brain\" of the operation. We drive every decision th",
+        "job_id": "302677",
+        "key": "302677",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Science",
+        "title": "Sr Staff Scientist, Tech - Mobility Marketplace",
+        "url": "https://jobs.uber.com/en/jobs/302677/",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-14"
