@@ -329,6 +329,16 @@
       "at": "Dec 15 12:01 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 12:11 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1601,6 +1611,121 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699875-3543",
+        "key": "200699875-3543",
+        "location": "San Diego",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test",
+        "url": "https://jobs.apple.com/en-us/details/200699875-3543/software-development-engineer-in-test?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699081-0836",
+        "key": "200699081-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Software Data Engineer, Sensing & Connectivity",
+        "url": "https://jobs.apple.com/en-us/details/200699081-0836/software-data-engineer-sensing-connectivity?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303331",
+        "key": "303331",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Principal Engineer, Service Delivery",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303331",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007592",
+        "key": "R1007592",
+        "location": "3 Locations",
+        "posted": "2026-12-15",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1007592-2",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "a7e02b19-d103-4ebe-9346-4f7be0b89949",
+        "key": "a7e02b19-d103-4ebe-9346-4f7be0b89949",
+        "location": "US-CA-Menlo Park; +1 more",
+        "posted": "2026-12-15",
+        "salary": "$236K\u2013$339K",
+        "source_posted": "2026-12-15",
+        "team": "Enterprise Technology",
+        "title": "Principal Software Engineer, Enterprise Applications",
+        "url": "https://jobs.ashbyhq.com/snowflake/a7e02b19-d103-4ebe-9346-4f7be0b89949",
+        "work_type": "Hybrid",
+        "years": "15+ yrs"
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Pinterest",
+      "job": {
+        "job_id": "8268923",
+        "key": "8268923",
+        "location": "San Francisco, CA, US; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Staff Machine Learning Engineer, Content Understanding",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "pinterest"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353239",
+        "key": "353239",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353239",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
