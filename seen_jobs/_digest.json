@@ -764,6 +764,21 @@
       "at": "Dec 14 06:41 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 06:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 06:52 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3908,6 +3923,22 @@
         "source_posted": "December 15, 2026",
         "title": "Software Development Engineer III, Data Nexus",
         "url": "https://www.amazon.jobs/en/jobs/10629031/software-development-engineer-iii-data-nexus",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629039",
+        "key": "10629039",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Sr. Software Development Engineer (Amazon Neptune Graph Database)",
+        "url": "https://www.amazon.jobs/en/jobs/10629039/sr-software-development-engineer-amazon-neptune-graph-database",
         "work_type": "",
         "years": "5+ yrs"
       },
