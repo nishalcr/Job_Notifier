@@ -579,6 +579,31 @@
       "at": "Dec 15 04:11 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:21 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:21 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:21 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:21 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3108,6 +3133,39 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557135315",
         "work_type": "Onsite",
         "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "101210",
+        "key": "101210",
+        "location": "San Jose, California",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Staff Information Security Engineer - GRC",
+        "url": "https://careers.amd.com/careers-home/jobs/101210",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200069691",
+        "key": "1970393557114208",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-15",
+        "team": "Security Research",
+        "title": "Senior Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114208",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
       },
       "slug": "microsoft"
     }
