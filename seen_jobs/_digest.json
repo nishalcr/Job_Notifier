@@ -464,6 +464,16 @@
       "at": "Dec 15 02:12 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:21 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2419,6 +2429,38 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630286",
+        "key": "10630286",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, Amazon Security",
+        "url": "https://www.amazon.jobs/en/jobs/10630286/software-development-engineer-ii-amazon-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1118308",
+        "key": "R1118308",
+        "location": "4 Locations",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NY---Work-from-hom/Principal-Software-Development-Engineer_R1118308",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-15"
