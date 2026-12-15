@@ -254,6 +254,21 @@
       "at": "Dec 15 11:01 AM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 11:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 11:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 11:12 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1217,6 +1232,72 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1781398486203764",
+        "key": "1781398486203764",
+        "location": "Toronto, Canada",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / AI Infrastructure / Engineering",
+        "title": "Software Engineer, Systems ML - Frameworks / Compilers / DL-Kernels | Ing\u00e9nieur logiciel sp\u00e9cialis\u00e9 en apprentissage automatique des syst\u00e8mes \u2013 cadres/compilateurs/noyaux d'apprentissage profond",
+        "url": "https://www.metacareers.com/profile/job_details/1781398486203764",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301693",
+        "key": "301693",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Senior Advisor, Engineering Project Management",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301693",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "302965",
+        "key": "302965",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Advisor, Engineering Project Management",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302965",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303007",
+        "key": "303007",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Senior Advisor, Engineering Project Management",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303007",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-15"
