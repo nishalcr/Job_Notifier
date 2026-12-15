@@ -234,6 +234,21 @@
       "at": "Dec 15 10:42 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 10:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 10:52 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 10:52 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1116,6 +1131,55 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629807",
+        "key": "10629807",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Sr. Software Development Engineer, Kiro",
+        "url": "https://www.amazon.jobs/en/jobs/10629807/sr-software-development-engineer-kiro",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44028",
+        "key": "790319953532",
+        "location": "Los Angeles,California,United States of America",
+        "posted": "2026-12-15",
+        "salary": "$310K\u2013$625K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "Machine Learning Software Engineer, L4 - GenAI Engineering, AI Strategy and Innovation",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319953532",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "338844",
+        "key": "338844",
+        "location": "United States; +2 more",
+        "posted": "2026-12-15",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Software Development Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338844",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
