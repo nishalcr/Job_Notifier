@@ -119,6 +119,21 @@
       "at": "Dec 15 09:22 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 09:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 09:31 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 09:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -569,6 +584,22 @@
         "source_posted": "December 15, 2026",
         "title": "Research Scientist II",
         "url": "https://www.amazon.jobs/en/jobs/10628789/research-scientist-ii",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628839",
+        "key": "10628839",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Sr. Applied Scientist, Pricing,  Pricing Science",
+        "url": "https://www.amazon.jobs/en/jobs/10628839/sr-applied-scientist-pricing-pricing-science",
         "work_type": "",
         "years": "4+ yrs"
       },
