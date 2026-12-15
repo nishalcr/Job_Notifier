@@ -1014,6 +1014,16 @@
       "at": "Dec 14 09:52 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 10:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4294,6 +4304,40 @@
         "years": "1+ yrs"
       },
       "slug": "intel"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629109",
+        "key": "10629109",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer, Kiro",
+        "url": "https://www.amazon.jobs/en/jobs/10629109/software-development-engineer-kiro",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1694966582322720",
+        "key": "1694966582322720",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics / Analytics / Data Engineering",
+        "title": "Data Engineer, Analytics (Technical Leadership)",
+        "url": "https://www.metacareers.com/profile/job_details/1694966582322720",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-14"
