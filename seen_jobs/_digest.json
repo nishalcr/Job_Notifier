@@ -934,6 +934,11 @@
       "at": "Dec 14 09:02 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4198,6 +4203,22 @@
         "years": "7+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0289994",
+        "key": "JR0289994",
+        "location": "2 Locations",
+        "posted": "2026-12-15",
+        "salary": "$105K\u2013$175K",
+        "source_posted": "Posted Today",
+        "title": "CDS and Network Security Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/CDS-and-Network-Security-Engineer_JR0289994",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-14"
