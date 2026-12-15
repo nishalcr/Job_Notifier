@@ -1754,6 +1754,21 @@
       "at": "Dec 15 07:02 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:11 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:11 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5524,6 +5539,126 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google is proud to boast a network that provides service to millions of Internet users around the world. The Network Engineering team is responsible for operating that network reliably and at scale. As a member of the team, you have a direct impact on design and feature enhanceme",
+        "job_id": "77203301262598854",
+        "key": "77203301262598854",
+        "location": "Austin, TX, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Enterprise Network",
+        "title": "Network Security Engineer, Google Enterprise Network",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77203301262598854",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Storage Analytics\u2019 mission is to measure, optimize, and shape the cost, reliability, and performance of Google\u2019s current and future storage stack and the compute/AI fleets it powers. Partnering with Dev teams and leadership across 0-4 year horizons, we answer foundational questio",
+        "job_id": "126857246372963014",
+        "key": "126857246372963014",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Storage Analytics -",
+        "title": "Senior Research Data Scientist, Storage Analytics -",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/126857246372963014",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "At Google we work hard to earn our users\u2019 trust every day. Trust and Safety is Google\u2019s team of abuse fighting and user trust experts working to make the internet a safer place. A team of Analysts, Policy Specialists, Technical Experts, and Program Managers, we work to reduce ris",
+        "job_id": "78170871495041734",
+        "key": "78170871495041734",
+        "location": "Washington D.C., DC, USA; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Trust and Safety",
+        "title": "Staff Research Data Scientist, Trust and Safety",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/78170871495041734",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert",
+        "job_id": "89632180702978758",
+        "key": "89632180702978758",
+        "location": "Sunnyvale, CA, USA; +5 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Gmail / Chat",
+        "title": "Staff Product Data Scientist, Gmail, Chat, Calendar",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89632180702978758",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813941",
+        "key": "210813941",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-15",
+        "salary": "$165K\u2013$165K",
+        "source_posted": "2026-12-15",
+        "title": "Quant Analytics [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813941",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814581",
+        "key": "210814581",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814581",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814587",
+        "key": "210814587",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814587",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-14"
