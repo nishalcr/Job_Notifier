@@ -349,6 +349,11 @@
       "at": "Dec 15 12:21 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1768,6 +1773,38 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630159",
+        "key": "10630159",
+        "location": "Minneapolis, Minnesota",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Senior System Development Engineer, STRADA",
+        "url": "https://www.amazon.jobs/en/jobs/10630159/senior-system-development-engineer-strada",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007060",
+        "key": "R1007060",
+        "location": "San Francisco,  CA",
+        "posted": "2026-12-15",
+        "salary": "$215K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Engineer 4 (Java, Python, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-Stack-Engineer-4--Java--Python--AWS-_R1007060-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-15"
