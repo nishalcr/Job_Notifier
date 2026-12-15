@@ -4808,6 +4808,38 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353900",
+        "key": "353900",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-12-14",
+        "title": "Principal Quality Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353900",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353678",
+        "key": "353678",
+        "location": "United States",
+        "posted": "2026-12-15",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-12-11",
+        "title": "Lead Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353678",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
