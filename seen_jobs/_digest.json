@@ -1609,6 +1609,11 @@
       "at": "Dec 15 04:51 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 05:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5278,6 +5283,56 @@
         "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301895",
         "work_type": "Onsite",
         "years": "12+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "We are a passionate, interdisciplinary team of test and metrology engineers pushing the boundaries of optical measurement, high-speed data acquisition, and real-time processing. Building test platforms require close collaboration across optical design, electrical engineering, hig",
+        "job_id": "106909906421850822",
+        "key": "106909906421850822",
+        "location": "Fremont, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Display Test / Raxium",
+        "title": "Staff Software Engineer, Display Test, Raxium",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/106909906421850822",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812417",
+        "key": "210812417",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Lead Site Reliability Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812417",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303259",
+        "key": "303259",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Principal Engineer, Solutions Architecture",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303259",
+        "work_type": "",
+        "years": "8+ yrs"
       },
       "slug": "dell"
     }
