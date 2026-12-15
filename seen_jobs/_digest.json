@@ -1329,6 +1329,21 @@
       "at": "Dec 15 01:21 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 01:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 01:41 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 01:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
