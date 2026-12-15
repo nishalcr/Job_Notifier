@@ -1589,6 +1589,26 @@
       "at": "Dec 15 04:31 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:51 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5244,6 +5264,22 @@
         "years": "10+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301895",
+        "key": "301895",
+        "location": "TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Senior Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301895",
+        "work_type": "Onsite",
+        "years": "12+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-14"
