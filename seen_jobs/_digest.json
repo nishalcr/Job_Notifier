@@ -719,6 +719,11 @@
       "at": "Dec 14 05:51 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 06:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3706,6 +3711,55 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628282",
+        "key": "10628282",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer, ACE RTX",
+        "url": "https://www.amazon.jobs/en/jobs/10628282/software-development-engineer-ace-rtx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629022",
+        "key": "10629022",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, Amazon Security Data Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10629022/software-development-engineer-ii-amazon-security-data-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070959",
+        "key": "1970393557136407",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-15",
+        "team": "Software Engineering",
+        "title": "\u200b\u200bSoftware Engineer II\u200b",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557136407",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-14"
