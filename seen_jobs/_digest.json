@@ -59,6 +59,21 @@
       "at": "Dec 15 08:48 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 08:52 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 08:52 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 08:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -337,6 +352,38 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3171880",
+        "key": "3171880",
+        "location": "Spring, Texas, United States",
+        "posted": "2026-12-15",
+        "salary": "$105K\u2013$162K",
+        "source_posted": "Posted Today",
+        "title": "Data Scientist",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States/Data-Scientist_3171880-1",
+        "work_type": "",
+        "years": "4\u20137 yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "Red Hat",
+      "job": {
+        "job_id": "R-060989",
+        "key": "R-060989",
+        "location": "Boston",
+        "posted": "2026-12-15",
+        "salary": "$211K\u2013$358K",
+        "source_posted": "Posted Today",
+        "title": "Senior Principal Machine Learning Engineer, Project Lightwell",
+        "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Boston/Senior-Principal-Machine-Learning-Engineer--Project-Lightwell_R-060989",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "redhat"
     }
   ],
   "last_sent": "2026-12-15"
