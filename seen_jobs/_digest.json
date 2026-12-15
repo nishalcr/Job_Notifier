@@ -424,6 +424,16 @@
       "at": "Dec 15 01:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 01:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 01:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2203,6 +2213,102 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352953",
+        "key": "352953",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$70K\u2013$166K",
+        "source_posted": "2026-12-05",
+        "title": "Core Infrastructure Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352976",
+        "key": "352976",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$70K\u2013$166K",
+        "source_posted": "2026-12-05",
+        "title": "Core Infrastructure Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352974",
+        "key": "352974",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$70K\u2013$166K",
+        "source_posted": "2026-12-05",
+        "title": "Core Infrastructure Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352988",
+        "key": "352988",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352988",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353010",
+        "key": "353010",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-05",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353010",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353044",
+        "key": "353044",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-05",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353044",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
