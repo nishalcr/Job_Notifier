@@ -1169,6 +1169,16 @@
       "at": "Dec 15 12:02 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:11 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 12:11 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4547,6 +4557,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/88378187691500230",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "117189790385742534",
+        "key": "117189790385742534",
+        "location": "Mountain View, CA, USA; +3 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack / Google Search",
+        "title": "Senior Software Engineer, Full Stack, Google Search",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/117189790385742534",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
