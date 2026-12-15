@@ -909,6 +909,31 @@
       "at": "Dec 14 08:51 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:01 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:02 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 09:02 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 09:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4155,6 +4180,24 @@
         "years": "5+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1356378436583144",
+        "key": "1356378436583144",
+        "location": "Redmond, WA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Burlingame, CA / Artificial Intelligence",
+        "title": "Computer Vision Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1356378436583144",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-14"
