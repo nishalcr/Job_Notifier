@@ -714,6 +714,11 @@
       "at": "Dec 14 05:32 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 05:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3636,6 +3641,71 @@
         "years": "7+ yrs"
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200696401-1927",
+        "key": "200696401-1927",
+        "location": "East Northport",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "ISE, System Experience - Senior Software Engineer, macOS System Experience",
+        "url": "https://jobs.apple.com/en-us/details/200696401-1927/ise-system-experience-senior-software-engineer-macos-system-experience?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0285009",
+        "key": "JR0285009",
+        "location": "2 Locations",
+        "posted": "2026-12-15",
+        "salary": "$111K\u2013$182K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Software-Engineer_JR0285009",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "111935",
+        "key": "111935",
+        "location": "Austin, Texas",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "ROCM Software Architecture and Hardware/Software Codesign Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/111935",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "111905",
+        "key": "111905",
+        "location": "Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "ROCM Software Architecture and Hardware/Software Codesign Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/111905",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-14"
