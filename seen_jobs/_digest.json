@@ -134,6 +134,21 @@
       "at": "Dec 15 09:32 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 09:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 09:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 09:41 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -604,6 +619,86 @@
         "years": "4+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629572",
+        "key": "10629572",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Senior Applied Scientist, Center for Quantum Computing (CQC)",
+        "url": "https://www.amazon.jobs/en/jobs/10629572/senior-applied-scientist-center-for-quantum-computing-cqc",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629570",
+        "key": "10629570",
+        "location": "Pasadena, California",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Senior Fabrication R&D Scientist, Center for Quantum Computing",
+        "url": "https://www.amazon.jobs/en/jobs/10629570/senior-fabrication-r-d-scientist-center-for-quantum-computing",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5327396007",
+        "key": "5327396007",
+        "location": "Denver, Colorado, USA",
+        "posted": "2026-12-15",
+        "salary": "$116K\u2013$165K",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Site Reliability Engineer-Federal, Security Clearance",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327396007",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5327400007",
+        "key": "5327400007",
+        "location": "Denver, Colorado, USA",
+        "posted": "2026-12-15",
+        "salary": "$144K\u2013$205K",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327400007",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354026",
+        "key": "354026",
+        "location": "United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Principal Forward Deployed Engineer, AI Data Platform",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354026",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
