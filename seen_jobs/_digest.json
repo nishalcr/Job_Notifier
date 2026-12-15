@@ -34,8 +34,168 @@
       "at": "Dec 15 08:21 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 08:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 08:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 08:32 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122917",
+        "key": "R122917",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Process Innovation Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Process-Innovation-Engineer_R122917",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R122988",
+        "key": "R122988",
+        "location": "284 Mawsons Way Newberry, SC, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Product Engineering Group Lead",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/284-Mawsons-Way-Newberry-SC-USA/Product-Engineering-Group-Lead_R122988",
+        "work_type": "Onsite",
+        "years": "15+ yrs"
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031441",
+        "key": "2031441",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Yesterday",
+        "title": "QAE Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/QAE-Engineer_2031441",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031439",
+        "key": "2031439",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-15",
+        "salary": "$149K\u2013$282K",
+        "source_posted": "Posted Yesterday",
+        "title": "Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2031439",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031128",
+        "key": "2031128",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-15",
+        "salary": "$166K\u2013$308K",
+        "source_posted": "Posted Yesterday",
+        "title": "Software Engineering Technical Leader",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader_2031128",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031129",
+        "key": "2031129",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-15",
+        "salary": "$166K\u2013$308K",
+        "source_posted": "Posted Yesterday",
+        "title": "Tech Lead- Backend SDE",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/Tech-Lead--Backend-SDE_2031129",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031547",
+        "key": "2031547",
+        "location": "2 Locations",
+        "posted": "2026-12-15",
+        "salary": "$104K\u2013$191K",
+        "source_posted": "Posted Yesterday",
+        "title": "Technical Systems Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Technical-Systems-Engineer_2031547-2",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017809",
+        "key": "26017809",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-15",
+        "salary": "$123K\u2013$215K",
+        "source_posted": "2026-12-15",
+        "title": "Senior AI Engineer",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017809",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354065",
+        "key": "354065",
+        "location": "Santa Clara, CA, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354065",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    }
+  ],
   "last_sent": "2026-12-15"
 }
