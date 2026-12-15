@@ -399,6 +399,11 @@
       "at": "Dec 15 01:11 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 01:22 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2097,6 +2102,71 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699891-3337",
+        "key": "200699891-3337",
+        "location": "Seattle",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Software Engineer, cloudOS Services",
+        "url": "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R121707",
+        "key": "R121707",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-12-15",
+        "salary": "$76K\u2013$120K",
+        "source_posted": "Posted Today",
+        "title": "Photo Spinner Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Spinner-Engineer_R121707",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816070",
+        "key": "210816070",
+        "location": "Chicago, IL, United States; +1 more",
+        "posted": "2026-12-15",
+        "salary": "$114K\u2013$155K",
+        "source_posted": "2026-12-15",
+        "title": "Software Engineer III -Java with Agentic AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816070",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75223",
+        "key": "75223",
+        "location": "Kansas City, MO, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "KCAP MP&L Engineering Change Coordinator",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75223",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-15"
