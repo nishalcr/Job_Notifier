@@ -274,6 +274,16 @@
       "at": "Dec 15 11:21 AM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 11:31 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 11:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1321,6 +1331,70 @@
         "years": "12+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10627171",
+        "key": "10627171",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Business Intelligence Engineer, Global Service Compliance",
+        "url": "https://www.amazon.jobs/en/jobs/10627171/business-intelligence-engineer-global-service-compliance",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630065",
+        "key": "10630065",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, Data Nexus",
+        "url": "https://www.amazon.jobs/en/jobs/10630065/software-development-engineer-ii-data-nexus",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8486463",
+        "key": "8486463",
+        "location": "Remote - United States",
+        "posted": "2026-12-15",
+        "salary": "$217K\u2013$304K",
+        "source_posted": "2026-12-15",
+        "title": "Staff Engineer, Ads Recommendations and Forecasting",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8486463",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5327644007",
+        "key": "5327644007",
+        "location": "Denver, Colorado, USA",
+        "posted": "2026-12-15",
+        "salary": "$122K\u2013$175K",
+        "source_posted": "2026-12-15",
+        "title": "Staff Site Reliability Engineer-Federal, Security Clearance",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327644007",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-15"
