@@ -1059,6 +1059,31 @@
       "at": "Dec 14 10:31 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 10:51 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 10:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 10:52 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4401,6 +4426,22 @@
         "source_posted": "December 15, 2026",
         "title": "System Development Engineer, Infrastructure Reliability Engineering",
         "url": "https://www.amazon.jobs/en/jobs/10629146/system-development-engineer-infrastructure-reliability-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10587687",
+        "key": "10587687",
+        "location": "Palo Alto, California",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer, Ads - Publisher Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10587687/software-development-engineer-ads-publisher-technology",
         "work_type": "",
         "years": "3+ yrs"
       },
