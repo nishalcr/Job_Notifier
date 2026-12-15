@@ -49,6 +49,16 @@
       "at": "Dec 15 08:32 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 08:48 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 08:48 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -191,6 +201,138 @@
         "source_posted": "2026-12-15",
         "title": "Software Developer 3",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354065",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1119866",
+        "key": "R1119866",
+        "location": "5 Locations",
+        "posted": "2026-12-15",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer - AI Healthcare Platform",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Principal-Software-Engineer---AI-Healthcare-Platform_R1119866",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "107787329585717958",
+        "key": "107787329585717958",
+        "location": "San Francisco, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Product Security",
+        "title": "Staff Security Engineer, AI Product Security",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/107787329585717958",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "138406529396024006",
+        "key": "138406529396024006",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud Storage",
+        "title": "Senior Staff Research Scientist, Google Cloud Storage",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/138406529396024006",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811154",
+        "key": "210811154",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Lead Software Engineer - Backend + AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811154",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007666",
+        "key": "R1007666",
+        "location": "3 Locations",
+        "posted": "2026-12-15",
+        "salary": "$101K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Senior Business Analyst - Card Loss Forecast and Allowance",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Analyst---Card-Loss-Forecast-and-Allowance_R1007666-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007510",
+        "key": "R1007510",
+        "location": "4 Locations",
+        "posted": "2026-12-15",
+        "salary": "$179K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4--Python-Scala-AWS-Pyspark-Snowflake-Databricks-Claude-_R1007510-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007032",
+        "key": "R1007032",
+        "location": "3 Locations",
+        "posted": "2026-12-15",
+        "salary": "$215K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (EDT)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4--EDT-_R1007032-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "341631",
+        "key": "341631",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/341631",
         "work_type": "",
         "years": "4+ yrs"
       },
