@@ -1514,6 +1514,16 @@
       "at": "Dec 15 03:31 AM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 03:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 03:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5113,6 +5123,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/102110538166608582",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "108832952258831046",
+        "key": "108832952258831046",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI",
+        "title": "Senior Software Engineer, AI/ML GenAI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/108832952258831046",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
