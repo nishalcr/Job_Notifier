@@ -214,6 +214,26 @@
       "at": "Dec 15 10:31 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 10:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 10:41 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 10:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 10:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1028,6 +1048,74 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628984",
+        "key": "10628984",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "System Development Engineer II, HWEngS Ultraservers",
+        "url": "https://www.amazon.jobs/en/jobs/10628984/system-development-engineer-ii-hwengs-ultraservers",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "3752838624853950",
+        "key": "3752838624853950",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Backend Software Engineer (Technical Leadership), Applied AI",
+        "url": "https://www.metacareers.com/profile/job_details/3752838624853950",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149110",
+        "key": "149110",
+        "location": "Multiple Cities",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Application Architect-Quality Engineering",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149110",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149122",
+        "key": "149122",
+        "location": "PARAMUS, US",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Application Architect-Azure Cloud",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149122",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-15"
