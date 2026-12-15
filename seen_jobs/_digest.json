@@ -249,6 +249,11 @@
       "at": "Dec 15 10:52 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 11:01 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1178,6 +1183,38 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/338844",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210801495",
+        "key": "210801495",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-15",
+        "salary": "$124K\u2013$170K",
+        "source_posted": "2026-12-15",
+        "title": "Wholesale Payments Operations - Applied AI ML Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801495",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353772",
+        "key": "353772",
+        "location": "United States",
+        "posted": "2026-12-15",
+        "salary": "$104K\u2013$235K",
+        "source_posted": "2026-12-15",
+        "title": "Principal Platform Engineer | Health Data Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353772",
+        "work_type": "",
+        "years": "7+ yrs"
       },
       "slug": "oracle"
     }
