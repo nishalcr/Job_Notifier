@@ -1124,6 +1124,16 @@
       "at": "Dec 14 11:32 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 11:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 11:42 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4486,6 +4496,24 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Search Ads is the Data Science organization powering Search and Google Owned & Operated (O&O) Ads within SAGE (Search Ads and Google Experience). At the heart of Google's $200B+ ads business, we guide product innovation and executive strategy across classic Search, Shopping, Dema",
+        "job_id": "88378187691500230",
+        "key": "88378187691500230",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Search Ads Metrics",
+        "title": "Staff Research Data Scientist, Search Ads Metrics",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/88378187691500230",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-14"
