@@ -1549,6 +1549,21 @@
       "at": "Dec 15 04:01 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:12 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:12 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5166,6 +5181,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/108832952258831046",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you will focus on the quantitative measurement of privacy policies and technical control effectiveness at Google scale. You will partner with internal clients, external counsel and regulatory-facing functions, risk and compliance specialists, and product and enginee",
+        "job_id": "99825753004090054",
+        "key": "99825753004090054",
+        "location": "Boulder, CO, USA; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Privacy Measurement and Analytics",
+        "title": "Senior Privacy Engineer, Privacy Measurement and Analytics",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/99825753004090054",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google Search needs no introduction as the most important consumer product of the last 25 years. We are in the process of reinventing Google Search along all fronts to be the most important consumer product of the next 25 years, with AI the foremost of those fronts. This role wil",
+        "job_id": "135133270395232966",
+        "key": "135133270395232966",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Search Design System Data Scientist",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/135133270395232966",
+        "work_type": "",
+        "years": "10+ yrs"
       },
       "slug": "google"
     }
