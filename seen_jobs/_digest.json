@@ -439,6 +439,26 @@
       "at": "Dec 15 01:51 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:01 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 02:02 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:02 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 02:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2362,6 +2382,38 @@
         "years": "7+ yrs"
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630268",
+        "key": "10630268",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Senior Front End Engineer, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10630268/senior-front-end-engineer-amazon-leo",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75817",
+        "key": "75817",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-15",
+        "salary": "$129K\u2013$184K",
+        "source_posted": "2026-12-15",
+        "title": "Full Stack Data Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75817",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-15"
