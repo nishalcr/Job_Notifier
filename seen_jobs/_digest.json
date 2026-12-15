@@ -284,6 +284,16 @@
       "at": "Dec 15 11:32 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 11:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 11:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1395,6 +1405,135 @@
         "years": "5+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699605-3337",
+        "key": "200699605-3337",
+        "location": "Seattle",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Analytics Quality, Tools & Automation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699605-3337/analytics-quality-tools-automation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628628",
+        "key": "10628628",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, AWS CloudFormation",
+        "url": "https://www.amazon.jobs/en/jobs/10628628/software-development-engineer-ii-aws-cloudformation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623379",
+        "key": "10623379",
+        "location": "Boulder, Colorado",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Developer - Live Events, Live Events Engineering Team",
+        "url": "https://www.amazon.jobs/en/jobs/10623379/software-developer-live-events-live-events-engineering-team",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630067",
+        "key": "10630067",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, Datapath",
+        "url": "https://www.amazon.jobs/en/jobs/10630067/software-development-engineer-ii-datapath",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630068",
+        "key": "10630068",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, Datapath",
+        "url": "https://www.amazon.jobs/en/jobs/10630068/software-development-engineer-ii-datapath",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628861",
+        "key": "10628861",
+        "location": "New York, New York",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer, Account Management, Ads AI Core Infrastructure (ACI)",
+        "url": "https://www.amazon.jobs/en/jobs/10628861/software-development-engineer-account-management-ads-ai-core-infrastructure-aci",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104645836752",
+        "key": "104645836752",
+        "location": "Mountain View, California",
+        "posted": "2026-12-15",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Machine Learning Engineer - Fintech Risk AI/ML",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-machine-learning-engineer-fintech-risk-ai-ml/27595/104645836752",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104645833328",
+        "key": "104645833328",
+        "location": "Mountain View, California",
+        "posted": "2026-12-15",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Sr. Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer/27595/104645833328",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-15"
