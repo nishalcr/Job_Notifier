@@ -1699,6 +1699,21 @@
       "at": "Dec 15 06:22 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 06:31 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 06:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 06:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5453,6 +5468,22 @@
         "years": "8+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032011",
+        "key": "2032011",
+        "location": "51 Locations",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Yesterday",
+        "title": "Principal Software Engineer - Site Reliability Engineering",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Principal-Software-Engineer---Site-Reliability-Engineering_2032011",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-14"
