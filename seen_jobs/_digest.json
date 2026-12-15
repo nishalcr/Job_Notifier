@@ -724,6 +724,26 @@
       "at": "Dec 14 06:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:21 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:22 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 14 06:22 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3776,6 +3796,22 @@
         "years": ""
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139676",
+        "key": "R0139676",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Data-Scientist_R0139676",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-14"
