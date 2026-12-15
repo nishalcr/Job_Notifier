@@ -504,6 +504,16 @@
       "at": "Dec 15 02:51 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 03:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 03:12 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2623,6 +2633,78 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "142015676314198726",
+        "key": "142015676314198726",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "GPU System Software",
+        "title": "Senior Staff Software Engineer, GPU System Software",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/142015676314198726",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "143713322267484870",
+        "key": "143713322267484870",
+        "location": "Cambridge, MA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure",
+        "title": "Staff Software Engineer, Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/143713322267484870",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "There's no such thing as a \"safe system\" - only safer systems. Our Security team works to create and maintain the safest operating environment for Google's users and developers. As a Security Engineer, you help protect network boundaries, keep computer systems and network devices",
+        "job_id": "118046322828681926",
+        "key": "118046322828681926",
+        "location": "New York, NY, USA; +1 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Product Security Engineering / Cloud CISO",
+        "title": "Staff Security Engineer, Product Security Engineering, Cloud CISO",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/118046322828681926",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "136669850779951814",
+        "key": "136669850779951814",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Embedded Systems/Firmware",
+        "title": "Staff Software Engineer, Embedded Systems/Firmware",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/136669850779951814",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-15"
