@@ -1219,6 +1219,26 @@
       "at": "Dec 15 12:31 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 12:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 12:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4649,6 +4669,23 @@
         "years": "5+ yrs"
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699682-0836",
+        "key": "200699682-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Senior iOS Frameworks Engineer - Services Special Project",
+        "url": "https://jobs.apple.com/en-us/details/200699682-0836/senior-ios-frameworks-engineer-services-special-project?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-14"
