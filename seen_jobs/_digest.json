@@ -514,6 +514,26 @@
       "at": "Dec 15 03:12 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 03:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 03:22 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 03:22 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 03:22 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2705,6 +2725,39 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75824",
+        "key": "75824",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-15",
+        "salary": "$147K\u2013$175K",
+        "source_posted": "2026-12-15",
+        "title": "Dynamics 365 DevOps Lead Engineer/Anchor",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75824",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071099",
+        "key": "1970393557138232",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-15",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer - Security",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138232",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-15"
