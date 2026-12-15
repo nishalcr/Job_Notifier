@@ -164,6 +164,21 @@
       "at": "Dec 15 09:51 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 10:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 10:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 10:11 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -858,6 +873,110 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629667",
+        "key": "10629667",
+        "location": "Pasadena, California",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Applied Scientist, Device Team, AWS Center for Quantum Computing",
+        "url": "https://www.amazon.jobs/en/jobs/10629667/applied-scientist-device-team-aws-center-for-quantum-computing",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "108299702004261574",
+        "key": "108299702004261574",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Google Cloud",
+        "title": "Software Engineer III, AI/ML, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/108299702004261574",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As an organization, Google maintains a portfolio of research projects driven by fundamental research, new product innovation, product contribution and infrastructure goals, while providing individuals and teams the freedom to emphasize specific types of work. As a Research Scient",
+        "job_id": "108609764283294406",
+        "key": "108609764283294406",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Research",
+        "title": "Staff Research Scientist, Google Research",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/108609764283294406",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "143662194976793286",
+        "key": "143662194976793286",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Cloud Data Management",
+        "title": "Senior Software Engineer, Infrastructure, Google Cloud Data Management",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/143662194976793286",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2675369806256575",
+        "key": "2675369806256575",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Software Engineer, Multimedia & Multimodal AI",
+        "url": "https://www.metacareers.com/profile/job_details/2675369806256575",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025651",
+        "key": "JR-025651",
+        "location": "3 Locations",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr Principal Software Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Sr-Principal-Software-Engineer_JR-025651",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-15"
