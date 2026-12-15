@@ -629,6 +629,26 @@
       "at": "Dec 15 04:41 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:51 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3225,6 +3245,23 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "146201",
+        "key": "146201",
+        "location": "Multiple Cities",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Staff Software Engineer - Confluent",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=146201",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-15"
