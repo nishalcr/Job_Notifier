@@ -559,6 +559,21 @@
       "at": "Dec 15 03:42 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:01 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:01 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3057,6 +3072,39 @@
         "years": "8+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630402",
+        "key": "10630402",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Software Development Engineer II, AWS Invoicing",
+        "url": "https://www.amazon.jobs/en/jobs/10630402/software-development-engineer-ii-aws-invoicing",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070879",
+        "key": "1970393557135315",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-15",
+        "team": "Applied Sciences",
+        "title": "Senior Applied Scientist",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557135315",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-15"
