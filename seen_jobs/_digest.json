@@ -394,6 +394,11 @@
       "at": "Dec 15 01:02 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 01:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1990,6 +1995,108 @@
         "years": ""
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699700-0157",
+        "key": "200699700-0157",
+        "location": "Austin",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Embedded Runtimes Quality Engineer, Core OS",
+        "url": "https://jobs.apple.com/en-us/details/200699700-0157/embedded-runtimes-quality-engineer-core-os?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699887-3337",
+        "key": "200699887-3337",
+        "location": "Seattle",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, LLM Test Architect \u2014 Private Cloud Compute",
+        "url": "https://jobs.apple.com/en-us/details/200699887-3337/senior-software-engineer-llm-test-architect-private-cloud-compute?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699881-3337",
+        "key": "200699881-3337",
+        "location": "Seattle",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Software and Services",
+        "title": "Performance Qualification Engineer, PCC Release Engineering",
+        "url": "https://jobs.apple.com/en-us/details/200699881-3337/performance-qualification-engineer-pcc-release-engineering?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "<p Cleaned Document </p About the role and team Leading at Uber means setting direction in motion, not waiting for perfect conditions. As a Staff Software Engineer, you will be a technical anchor for the foundational systems that move the world from building the next generation o",
+        "job_id": "306353",
+        "key": "306353",
+        "location": "New York City, New York",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Engineer",
+        "url": "https://jobs.uber.com/en/jobs/306353/",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44025",
+        "key": "790319953147",
+        "location": "Los Angeles,California,United States of America",
+        "posted": "2026-12-15",
+        "salary": "$500K\u2013$860K",
+        "source_posted": "",
+        "team": "Data & Insights",
+        "title": "Creative Tech Researcher 5",
+        "url": "https://explore.jobs.netflix.net/careers/job/790319953147",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354083",
+        "key": "354083",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354083",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
