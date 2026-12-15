@@ -1369,6 +1369,31 @@
       "at": "Dec 15 01:52 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 02:12 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 02:12 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 02:12 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4880,6 +4905,42 @@
         "years": "12+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "81602447285330630",
+        "key": "81602447285330630",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Pixel Core Infrastructure",
+        "title": "Senior Staff Software Engineer, Pixel Core Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/81602447285330630",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "There's no such thing as a \"safe system\" - only safer systems. Our Security team works to create and maintain the safest operating environment for Google's users and developers. As a Security Engineer, you help protect network boundaries, keep computer systems and network devices",
+        "job_id": "99718000864568006",
+        "key": "99718000864568006",
+        "location": "Irvine, CA, USA; +4 more",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud Business Platform",
+        "title": "Senior Security Engineer, Google Cloud Business Platform",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/99718000864568006",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-14"
