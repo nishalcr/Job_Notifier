@@ -269,6 +269,11 @@
       "at": "Dec 15 11:12 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 11:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1298,6 +1303,24 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1438513018018212",
+        "key": "1438513018018212",
+        "location": "Austin, TX",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA",
+        "title": "Enterprise and Business Support Engineering (BSE)",
+        "url": "https://www.metacareers.com/profile/job_details/1438513018018212",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-15"
