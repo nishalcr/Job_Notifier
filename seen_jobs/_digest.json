@@ -3556,6 +3556,86 @@
         "years": ""
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139775",
+        "key": "R0139775",
+        "location": "2 Locations",
+        "posted": "2026-12-15",
+        "salary": "$106K\u2013$173K",
+        "source_posted": "Posted Today",
+        "title": "Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139775",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1005870",
+        "key": "R1005870",
+        "location": "McLean, VA",
+        "posted": "2026-12-15",
+        "salary": "$197K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Risk Tech)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1005870-1",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104617023040",
+        "key": "104617023040",
+        "location": "Mountain View, California",
+        "posted": "2026-12-15",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104617023040",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104617022928",
+        "key": "104617022928",
+        "location": "Mountain View, California",
+        "posted": "2026-12-15",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Sr Staff Software Engineer -- AI Solutions",
+        "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer-ai-solutions/27595/104617022928",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104617022784",
+        "key": "104617022784",
+        "location": "San Diego, California",
+        "posted": "2026-12-15",
+        "salary": "$188K\u2013$255K",
+        "source_posted": "",
+        "title": "Staff Operations Engineer",
+        "url": "https://jobs.intuit.com/job/san-diego/staff-operations-engineer/27595/104617022784",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-14"
