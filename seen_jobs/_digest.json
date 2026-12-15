@@ -434,6 +434,11 @@
       "at": "Dec 15 01:41 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 01:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2309,6 +2314,54 @@
         "years": "15+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628849",
+        "key": "10628849",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Network Development Engineer, AWS Direct Connect",
+        "url": "https://www.amazon.jobs/en/jobs/10628849/network-development-engineer-aws-direct-connect",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1124635",
+        "key": "R1124635",
+        "location": "Work At Home-Connecticut",
+        "posted": "2026-12-15",
+        "salary": "$93K\u2013$204K",
+        "source_posted": "Posted Today",
+        "title": "Senior Quality Software Engineer (Automation & Data Pipelines)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Connecticut/Senior-Quality-Software-Engineer--Automation---Data-Pipelines-_R1124635",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8477534",
+        "key": "8477534",
+        "location": "Remote - United States",
+        "posted": "2026-12-15",
+        "salary": "$230K\u2013$322K",
+        "source_posted": "2026-12-15",
+        "title": "Staff Machine Learning Engineer, Ads",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8477534",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-15"
