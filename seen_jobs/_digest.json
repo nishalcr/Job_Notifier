@@ -604,6 +604,26 @@
       "at": "Dec 15 04:21 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 04:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 04:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3168,6 +3188,22 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630109",
+        "key": "10630109",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Embedded SDE, Payload Radio Gateway",
+        "url": "https://www.amazon.jobs/en/jobs/10630109/embedded-sde-payload-radio-gateway",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-15"
