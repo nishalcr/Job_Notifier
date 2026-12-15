@@ -819,6 +819,11 @@
       "at": "Dec 14 07:21 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 14 07:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3983,6 +3988,38 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817125",
+        "key": "210817125",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "title": "Lead Software Engineer - AI/Java/ Python/Full Stack",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817125",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351615",
+        "key": "351615",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-15",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351615",
+        "work_type": "",
+        "years": "4\u20135 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-14"
