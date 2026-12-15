@@ -554,6 +554,11 @@
       "at": "Dec 15 03:31 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 03:42 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3018,6 +3023,40 @@
         "years": "4+ yrs"
       },
       "slug": "intel"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200671798-1756",
+        "key": "200671798-1756",
+        "location": "Los Angeles Metro Area",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Sr. Video Software Engineer, Camera & Photos",
+        "url": "https://jobs.apple.com/en-us/details/200671798-1756/sr-video-software-engineer-camera-photos?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200671798-7136",
+        "key": "200671798-7136",
+        "location": "Seattle Metro Area",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "2026-12-08",
+        "team": "Software and Services",
+        "title": "Sr. Video Software Engineer, Camera & Photos",
+        "url": "https://jobs.apple.com/en-us/details/200671798-7136/sr-video-software-engineer-camera-photos?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-15"
