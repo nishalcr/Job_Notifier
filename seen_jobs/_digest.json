@@ -1799,6 +1799,26 @@
       "at": "Dec 15 07:42 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:51 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5773,6 +5793,54 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629331",
+        "key": "10629331",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 15, 2026",
+        "title": "Embedded Software Engineer, Embedded Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10629331/embedded-software-engineer-embedded-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622644",
+        "key": "10622644",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-15",
+        "salary": "",
+        "source_posted": "December 7, 2026",
+        "title": "Principal Applied Scientist, Alexa for Shopping",
+        "url": "https://www.amazon.jobs/en/jobs/10622644/principal-applied-scientist-alexa-for-shopping",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007390",
+        "key": "R1007390",
+        "location": "2 Locations",
+        "posted": "2026-12-15",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 5, Shopping Tech",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-14"
