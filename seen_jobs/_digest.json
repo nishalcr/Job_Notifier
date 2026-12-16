@@ -804,6 +804,21 @@
       "at": "Dec 15 07:21 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:31 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:31 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3852,6 +3867,134 @@
         "years": "3\u20135 yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354004",
+        "key": "354004",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$86K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354004",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353878",
+        "key": "353878",
+        "location": "United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$147K\u2013$244K",
+        "source_posted": "2026-12-14",
+        "title": "Data Platform Master Principal Architect, FSI",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353878",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353701",
+        "key": "353701",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353701",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353702",
+        "key": "353702",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353702",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353706",
+        "key": "353706",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer - 2nd Shift",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353706",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353708",
+        "key": "353708",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer - 3rd Shift",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353708",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353703",
+        "key": "353703",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353703",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353707",
+        "key": "353707",
+        "location": "Reston, VA, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$80K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Security Engineer - 2nd Shift",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353707",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
