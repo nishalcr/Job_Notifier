@@ -524,6 +524,16 @@
       "at": "Dec 16 02:31 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 02:42 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 02:42 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2596,6 +2606,22 @@
         "years": ""
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017944",
+        "key": "26017944",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Sr Software Engineer II, Global Commercial Services",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017944",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-16"
