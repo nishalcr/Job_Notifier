@@ -154,6 +154,16 @@
       "at": "Dec 16 10:02 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -741,6 +751,58 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630465",
+        "key": "10630465",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Kiro",
+        "url": "https://www.amazon.jobs/en/jobs/10630465/software-development-engineer-kiro",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) combines software and systems engineering to build and run large-scale, massively distributed, fault-tolerant systems. SRE ensures that Google's services\u2014both our internally critical and our externally-visible systems\u2014have reliability, uptime ap",
+        "job_id": "111670529777115846",
+        "key": "111670529777115846",
+        "location": "San Jose, CA, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Site Reliability Engineering",
+        "title": "Staff Software Engineer, Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/111670529777115846",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1543033930899022",
+        "key": "1543033930899022",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Security / Engineering",
+        "title": "Security Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1543033930899022",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-16"
