@@ -99,6 +99,16 @@
       "at": "Dec 16 09:21 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 09:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 09:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -582,6 +592,41 @@
         "source_posted": "Posted Today",
         "title": "Principal Associate, Data Scientist - Applied AI",
         "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Associate--Data-Scientist---Applied-AI_R1007754-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1125747",
+        "key": "R1125747",
+        "location": "Available in 48 locations",
+        "posted": "2026-12-16",
+        "salary": "$65K\u2013$173K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1125747/Software-Development-Engineer",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007647",
+        "key": "R1007647",
+        "location": "4 Locations",
+        "posted": "2026-12-16",
+        "salary": "$162K\u2013$201K",
+        "source_posted": "Posted Today",
+        "title": "Principal Associate, Data Science - Applied AI",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Associate--Data-Science---Applied-AI_R1007647-1",
         "work_type": "Hybrid",
         "years": "5+ yrs"
       },
