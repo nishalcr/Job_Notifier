@@ -1034,6 +1034,11 @@
       "at": "Dec 15 10:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 10:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4387,6 +4392,38 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025365",
+        "key": "JR-025365",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-16",
+        "salary": "$133K\u2013$214K",
+        "source_posted": "Posted Today",
+        "title": "Senior DevOps Engineer FedRAMP (Cortex)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-DevOps-Engineer-FedRAMP--Cortex-_JR-025365",
+        "work_type": "",
+        "years": "5\u20137 yrs"
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353767",
+        "key": "353767",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-16",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-12",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353767",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-15"
