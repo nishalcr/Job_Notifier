@@ -1109,6 +1109,16 @@
       "at": "Dec 15 11:32 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 11:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 11:51 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4508,6 +4518,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10630622/applied-scientist-ii-alexa-sensitive-content-intelligence-asci",
         "work_type": "",
         "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630634",
+        "key": "10630634",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Applied Scientist, Alexa Sensitive Content Intelligence (ASCI)",
+        "url": "https://www.amazon.jobs/en/jobs/10630634/senior-applied-scientist-alexa-sensitive-content-intelligence-asci",
+        "work_type": "",
+        "years": ""
       },
       "slug": "amazon"
     }
