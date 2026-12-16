@@ -194,6 +194,21 @@
       "at": "Dec 16 10:42 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:51 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -978,6 +993,38 @@
         "years": "9+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626887",
+        "key": "10626887",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, AWS Elastic Disaster Recovery",
+        "url": "https://www.amazon.jobs/en/jobs/10626887/software-development-engineer-aws-elastic-disaster-recovery",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8414951",
+        "key": "8414951",
+        "location": "Chicago, IL; +3 more",
+        "posted": "2026-12-16",
+        "salary": "$168K\u2013$234K",
+        "source_posted": "2026-12-16",
+        "title": "Learning Architect, AI Readiness",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-16"
