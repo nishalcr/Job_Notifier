@@ -684,6 +684,11 @@
       "at": "Dec 15 05:12 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 05:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3423,6 +3428,23 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070347",
+        "key": "1970393557131230",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-16",
+        "team": "Firmware Engineering",
+        "title": "Senior Principal Security Architect, Firmware",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131230",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-15"
