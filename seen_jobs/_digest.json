@@ -1254,6 +1254,16 @@
       "at": "Dec 16 01:41 AM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:51 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4849,6 +4859,24 @@
         "team": "Site Reliability Engineering",
         "title": "Staff Software Engineer, Site Reliability Engineering",
         "url": "https://www.google.com/about/careers/applications/jobs/results/108239503742640838",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "137486513041482438",
+        "key": "137486513041482438",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Network Infrastructure",
+        "title": "Staff Software Engineer, Network Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/137486513041482438",
         "work_type": "",
         "years": "8+ yrs"
       },
