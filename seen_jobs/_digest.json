@@ -514,6 +514,16 @@
       "at": "Dec 16 02:21 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 02:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 02:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2570,6 +2580,22 @@
         "years": "6+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1121637",
+        "key": "R1121637",
+        "location": "Work At Home-Texas",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Engineer, Healthcare Platform - AI",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Principal-Engineer--Healthcare-Platform---AI_R1121637-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-16"
