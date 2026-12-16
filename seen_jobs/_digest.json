@@ -3637,6 +3637,22 @@
         "years": "2+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630477",
+        "key": "10630477",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Sr. Software Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10630477/sr-software-development-engineer",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-15"
