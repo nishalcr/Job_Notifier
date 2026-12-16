@@ -489,6 +489,21 @@
       "at": "Dec 16 02:01 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 02:11 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 02:11 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 02:11 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2496,6 +2511,22 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025630",
+        "key": "JR-025630",
+        "location": "Seattle, United States of America",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Security Researcher \u2014 AI Supply Chain Security (Prisma AIRS)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Seattle-United-States-of-America/Principal-Security-Researcher---AI-Supply-Chain-Security--Prisma-AIRS-_JR-025630",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-16"
