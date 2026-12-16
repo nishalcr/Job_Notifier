@@ -304,6 +304,21 @@
       "at": "Dec 16 11:52 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:11 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 12:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 12:11 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1544,6 +1559,38 @@
         "years": ""
       },
       "slug": "snowflake"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2030765",
+        "key": "JR2030765",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Software-Engineer--Data-Pipeline-and-Data-Warehouse---Automotive_JR2030765",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031935",
+        "key": "JR2031935",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Research Scientist, Data-Driven AI for Robotics",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Research-Scientist--Data-Driven-AI-for-Robotics_JR2031935",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-16"
