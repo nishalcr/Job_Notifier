@@ -19,6 +19,16 @@
       "at": "Dec 16 08:12 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 08:21 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 08:22 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -53,6 +63,70 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354139",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630847",
+        "key": "10630847",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Business Intelligence Engineer II, Amazon Shipping",
+        "url": "https://www.amazon.jobs/en/jobs/10630847/business-intelligence-engineer-ii-amazon-shipping",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630846",
+        "key": "10630846",
+        "location": "Austin, Texas",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Embedded Software Dev Engineer, AWS Hardware Engineering Services",
+        "url": "https://www.amazon.jobs/en/jobs/10630846/embedded-software-dev-engineer-aws-hardware-engineering-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814464",
+        "key": "210814464",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-16",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-16",
+        "title": "AWS cloud engineer, Kubernetes - Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814464",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354142",
+        "key": "354142",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354142",
+        "work_type": "",
+        "years": "4+ yrs"
       },
       "slug": "oracle"
     }
