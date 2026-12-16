@@ -424,6 +424,31 @@
       "at": "Dec 16 01:21 PM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 01:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 01:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:31 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:31 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:31 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2233,6 +2258,102 @@
         "years": ""
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630963",
+        "key": "10630963",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Knowledge Graphs, AGI Information and Multimodal AI eXperience",
+        "url": "https://www.amazon.jobs/en/jobs/10630963/software-development-engineer-knowledge-graphs-agi-information-and-multimodal-ai-experience",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354094",
+        "key": "354094",
+        "location": "United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-16",
+        "title": "Principal Software Developer 4",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354094",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353990",
+        "key": "353990",
+        "location": "United States",
+        "posted": "2026-12-16",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353990",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354086",
+        "key": "354086",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-16",
+        "salary": "$86K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354086",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353895",
+        "key": "353895",
+        "location": "Washington, DC, United States; +2 more",
+        "posted": "2026-12-16",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-14",
+        "title": "GDI - Oracle Cloud/Cybersecurity Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353895",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353607",
+        "key": "353607",
+        "location": "United States",
+        "posted": "2026-12-16",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-12-11",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353607",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-16"
