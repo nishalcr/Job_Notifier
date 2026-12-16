@@ -1527,6 +1527,23 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "ba8e32e5-7771-4910-a30e-ded8fef91948",
+        "key": "ba8e32e5-7771-4910-a30e-ded8fef91948",
+        "location": "US-CA-Menlo Park",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$158K",
+        "source_posted": "2026-12-16",
+        "team": "Engineering",
+        "title": "Executive Operations, Engineering",
+        "url": "https://jobs.ashbyhq.com/snowflake/ba8e32e5-7771-4910-a30e-ded8fef91948",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-16"
