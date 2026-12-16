@@ -574,6 +574,26 @@
       "at": "Dec 16 03:32 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 03:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2841,6 +2861,40 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1894922404836233",
+        "key": "1894922404836233",
+        "location": "Denver, CO",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Reston, VA",
+        "title": "Network Engineer, Foundation & Support (Edge/Backbone Infrastructure Design)",
+        "url": "https://www.metacareers.com/profile/job_details/1894922404836233",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017999",
+        "key": "26017999",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Sr Software Engineer I - Global Commercial Services",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017999",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-16"
