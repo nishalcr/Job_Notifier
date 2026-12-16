@@ -184,6 +184,16 @@
       "at": "Dec 16 10:31 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -887,6 +897,87 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631031",
+        "key": "10631031",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Applied Scientist, Selling Partner Identification Verification (SPIV) Science",
+        "url": "https://www.amazon.jobs/en/jobs/10631031/senior-applied-scientist-selling-partner-identification-verification-spiv-science",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631029",
+        "key": "10631029",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "System Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10631029/system-development-engineer",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631033",
+        "key": "10631033",
+        "location": "New York, New York",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Optics Systems Engineer, Optics Systems Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10631033/optics-systems-engineer-optics-systems-engineering",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301699",
+        "key": "301699",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "OpenBMC Dev Engineer - Principal Systems Dev Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301699",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149486",
+        "key": "149486",
+        "location": "Multiple Cities",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Windows and Linux Systems Engineer (PACS Engineer)",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149486",
+        "work_type": "Hybrid",
+        "years": "9+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-16"
