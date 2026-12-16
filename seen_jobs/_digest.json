@@ -1810,6 +1810,87 @@
         "years": "12+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631345",
+        "key": "10631345",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer II, Network Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10631345/software-development-engineer-ii-network-operations",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630129",
+        "key": "10630129",
+        "location": "Austin, Texas",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Sr. Systems Engineer, Requirements and Configuration Management, Direct-to-Device, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10630129/sr-systems-engineer-requirements-and-configuration-management-direct-to-device-amazon-leo",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10606804",
+        "key": "10606804",
+        "location": "Jessup, Maryland",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "November 17, 2026",
+        "title": "Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government",
+        "url": "https://www.amazon.jobs/en/jobs/10606804/forward-deployed-engineer-fde-aws-forward-deployed-engineering-us-government",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007828",
+        "key": "R1007828",
+        "location": "3 Locations",
+        "posted": "2026-12-16",
+        "salary": "$179K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007828-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071132",
+        "key": "1970393557138286",
+        "location": "Multiple Locations",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138286",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-16"
