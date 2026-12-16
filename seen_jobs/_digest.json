@@ -1124,6 +1124,11 @@
       "at": "Dec 16 12:01 AM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4541,6 +4546,24 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "97886502255502022",
+        "key": "97886502255502022",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Edge",
+        "title": "Senior Staff Software Engineer, AI Edge",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/97886502255502022",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-15"
