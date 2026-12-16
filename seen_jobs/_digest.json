@@ -44,6 +44,31 @@
       "at": "Dec 16 08:41 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 09:01 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 09:01 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 09:01 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 09:01 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 09:02 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -322,6 +347,55 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630874",
+        "key": "10630874",
+        "location": "San Francisco, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "HPC Platform Engineer, Center for Quantum Computing",
+        "url": "https://www.amazon.jobs/en/jobs/10630874/hpc-platform-engineer-center-for-quantum-computing",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816034",
+        "key": "210816034",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-16",
+        "salary": "$147K\u2013$190K",
+        "source_posted": "2026-12-16",
+        "title": "Lead Infrastructure Engineer \u2013 SQL Server DBA Ops",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816034",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071398",
+        "key": "1970393557139014",
+        "location": "Redmond, Washington; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139014",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-16"
