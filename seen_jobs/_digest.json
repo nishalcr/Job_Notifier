@@ -1619,6 +1619,21 @@
       "at": "Dec 16 07:32 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:41 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5388,6 +5403,42 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "107903602940355270",
+        "key": "107903602940355270",
+        "location": "Cambridge, MA, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Software Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/107903602940355270",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "107864020521755334",
+        "key": "107864020521755334",
+        "location": "Raleigh, NC, USA; +1 more",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Full Stack",
+        "title": "Software Engineer III, Full Stack",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/107864020521755334",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-15"
