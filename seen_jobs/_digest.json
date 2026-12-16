@@ -989,6 +989,11 @@
       "at": "Dec 15 09:22 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 09:32 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4326,6 +4331,22 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630569",
+        "key": "10630569",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Software Development Engineer, Amazon Manufacturing Services (AMS)",
+        "url": "https://www.amazon.jobs/en/jobs/10630569/senior-software-development-engineer-amazon-manufacturing-services-ams",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-15"
