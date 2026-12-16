@@ -819,6 +819,31 @@
       "at": "Dec 15 07:31 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 07:42 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3995,6 +4020,39 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814517",
+        "key": "210814517",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-16",
+        "title": "Lead Software Engineer \u2014 On Prem OpenShift Platform",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814517",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071401",
+        "key": "1970393557139025",
+        "location": "Mountain View, California; +2 more",
+        "posted": "2026-12-16",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Principal Forward Deployed Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139025",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-15"
