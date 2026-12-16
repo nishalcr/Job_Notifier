@@ -209,6 +209,21 @@
       "at": "Dec 16 10:51 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 11:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 11:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 11:12 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1122,6 +1137,56 @@
         "years": ""
       },
       "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631052",
+        "key": "10631052",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Data Engineer II, Data Engineer,Data Center Capacity Delivery",
+        "url": "https://www.amazon.jobs/en/jobs/10631052/data-engineer-ii-data-engineer-data-center-capacity-delivery",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630862",
+        "key": "10630862",
+        "location": "New York, New York",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Human-Robot Interaction Applied Scientist, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10630862/human-robot-interaction-applied-scientist-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191547",
+        "key": "191547",
+        "location": "New York, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "GBM - Public Dept-New York-Associate-Software Engineering",
+        "title": "GBM - Public Dept-New York-Associate-Software Engineering",
+        "url": "https://higher.gs.com/roles/191547",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-16"
