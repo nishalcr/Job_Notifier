@@ -144,6 +144,16 @@
       "at": "Dec 16 09:52 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:01 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:02 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -698,6 +708,39 @@
         "years": ""
       },
       "slug": "samsung"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031609",
+        "key": "JR2031609",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer, Platform Engineering",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Platform-Engineering_JR2031609",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071375",
+        "key": "1970393557138970",
+        "location": "Multiple Locations",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Security Research",
+        "title": "Cybersecurity Infrastructure Engineer - Weekend shift",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138970",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-16"
