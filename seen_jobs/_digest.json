@@ -334,6 +334,21 @@
       "at": "Dec 16 12:22 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:35 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 12:35 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 12:35 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1654,6 +1669,87 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
         "work_type": "Onsite",
         "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631323",
+        "key": "10631323",
+        "location": "New York, New York",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Data Engineer II, AWS Security, AWS Compliance & Security Assurance DEA",
+        "url": "https://www.amazon.jobs/en/jobs/10631323/data-engineer-ii-aws-security-aws-compliance-security-assurance-dea",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75194",
+        "key": "75194",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-16",
+        "salary": "$100K\u2013$193K",
+        "source_posted": "2026-12-16",
+        "title": "Senior Full Stack Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75194",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75323",
+        "key": "75323",
+        "location": "Long Beach, CA, United States",
+        "posted": "2026-12-16",
+        "salary": "$150K\u2013$284K",
+        "source_posted": "2026-12-16",
+        "title": "Staff Range and Performance Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75323",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290030",
+        "key": "JR0290030",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Nanoprobing Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Nanoprobing-Engineer_JR0290030",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071138",
+        "key": "1970393557138293",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-16",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer, AI Gateway (Safety, Security & Privacy)",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138293",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
       },
       "slug": "microsoft"
     }
