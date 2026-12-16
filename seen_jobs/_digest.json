@@ -1025,6 +1025,103 @@
         "years": ""
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699993-0836",
+        "key": "200699993-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Software and Services",
+        "title": "Senior Security Engineer - Apple Pay",
+        "url": "https://jobs.apple.com/en-us/details/200699993-0836/senior-security-engineer-apple-pay?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631044",
+        "key": "10631044",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Applied Scientist - Delivery Experience, DEX Science",
+        "url": "https://www.amazon.jobs/en/jobs/10631044/applied-scientist-delivery-experience-dex-science",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631043",
+        "key": "10631043",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Applied Scientist, Delivery Experience, DEX Science",
+        "url": "https://www.amazon.jobs/en/jobs/10631043/senior-applied-scientist-delivery-experience-dex-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816940",
+        "key": "210816940",
+        "location": "McLean, VA, United States",
+        "posted": "2026-12-16",
+        "salary": "$233K\u2013$325K",
+        "source_posted": "2026-12-16",
+        "title": "Sr Principal Cybersecurity Architect",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816940",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75033",
+        "key": "75033",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-16",
+        "salary": "$142K\u2013$268K",
+        "source_posted": "2026-12-16",
+        "title": "Consulting Architect - Product Development Systems",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75033",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "96391",
+        "key": "96391",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Principal Firmware Engineer",
+        "url": "https://careers.amd.com/careers-home/jobs/96391",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-16"
