@@ -534,6 +534,11 @@
       "at": "Dec 16 02:42 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 02:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2622,6 +2627,54 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631458",
+        "key": "10631458",
+        "location": "Irvine, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Engineer Test, II, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631458/software-engineer-test-ii-alexa-personal-agents",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631459",
+        "key": "10631459",
+        "location": "Irvine, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Quality Assurance Engineer, II, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631459/quality-assurance-engineer-ii-alexa-personal-agents",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631461",
+        "key": "10631461",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Data Engineer, Secure Third-Party Tools",
+        "url": "https://www.amazon.jobs/en/jobs/10631461/data-engineer-secure-third-party-tools",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-16"
