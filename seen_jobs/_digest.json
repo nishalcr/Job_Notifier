@@ -724,6 +724,16 @@
       "at": "Dec 15 05:41 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 05:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 05:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3530,6 +3540,38 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630475",
+        "key": "10630475",
+        "location": "New York, New York",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Applied Scientist, Demand Enablement Product Operations and Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10630475/senior-applied-scientist-demand-enablement-product-operations-and-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031869",
+        "key": "JR2031869",
+        "location": "2 Locations",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Research Scientist, LLM and Foundation Models",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Senior-Research-Scientist--LLM-and-Foundation-Models_JR2031869",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-15"
