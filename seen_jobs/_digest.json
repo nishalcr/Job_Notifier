@@ -29,6 +29,11 @@
       "at": "Dec 16 08:22 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 08:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -129,6 +134,38 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630855",
+        "key": "10630855",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "System Development Engineer, Amazon Leo - SPORT Team",
+        "url": "https://www.amazon.jobs/en/jobs/10630855/system-development-engineer-amazon-leo-sport-team",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630861",
+        "key": "10630861",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Business Intelligence Engineer II, Canada-NDPE",
+        "url": "https://www.amazon.jobs/en/jobs/10630861/business-intelligence-engineer-ii-canada-ndpe",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-16"
