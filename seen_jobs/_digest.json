@@ -1154,6 +1154,21 @@
       "at": "Dec 16 12:31 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:42 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 12:42 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4585,6 +4600,24 @@
         "team": "AI Edge",
         "title": "Senior Staff Software Engineer, AI Edge",
         "url": "https://www.google.com/about/careers/applications/jobs/results/97886502255502022",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "126649726438122182",
+        "key": "126649726438122182",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Private Cloud Infrastructure",
+        "title": "Staff Software Engineer, Private Cloud Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/126649726438122182",
         "work_type": "",
         "years": "8+ yrs"
       },
