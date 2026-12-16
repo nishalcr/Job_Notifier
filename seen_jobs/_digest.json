@@ -689,6 +689,26 @@
       "at": "Dec 15 05:22 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 05:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 05:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 05:31 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 05:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3445,6 +3465,24 @@
         "years": "7+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Uber's Search Platform team builds and operates the foundational search infrastructure powering critical business applications and services. Our platform supports a diverse and rapidly evolving set of workloads, spanning lexical search, semantic and vector",
+        "job_id": "305846",
+        "key": "305846",
+        "location": "San Francisco, California; +2 more",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-15",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Search Platform",
+        "url": "https://jobs.uber.com/en/jobs/305846/",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-15"
