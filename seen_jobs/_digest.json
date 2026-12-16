@@ -669,6 +669,21 @@
       "at": "Dec 15 05:02 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 05:11 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 05:11 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 05:12 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3282,6 +3297,132 @@
         "years": "8+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "302425",
+        "key": "302425",
+        "location": "TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Software Principal Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302425",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "302422",
+        "key": "302422",
+        "location": "Franklin, MA, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302422",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "302420",
+        "key": "302420",
+        "location": "TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Senior Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302420",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979817002",
+        "key": "8979817002",
+        "location": "Dallas, Texas",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979817002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979820002",
+        "key": "8979820002",
+        "location": "Philadelphia, Pennsylvania",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979820002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979819002",
+        "key": "8979819002",
+        "location": "Chicago, Illinois",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979819002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979818002",
+        "key": "8979818002",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979818002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979816002",
+        "key": "8979816002",
+        "location": "Atlanta, Georgia",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979816002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979814002",
+        "key": "8979814002",
+        "location": "Central - United States",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-15"
