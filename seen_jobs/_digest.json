@@ -559,6 +559,11 @@
       "at": "Dec 16 03:11 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:21 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2761,6 +2766,55 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700503-0836",
+        "key": "200700503-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test, Full Stack, Creativity Apps",
+        "url": "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631480",
+        "key": "10631480",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Security Engineer, Devices and Services Security",
+        "url": "https://www.amazon.jobs/en/jobs/10631480/senior-security-engineer-devices-and-services-security",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631486",
+        "key": "10631486",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Engineer II, AI Security, AI & AGI Security",
+        "url": "https://www.amazon.jobs/en/jobs/10631486/software-engineer-ii-ai-security-ai-agi-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-16"
