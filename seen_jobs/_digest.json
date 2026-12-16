@@ -1544,6 +1544,11 @@
       "at": "Dec 16 06:21 AM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 06:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5215,6 +5220,22 @@
         "years": ""
       },
       "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815279",
+        "key": "210815279",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-16",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-16",
+        "title": "Sr Lead Software Engineer - Equities Technology /Java Order Management System",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815279",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-15"
