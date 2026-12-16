@@ -319,6 +319,21 @@
       "at": "Dec 16 12:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 12:22 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1591,6 +1606,56 @@
         "years": "2+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007811",
+        "key": "R1007811",
+        "location": "McLean, VA",
+        "posted": "2026-12-16",
+        "salary": "$269K\u2013$307K",
+        "source_posted": "Posted Today",
+        "title": "Staff Full-stack Engineer",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Staff-Full-stack-Engineer_R1007811-1",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071407",
+        "key": "1970393557139031",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Software Engineer 2 - Engineering Systems",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139031",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200065677",
+        "key": "1970393557054037",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Software Engineer Security",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-16"
