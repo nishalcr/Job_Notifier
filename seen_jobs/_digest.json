@@ -264,6 +264,21 @@
       "at": "Dec 16 11:27 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 11:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 11:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 11:41 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1308,6 +1323,105 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631248",
+        "key": "10631248",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Business Analyst II, SPS FP&A Vendor Management",
+        "url": "https://www.amazon.jobs/en/jobs/10631248/business-analyst-ii-sps-fp-a-vendor-management",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.&nbsp;</p> <p>Data Science is at the heart of Lyft\u2019s products and decision-making. Data Scientists at Lyft op",
+        "job_id": "8986952002",
+        "key": "8986952002",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16T18:39:44.536Z",
+        "team": "Data Science",
+        "title": "Data Scientist, Algorithms - Integrity & Identity",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8986952002",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "lyft"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817593",
+        "key": "210817593",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Lead Software Engineer - Fullstack Lead",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817593",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139287",
+        "key": "R0139287",
+        "location": "2 Locations",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Engineer, Mobile (iOS, Android, Backend)",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Senior-Staff-Engineer--Mobile--iOS--Android--Backend-_R0139287",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070552",
+        "key": "1970393557131726",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131726",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104688456624",
+        "key": "104688456624",
+        "location": "San Diego, California",
+        "posted": "2026-12-16",
+        "salary": "$192K\u2013$260K",
+        "source_posted": "",
+        "title": "Staff AI Scientist for Intuit Cyber Security",
+        "url": "https://jobs.intuit.com/job/san-diego/staff-ai-scientist-for-intuit-cyber-security/27595/104688456624",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-16"
