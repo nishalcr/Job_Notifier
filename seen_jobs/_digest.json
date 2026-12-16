@@ -449,6 +449,16 @@
       "at": "Dec 16 01:31 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 01:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2354,6 +2364,74 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44094",
+        "key": "790320034868",
+        "location": "Remote, United States",
+        "posted": "2026-12-16",
+        "salary": "$400K\u2013$680K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Security Software Engineer 5 - Platform Security",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320034868",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070277",
+        "key": "1970393557130948",
+        "location": "Multiple Locations",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Senior Security Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557130948",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070742",
+        "key": "1970393557132526",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132526",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071404",
+        "key": "1970393557139028",
+        "location": "Multiple Locations; +3 more",
+        "posted": "2026-12-16",
+        "salary": "$102K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Software Engineer II/Senior Software Engineer - CTJ - TS/SCI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139028",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-16"
