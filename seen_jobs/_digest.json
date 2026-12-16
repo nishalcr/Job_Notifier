@@ -769,6 +769,11 @@
       "at": "Dec 15 06:41 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 06:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3686,6 +3691,39 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8263445",
+        "key": "8263445",
+        "location": "Remote - United States",
+        "posted": "2026-12-16",
+        "salary": "$164K\u2013$230K",
+        "source_posted": "2026-12-15",
+        "title": "Backend Engineer III, User Safety",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
+        "work_type": "Remote",
+        "years": "2\u20135 yrs"
+      },
+      "slug": "reddit"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071365",
+        "key": "1970393557138956",
+        "location": "Redmond, Washington; +4 more",
+        "posted": "2026-12-16",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-16",
+        "team": "Firmware Engineering",
+        "title": "Senior Firmware Development Engineer (Modeling)",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138956",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-15"
