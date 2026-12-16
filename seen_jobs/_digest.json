@@ -549,6 +549,16 @@
       "at": "Dec 16 03:02 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 03:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2685,6 +2695,72 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631326",
+        "key": "10631326",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Applied Scientist",
+        "url": "https://www.amazon.jobs/en/jobs/10631326/applied-scientist",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1505410424873243",
+        "key": "1505410424873243",
+        "location": "New York, NY",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Full Stack Engineer (Technical Leadership), Instagram",
+        "url": "https://www.metacareers.com/profile/job_details/1505410424873243",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR372807",
+        "key": "JR372807",
+        "location": "2 Locations",
+        "posted": "2026-12-16",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer - Edge Network",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Principal-Software-Engineer---Edge-Network_JR372807",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017798",
+        "key": "26017798",
+        "location": "Phoenix, AZ, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Sr Software Engineer II, Global Commercial Services",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017798",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-16"
