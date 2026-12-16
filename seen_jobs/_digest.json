@@ -619,6 +619,26 @@
       "at": "Dec 16 04:12 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 04:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 04:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 04:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 04:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3082,6 +3102,135 @@
         "years": "8+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631548",
+        "key": "10631548",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Senior Software Development Engineer, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10631548/senior-software-development-engineer-amazon-leo",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070542",
+        "key": "1970393557131701",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-16",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-16",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557131701",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354327",
+        "key": "354327",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-16",
+        "title": "Principal Software Engineer, Platform (DBA)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354327",
+        "work_type": "",
+        "years": "6\u20138 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353996",
+        "key": "353996",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$86K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353996",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353997",
+        "key": "353997",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-16",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353997",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353994",
+        "key": "353994",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-16",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-15",
+        "title": "Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353994",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354097",
+        "key": "354097",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-16",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354097",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354098",
+        "key": "354098",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-16",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-12-15",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354098",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-16"
