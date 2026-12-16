@@ -3603,6 +3603,40 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630479",
+        "key": "10630479",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10630479/software-development-engineer",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Team The Merchant Leads Engagement team helps prospective Uber Eats merchants discover our platform, understand its value, and get started. We build web experiences and services that guide merchants from initial interest through signup, using AI to make engagement more",
+        "job_id": "305930",
+        "key": "305930",
+        "location": "San Francisco, California; +1 more",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Engineer",
+        "title": "Software Engineer II - Engineer",
+        "url": "https://jobs.uber.com/en/jobs/305930/",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-15"
