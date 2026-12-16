@@ -799,6 +799,11 @@
       "at": "Dec 15 07:11 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:21 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3813,6 +3818,40 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699942-3956",
+        "key": "200699942-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Software and Services",
+        "title": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200699942-3956/modem-system-test-engineer-wireless-technologies-and-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699862-0836",
+        "key": "200699862-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Software and Services",
+        "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200699862-0836/sdet-wi-fi-engineering-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-15"
