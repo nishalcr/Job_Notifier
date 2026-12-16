@@ -89,6 +89,16 @@
       "at": "Dec 16 09:11 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 09:21 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 09:21 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -510,6 +520,70 @@
         "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate--Learning-Operations--Analytics--and-Program-Delivery--Corporate-Functions-and-Compliance-_R1007724-2",
         "work_type": "Hybrid",
         "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630902",
+        "key": "10630902",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Sr. Software Development Engineer, AWS Field Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10630902/sr-software-development-engineer-aws-field-experience",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630913",
+        "key": "10630913",
+        "location": "Austin, Texas",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Leo Autopilot",
+        "url": "https://www.amazon.jobs/en/jobs/10630913/software-development-engineer-leo-autopilot",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630911",
+        "key": "10630911",
+        "location": "Austin, Texas",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Sr. Software Development Engineer, Leo Autopilot",
+        "url": "https://www.amazon.jobs/en/jobs/10630911/sr-software-development-engineer-leo-autopilot",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007754",
+        "key": "R1007754",
+        "location": "3 Locations",
+        "posted": "2026-12-16",
+        "salary": "$162K\u2013$201K",
+        "source_posted": "Posted Today",
+        "title": "Principal Associate, Data Scientist - Applied AI",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Associate--Data-Scientist---Applied-AI_R1007754-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
       },
       "slug": "capitalone"
     }
