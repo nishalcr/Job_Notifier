@@ -1434,6 +1434,11 @@
       "at": "Dec 16 04:31 AM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 04:41 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5067,6 +5072,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/141761414250275526",
         "work_type": "",
         "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "116100462125425350",
+        "key": "116100462125425350",
+        "location": "New York, NY, USA; +2 more",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Core",
+        "title": "Senior Software Engineer, AI/ML, Core",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116100462125425350",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
