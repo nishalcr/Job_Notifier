@@ -34,6 +34,16 @@
       "at": "Dec 16 08:31 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 08:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 08:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -166,6 +176,120 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1708516640623154",
+        "key": "1708516640623154",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Bellevue, WA",
+        "title": "Software Engineer, Ads Capacity Management (Technical Leadership)",
+        "url": "https://www.metacareers.com/profile/job_details/1708516640623154",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032968",
+        "key": "2032968",
+        "location": "2 Locations",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Site Reliability Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Seattle-Washington-US/Site-Reliability-Engineer_2032968-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031342",
+        "key": "2031342",
+        "location": "San Jose, California, US",
+        "posted": "2026-12-16",
+        "salary": "$149K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, CX",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--CX_2031342",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2025739",
+        "key": "2025739",
+        "location": "3 Locations",
+        "posted": "2026-12-16",
+        "salary": "$72K\u2013$119K",
+        "source_posted": "Posted Today",
+        "title": "Business Analyst I (Full Time) United States",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Atlanta-Georgia-US/Business-Analyst-I--Full-Time--United-States_2025739",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031106",
+        "key": "2031106",
+        "location": "San Jose, California, US",
+        "posted": "2026-12-16",
+        "salary": "$198K\u2013$323K",
+        "source_posted": "Posted Today",
+        "title": "AI/ML Engineering Technical Leader - CX",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/AI-ML-Engineering-Technical-Leader---CX_2031106-1",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210794735",
+        "key": "210794735",
+        "location": "OH, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Lead Infrastructure Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794735",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817834",
+        "key": "210817834",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Sr. Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817834",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-16"
