@@ -1275,6 +1275,39 @@
         "years": ""
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699911-3337",
+        "key": "200699911-3337",
+        "location": "Seattle",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Software and Services",
+        "title": "ASE Observability Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200699911-3337/ase-observability-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "5\u201315 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630886",
+        "key": "10630886",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Network Operations",
+        "url": "https://www.amazon.jobs/en/jobs/10630886/software-development-engineer-network-operations",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-16"
