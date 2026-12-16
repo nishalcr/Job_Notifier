@@ -1,5 +1,61 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 16 08:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 08:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 08:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 08:12 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "113871752055923398",
+        "key": "113871752055923398",
+        "location": "Austin, TX, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "",
+        "title": "Senior Software Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/113871752055923398",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354139",
+        "key": "354139",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354139",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    }
+  ],
   "last_sent": "2026-12-16"
 }
