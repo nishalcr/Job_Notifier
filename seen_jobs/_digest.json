@@ -414,6 +414,16 @@
       "at": "Dec 16 01:11 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 01:21 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2126,6 +2136,103 @@
         "years": "3+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699895-3337",
+        "key": "200699895-3337",
+        "location": "Seattle",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "team": "Software and Services",
+        "title": "Staff Software Engineer, Evaluation Data and Analytics - AI Evaluation Platform",
+        "url": "https://jobs.apple.com/en-us/details/200699895-3337/staff-software-engineer-evaluation-data-and-analytics-ai-evaluation-platform?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631381",
+        "key": "10631381",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Sr.Software Dev Engineer, Provisioning - Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10631381/sr-software-dev-engineer-provisioning-amazon-leo",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631374",
+        "key": "10631374",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer II, FinX",
+        "url": "https://www.amazon.jobs/en/jobs/10631374/software-development-engineer-ii-finx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631040",
+        "key": "10631040",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Dev Engineer - 2, Amazon Talent Evaluation",
+        "url": "https://www.amazon.jobs/en/jobs/10631040/software-dev-engineer-2-amazon-talent-evaluation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631373",
+        "key": "10631373",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "SDE II, FinX",
+        "url": "https://www.amazon.jobs/en/jobs/10631373/sde-ii-finx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1129910",
+        "key": "R1129910",
+        "location": "NY - Work from hom",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Machine Learning Engineering",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NY---Work-from-hom/Staff-Machine-Learning-Engineering_R1129910",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-16"
