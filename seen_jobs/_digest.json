@@ -1274,6 +1274,16 @@
       "at": "Dec 16 02:01 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 02:11 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 02:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4889,6 +4899,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/137486513041482438",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert",
+        "job_id": "141761414250275526",
+        "key": "141761414250275526",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "",
+        "team": "Product / Agentic Applications",
+        "title": "Staff Data Scientist, Product, Agentic Applications",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/141761414250275526",
+        "work_type": "",
+        "years": "10+ yrs"
       },
       "slug": "google"
     }
