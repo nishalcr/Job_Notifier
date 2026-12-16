@@ -749,6 +749,26 @@
       "at": "Dec 15 06:12 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 06:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 06:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 06:41 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 15 06:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3653,6 +3673,19 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8984921002",
+        "key": "8984921002",
+        "location": "Atlanta, Georgia; +12 more",
+        "posted": "2026-12-16",
+        "source_posted": "2026-12-15",
+        "title": "Forward Deployed Engineer",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-15"
