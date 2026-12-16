@@ -794,6 +794,11 @@
       "at": "Dec 15 07:02 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 15 07:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3760,6 +3765,54 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630497",
+        "key": "10630497",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Amazon Leo e-commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630498",
+        "key": "10630498",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Amazon Leo e-commerce",
+        "url": "https://www.amazon.jobs/en/jobs/10630498/software-development-engineer-amazon-leo-e-commerce",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630499",
+        "key": "10630499",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, Tax and Account Compliance Tech, Tax and Account Compliance Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10630499/software-development-engineer-tax-and-account-compliance-tech-tax-and-account-compliance-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-15"
