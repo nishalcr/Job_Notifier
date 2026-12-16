@@ -594,6 +594,16 @@
       "at": "Dec 16 03:41 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 03:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2895,6 +2905,22 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "106393",
+        "key": "106393",
+        "location": "San Jose, California",
+        "posted": "2026-12-16",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Lead HPC & AI Infrastructure Architect",
+        "url": "https://careers.amd.com/careers-home/jobs/106393",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
     }
   ],
   "last_sent": "2026-12-16"
