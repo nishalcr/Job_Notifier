@@ -1584,6 +1584,16 @@
       "at": "Dec 16 07:01 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 07:21 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:22 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -5321,6 +5331,22 @@
         "years": "7+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8494049",
+        "key": "8494049",
+        "location": "Austin, TX; +9 more",
+        "posted": "2026-12-16",
+        "salary": "$137K\u2013$202K",
+        "source_posted": "2026-12-16",
+        "title": "Corporate Infrastructure Engineer lll",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494049",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "doordash"
     }
   ],
   "last_sent": "2026-12-15"
