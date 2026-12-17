@@ -384,6 +384,26 @@
       "at": "Dec 17 01:01 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 01:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 01:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 01:11 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 01:11 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1580,6 +1600,74 @@
         "years": "5+ yrs"
       },
       "slug": "samsung"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632503",
+        "key": "10632503",
+        "location": "Cupertino, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior AI SoC Modeling Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
+        "url": "https://www.amazon.jobs/en/jobs/10632503/senior-ai-soc-modeling-engineer-annapurna-labs-machine-learning-accelerators-aws",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>Data Science &amp; Analytics is at the heart of Lyft's products and decision-making. The Rider Scienc",
+        "job_id": "8988738002",
+        "key": "8988738002",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-17",
+        "salary": "$176K\u2013$220K",
+        "source_posted": "2026-12-17T20:07:37.805Z",
+        "team": "Data Science",
+        "title": "Staff Data Scientist, Rider Experience",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8988738002",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "lyft"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>Data Science &amp; Analytics is at the heart of Lyft's products and decision-making. The Rider Scienc",
+        "job_id": "8989165002",
+        "key": "8989165002",
+        "location": "New York, NY",
+        "posted": "2026-12-17",
+        "salary": "$176K\u2013$220K",
+        "source_posted": "2026-12-17T20:07:39.229Z",
+        "team": "Data Science",
+        "title": "Staff Data Scientist, Rider Experience",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8989165002",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "lyft"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75943",
+        "key": "75943",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-17",
+        "salary": "$68K\u2013$165K",
+        "source_posted": "2026-12-17",
+        "title": "ADAS Systems Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75943",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-17"
