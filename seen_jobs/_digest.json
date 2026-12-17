@@ -305,6 +305,56 @@
         "years": "8+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632013",
+        "key": "10632013",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer II, Amazon Foundational Security Services",
+        "url": "https://www.amazon.jobs/en/jobs/10632013/software-development-engineer-ii-amazon-foundational-security-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191468",
+        "key": "191468",
+        "location": "Salt Lake City, United States",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "GBM - Public Dept-Salt Lake City-Vice President-Software Engineering",
+        "title": "GBM - Public Dept-Salt Lake City-Vice President-Software Engineering",
+        "url": "https://higher.gs.com/roles/191468",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5326927007",
+        "key": "5326927007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-17",
+        "salary": "$152K\u2013$190K",
+        "source_posted": "2026-12-17",
+        "title": "Staff Software Development Engineer-Development, Security, and Operations (DevSecOps)",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5326927007",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-17"
