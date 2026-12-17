@@ -924,6 +924,11 @@
       "at": "Dec 16 09:11 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 09:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4153,6 +4158,23 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071037",
+        "key": "1970393557137423",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-17",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-17",
+        "team": "Security Research",
+        "title": "Senior Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557137423",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-16"
