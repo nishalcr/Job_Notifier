@@ -4213,6 +4213,22 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10595855",
+        "key": "10595855",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "November 25, 2026",
+        "title": "Senior Applied Scientist, LLM - Scout",
+        "url": "https://www.amazon.jobs/en/jobs/10595855/senior-applied-scientist-llm-scout",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-16"
