@@ -1,5 +1,16 @@
 {
-  "issues": [],
+  "issues": [
+    {
+      "at": "Dec 17 08:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
   "jobs": [],
   "last_sent": "2026-12-17"
 }
