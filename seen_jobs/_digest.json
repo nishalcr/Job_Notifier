@@ -539,6 +539,21 @@
       "at": "Dec 17 03:01 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 03:31 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 03:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 03:31 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2217,6 +2232,38 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632628",
+        "key": "10632628",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Security Engineer II, AWS Security Corporate Response",
+        "url": "https://www.amazon.jobs/en/jobs/10632628/security-engineer-ii-aws-security-corporate-response",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75958",
+        "key": "75958",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-17",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-17",
+        "title": "Engineer, Vehicle Dynamics",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75958",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-17"
