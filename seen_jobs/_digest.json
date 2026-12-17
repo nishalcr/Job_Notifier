@@ -754,6 +754,11 @@
       "at": "Dec 16 06:11 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 06:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3669,6 +3674,38 @@
         "years": "5+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630447",
+        "key": "10630447",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior Software Development Engineer - Route 53, Route 53",
+        "url": "https://www.amazon.jobs/en/jobs/10630447/senior-software-development-engineer-route-53-route-53",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR369126",
+        "key": "JR369126",
+        "location": "California - San Francisco",
+        "posted": "2026-12-17",
+        "salary": "$258K\u2013$496K",
+        "source_posted": "Posted Today",
+        "title": "User Interface/User Experience Principal Architect",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/User-Interface-User-Experience-Principal-Architect_JR369126-1",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-16"
