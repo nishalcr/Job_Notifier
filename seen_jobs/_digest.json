@@ -574,6 +574,26 @@
       "at": "Dec 17 03:52 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 04:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 04:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 04:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 04:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2332,6 +2352,39 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630470",
+        "key": "10630470",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior Software Engineer, Interfaces and Contracts, Amazon LEO, D2D Software",
+        "url": "https://www.amazon.jobs/en/jobs/10630470/senior-software-engineer-interfaces-and-contracts-amazon-leo-d2d-software",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071554",
+        "key": "1970393557139422",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-17",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-17",
+        "team": "Sourcing Engineering",
+        "title": "Sourcing Engineering IC4",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139422",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-17"
