@@ -446,6 +446,56 @@
         "years": ""
       },
       "slug": "cvs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631566",
+        "key": "10631566",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Data Scientist II",
+        "url": "https://www.amazon.jobs/en/jobs/10631566/data-scientist-ii",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632054",
+        "key": "10632054",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Principal Applied Scientist, AGI Web Search",
+        "url": "https://www.amazon.jobs/en/jobs/10632054/principal-applied-scientist-agi-web-search",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "189785",
+        "key": "189785",
+        "location": "Dallas, United States",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "The Core Engineering, Dallas, Associate, SRE",
+        "title": "The Core Engineering, Dallas, Associate, SRE",
+        "url": "https://higher.gs.com/roles/189785",
+        "work_type": "Onsite",
+        "years": "5\u20137 yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-17"
