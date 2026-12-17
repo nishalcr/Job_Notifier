@@ -559,6 +559,21 @@
       "at": "Dec 17 03:41 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 03:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 03:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 03:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2285,6 +2300,38 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025856",
+        "key": "JR-025856",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-17",
+        "salary": "$156K\u2013$253K",
+        "source_posted": "Posted Today",
+        "title": "Principal Forward Deployed Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Forward-Deployed-Engineer_JR-025856",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025855",
+        "key": "JR-025855",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Forward Deployed Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-Forward-Deployed-Engineer_JR-025855-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-17"
