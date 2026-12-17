@@ -124,6 +124,31 @@
       "at": "Dec 17 09:12 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 09:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 09:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 09:31 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 09:31 AM",
+      "company": "Atlassian",
+      "message": "Broken for 3 consecutive runs. Last error: No jobs extracted. The page structure may have changed."
+    },
+    {
+      "at": "Dec 17 09:31 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -355,6 +380,57 @@
         "years": "7+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632022",
+        "key": "10632022",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer II, Amazon Security",
+        "url": "https://www.amazon.jobs/en/jobs/10632022/software-development-engineer-ii-amazon-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632020",
+        "key": "10632020",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer II, Amazon Foundational Security Services, Midway",
+        "url": "https://www.amazon.jobs/en/jobs/10632020/software-development-engineer-ii-amazon-foundational-security-services-midway",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1131253",
+        "key": "R1131253",
+        "location": "Available in 49 locations",
+        "posted": "2026-12-17",
+        "salary": "$65K\u2013$173K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Epic - Software Developer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1131253/Epic-Software-Developer",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2026-12-17"
