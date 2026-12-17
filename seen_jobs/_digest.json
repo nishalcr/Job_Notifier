@@ -1179,6 +1179,16 @@
       "at": "Dec 17 01:02 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 01:11 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 01:11 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4615,6 +4625,42 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "144066128061047494",
+        "key": "144066128061047494",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI",
+        "title": "Software Engineer III, AI/ML GenAI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/144066128061047494",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "89341510201287366",
+        "key": "89341510201287366",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML GenAI",
+        "title": "Software Engineer III, AI/ML GenAI",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/89341510201287366",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-16"
