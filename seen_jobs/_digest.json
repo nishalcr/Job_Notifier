@@ -499,6 +499,11 @@
       "at": "Dec 17 02:21 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 02:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2096,6 +2101,22 @@
         "years": "1+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018293",
+        "key": "26018293",
+        "location": "Sunrise, FL, United States; +1 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Agentic AI Engineer III - Enterprise AI Platforms",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018293",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-17"
