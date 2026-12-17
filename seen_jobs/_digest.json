@@ -1089,6 +1089,21 @@
       "at": "Dec 16 11:51 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 12:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 12:01 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 12:01 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4473,6 +4488,24 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1102480206144794",
+        "key": "1102480206144794",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Facebook / Infrastructure / Network Engineering",
+        "title": "AI/HPC Systems Performance Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1102480206144794",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-16"
