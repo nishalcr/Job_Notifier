@@ -1034,6 +1034,11 @@
       "at": "Dec 16 11:02 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 11:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4398,6 +4403,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/75549236342465222",
         "work_type": "",
         "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "115769371686511302",
+        "key": "115769371686511302",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/Machine Learning / Google Distributed Cloud",
+        "title": "Software Engineer III, AI/Machine Learning, Google Distributed Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/115769371686511302",
+        "work_type": "",
+        "years": "2+ yrs"
       },
       "slug": "google"
     }
