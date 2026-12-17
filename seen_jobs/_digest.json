@@ -369,6 +369,16 @@
       "at": "Dec 17 12:31 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 12:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 12:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1466,6 +1476,89 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200690603-3337",
+        "key": "200690603-3337",
+        "location": "Seattle",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Software and Services",
+        "title": "AI Security Engineer - Red Team",
+        "url": "https://jobs.apple.com/en-us/details/200690603-3337/ai-security-engineer-red-team?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632481",
+        "key": "10632481",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services",
+        "url": "https://www.amazon.jobs/en/jobs/10632481/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632475",
+        "key": "10632475",
+        "location": "Pasadena, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Applied Scientist, Center for Quantum Computing",
+        "url": "https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2115329859097811",
+        "key": "2115329859097811",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Research / Research",
+        "title": "AI Research Scientist - FAIR Multilingual Audio",
+        "url": "https://www.metacareers.com/profile/job_details/2115329859097811",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031662",
+        "key": "JR2031662",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior DL Algorithms Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DL-Algorithms-Engineer_JR2031662",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-17"
