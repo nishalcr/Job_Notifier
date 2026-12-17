@@ -729,6 +729,11 @@
       "at": "Dec 16 05:41 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3575,6 +3580,40 @@
         "years": ""
       },
       "slug": "intuit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631590",
+        "key": "10631590",
+        "location": "New York, New York",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer, Ads AI Core Infra",
+        "url": "https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1606503408178719",
+        "key": "1606503408178719",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Security / Technical Security",
+        "title": "Security Engineer, Integrity, Intelligence and Events Investigations - Red Team",
+        "url": "https://www.metacareers.com/profile/job_details/1606503408178719",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-16"
