@@ -1042,6 +1042,86 @@
         "years": "5+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632165",
+        "key": "10632165",
+        "location": "Pasadena, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Applied Scientist, Center for Quantum Computing",
+        "url": "https://www.amazon.jobs/en/jobs/10632165/applied-scientist-center-for-quantum-computing",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632153",
+        "key": "10632153",
+        "location": "San Francisco, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",
+        "url": "https://www.amazon.jobs/en/jobs/10632153/member-of-technical-staff-science-frontier-ai-robotics-far",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301007",
+        "key": "301007",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-17",
+        "salary": "$172K\u2013$236K",
+        "source_posted": "2026-12-17",
+        "title": "Senior Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301007",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "301010",
+        "key": "301010",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-17",
+        "salary": "$172K\u2013$236K",
+        "source_posted": "2026-12-17",
+        "title": "Senior Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301010",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007916",
+        "key": "R1007916",
+        "location": "4 Locations",
+        "posted": "2026-12-17",
+        "salary": "$209K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 5 (Global Payment Network)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-5--Global-Payment-Network-_R1007916-2",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-17"
