@@ -689,6 +689,11 @@
       "at": "Dec 16 05:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:12 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3377,6 +3382,35 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74962",
+        "key": "74962",
+        "location": "Louisville, KY, United States",
+        "posted": "2026-12-17",
+        "salary": "$84K\u2013$141K",
+        "source_posted": "2026-12-16",
+        "title": "Joining Engineer (KTP)",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74962",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8979821002",
+        "key": "8979821002",
+        "location": "New York City, New York",
+        "posted": "2026-12-17",
+        "source_posted": "2026-12-16",
+        "title": "Sr. Forward Deployed Engineer (Financial Services)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-16"
