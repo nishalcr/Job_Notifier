@@ -404,6 +404,16 @@
       "at": "Dec 17 01:11 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 01:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 01:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1668,6 +1678,89 @@
         "years": "1+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701142-0505",
+        "key": "200701142-0505",
+        "location": "Beaverton",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Software and Services",
+        "title": "Software Engineer, System Services & Daemons, Core OS",
+        "url": "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632513",
+        "key": "10632513",
+        "location": "Cupertino, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "SoC Systems Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
+        "url": "https://www.amazon.jobs/en/jobs/10632513/soc-systems-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632512",
+        "key": "10632512",
+        "location": "Cupertino, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior SoC Systems Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
+        "url": "https://www.amazon.jobs/en/jobs/10632512/senior-soc-systems-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632514",
+        "key": "10632514",
+        "location": "Cupertino, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Virtual Platform Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
+        "url": "https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191611",
+        "key": "191611",
+        "location": "New York, United States",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Marcus by Goldman Sachs, Marketing, Front-End Developer, Associate - New York/Chicago",
+        "title": "Marcus by Goldman Sachs, Marketing, Front-End Developer, Associate - New York/Chicago",
+        "url": "https://higher.gs.com/roles/191611",
+        "work_type": "Onsite",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-17"
