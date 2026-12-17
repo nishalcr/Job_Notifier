@@ -284,6 +284,11 @@
       "at": "Dec 17 11:11 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 11:21 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1021,6 +1026,22 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2034064",
+        "key": "2034064",
+        "location": "42 Locations",
+        "posted": "2026-12-17",
+        "salary": "$129K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer -- Splunk Platform Authorization",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Boulder-Colorado-US/Software-Engineer----Splunk-Platform-Authorization_2034064",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-17"
