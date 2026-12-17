@@ -2201,6 +2201,22 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629030",
+        "key": "10629030",
+        "location": "San Francisco, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Engineer I, Creator Monetization",
+        "url": "https://www.amazon.jobs/en/jobs/10629030/software-engineer-i-creator-monetization",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-17"
