@@ -714,6 +714,21 @@
       "at": "Dec 16 05:31 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 05:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3544,6 +3559,22 @@
         "years": "5+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104701311792",
+        "key": "104701311792",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-17",
+        "salary": "$203K\u2013$282K",
+        "source_posted": "",
+        "title": "Sr. Staff Data Engineer -AI Commercial Solutions",
+        "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-data-engineer-ai-commercial-solutions/27595/104701311792",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-16"
