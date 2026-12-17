@@ -504,6 +504,36 @@
       "at": "Dec 17 02:41 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 02:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 02:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 02:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 02:52 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 02:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 02:52 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2117,6 +2147,39 @@
         "years": "4+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3172251",
+        "key": "3172251",
+        "location": "2 Locations",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States/Data-Engineer_3172251-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44168",
+        "key": "790320174448",
+        "location": "Remote, United States",
+        "posted": "2026-12-17",
+        "salary": "$400K\u2013$680K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Security Engineer, Security Incident Response Team (AppSec Focused)",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320174448",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-17"
