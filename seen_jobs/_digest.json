@@ -949,6 +949,21 @@
       "at": "Dec 16 09:51 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4229,6 +4244,24 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "At Google, the Developer AI Research team explores the frontiers of artificial intelligence-assisted and autonomous software development. We combine research expertise in software engineering, formal methods, and machine learning with practical engineering to carry ambitious proj",
+        "job_id": "124635833452896966",
+        "key": "124635833452896966",
+        "location": "San Jose, CA, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Verification Engineering / Agent Safety and Security",
+        "title": "Staff Software Engineer, Verification Engineering, Agent Safety and Security",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/124635833452896966",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-16"
