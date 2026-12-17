@@ -669,6 +669,26 @@
       "at": "Dec 16 04:52 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 05:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:01 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 05:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3261,6 +3281,102 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631567",
+        "key": "10631567",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Data Scientist",
+        "url": "https://www.amazon.jobs/en/jobs/10631567/data-scientist",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631568",
+        "key": "10631568",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Data Scientist, SPX AI Lab, SPX Science",
+        "url": "https://www.amazon.jobs/en/jobs/10631568/data-scientist-spx-ai-lab-spx-science",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631569",
+        "key": "10631569",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Applied Scientist, SPX AI Lab",
+        "url": "https://www.amazon.jobs/en/jobs/10631569/applied-scientist-spx-ai-lab",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622292",
+        "key": "10622292",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 16, 2026",
+        "title": "Software Development Engineer, AWS Config",
+        "url": "https://www.amazon.jobs/en/jobs/10622292/software-development-engineer-aws-config",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031611",
+        "key": "JR2031611",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Linux Kernel Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Linux-Kernel-Engineer_JR2031611",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031173",
+        "key": "JR2031173",
+        "location": "4 Locations",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Cybersecurity Engineer, Incident Commander",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Cybersecurity-Engineer--Incident-Commander_JR2031173",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-16"
