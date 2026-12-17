@@ -734,6 +734,11 @@
       "at": "Dec 16 05:51 PM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 06:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3612,6 +3617,41 @@
         "url": "https://www.metacareers.com/profile/job_details/1606503408178719",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700355-0836",
+        "key": "200700355-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, AI/ML Compute Platform",
+        "url": "https://jobs.apple.com/en-us/details/200700355-0836/senior-software-engineer-ai-ml-compute-platform?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1568520751782493",
+        "key": "1568520751782493",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Security / Technical Security",
+        "title": "Security Engineer, Integrity investigations- Red Team",
+        "url": "https://www.metacareers.com/profile/job_details/1568520751782493",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "meta"
     }
