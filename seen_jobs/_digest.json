@@ -34,6 +34,26 @@
       "at": "Dec 17 08:22 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 08:31 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 08:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:32 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -48,6 +68,38 @@
         "source_posted": "2026-12-17",
         "title": "Senior AI Software Engineer - Applied AI",
         "url": "https://careers.amd.com/careers-home/jobs/105701",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631956",
+        "key": "10631956",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior Salesforce Developer, WW Sustainability",
+        "url": "https://www.amazon.jobs/en/jobs/10631956/senior-salesforce-developer-ww-sustainability",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "105702",
+        "key": "105702",
+        "location": "Boxborough, Massachusetts",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Staff AI Software Engineer - Applied AI",
+        "url": "https://careers.amd.com/careers-home/jobs/105702",
         "work_type": "",
         "years": ""
       },
