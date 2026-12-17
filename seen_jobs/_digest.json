@@ -4824,6 +4824,60 @@
         "years": "8+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "As part of the Finance Data and AI (DnA) team in the CFO organization, the focus is on building secure, scalable, and intelligent solutions that transform financial operations. In this role, you will lead the technical strategy, design, and deployment of end-to-end AI/ML and Agen",
+        "job_id": "80113583987270342",
+        "key": "80113583987270342",
+        "location": "Chicago, IL, USA; +1 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML Engineer",
+        "title": "Staff Business Data Scientist, AI/ML Engineer",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/80113583987270342",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "92746972590416582",
+        "key": "92746972590416582",
+        "location": "New York, NY, USA; +2 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Open Source Supply Chain Security",
+        "title": "Staff Software Engineer, Open Source Supply Chain Security",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/92746972590416582",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Site Reliability Engineering (SRE) combines software and systems engineering to build and run large-scale, massively distributed, fault-tolerant systems. SRE ensures that Google Cloud's services\u2014both our internally critical and our externally-visible systems\u2014have reliability, upt",
+        "job_id": "80431549006127814",
+        "key": "80431549006127814",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Compute Runtimes Site Reliability Engineering",
+        "title": "Staff Site Reliability Engineer, Compute Runtimes Site Reliability Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/80431549006127814",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-16"
