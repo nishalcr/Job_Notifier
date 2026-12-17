@@ -2079,6 +2079,23 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200070605",
+        "key": "1970393557132042",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-17",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-17",
+        "team": "Data Engineering",
+        "title": "Data Engineer II - Data Platform",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132042",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-17"
