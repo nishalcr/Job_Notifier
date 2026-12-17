@@ -219,6 +219,31 @@
       "at": "Dec 17 10:41 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 10:51 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 10:51 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 10:51 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 10:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 10:51 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -776,6 +801,121 @@
         "years": "10+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700456-0157",
+        "key": "200700456-0157",
+        "location": "Austin",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200700456-0157/senior-software-engineer-apple-ads?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632128",
+        "key": "10632128",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Data Engineer I, Veritas, Security Tools Foundation",
+        "url": "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624498",
+        "key": "10624498",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Sr. Business Intelligence Engineer, Sort Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10624498/sr-business-intelligence-engineer-sort-tech",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071671",
+        "key": "1970393557139810",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-17",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-17",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139810",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071575",
+        "key": "1970393557139491",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-17",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-17",
+        "team": "Software Engineering",
+        "title": "Principal Software Development Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139491",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353750",
+        "key": "353750",
+        "location": "Abilene, TX, United States",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Principal Security Systems Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353750",
+        "work_type": "Onsite",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353749",
+        "key": "353749",
+        "location": "Abilene, TX, United States",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Principal Security Systems Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353749",
+        "work_type": "Onsite",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-17"
