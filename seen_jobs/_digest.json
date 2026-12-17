@@ -244,6 +244,16 @@
       "at": "Dec 17 10:51 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 11:01 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 11:01 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -916,6 +926,23 @@
         "years": "11+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149772",
+        "key": "149772",
+        "location": "Multiple Cities",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Security",
+        "title": "Confluent - Senior Application Security Engineer II",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149772",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-17"
