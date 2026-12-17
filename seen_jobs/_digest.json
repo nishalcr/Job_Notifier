@@ -9,8 +9,50 @@
       "at": "Dec 17 08:11 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:21 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 08:22 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 08:22 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 08:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "AMD",
+      "job": {
+        "job_id": "105701",
+        "key": "105701",
+        "location": "Boxborough, Massachusetts",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Senior AI Software Engineer - Applied AI",
+        "url": "https://careers.amd.com/careers-home/jobs/105701",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amd"
+    }
+  ],
   "last_sent": "2026-12-17"
 }
