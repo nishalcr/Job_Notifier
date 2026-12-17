@@ -379,6 +379,11 @@
       "at": "Dec 17 12:51 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 01:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1559,6 +1564,22 @@
         "years": "5+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R123115",
+        "key": "R123115",
+        "location": "3900 N Capital of Texas Hwy, Austin, TX, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Engineer, Front-End Infrastructure / CAD",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Engineer--Front-End-Infrastructure---CAD_R123115",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "samsung"
     }
   ],
   "last_sent": "2026-12-17"
