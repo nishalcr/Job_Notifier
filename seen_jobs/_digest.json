@@ -694,6 +694,21 @@
       "at": "Dec 16 05:12 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 05:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 05:22 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:22 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3411,6 +3426,102 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631460",
+        "key": "10631460",
+        "location": "Irvine, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631451",
+        "key": "10631451",
+        "location": "Irvine, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer, Alexa Personal Agent",
+        "url": "https://www.amazon.jobs/en/jobs/10631451/software-development-engineer-alexa-personal-agent",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631450",
+        "key": "10631450",
+        "location": "Irvine, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Quality Assurance Engineer II, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631450/quality-assurance-engineer-ii-alexa-personal-agents",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631455",
+        "key": "10631455",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior Software Development Engineer, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631455/senior-software-development-engineer-alexa-personal-agents",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631452",
+        "key": "10631452",
+        "location": "Irvine, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631452/software-development-engineer-alexa-personal-agents",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631454",
+        "key": "10631454",
+        "location": "Irvine, California",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Sr. Software Development Engineer, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10631454/sr-software-development-engineer-alexa-personal-agents",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-16"
