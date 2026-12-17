@@ -709,6 +709,11 @@
       "at": "Dec 16 05:22 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 05:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3522,6 +3527,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700325-0240",
+        "key": "200700325-0240",
+        "location": "Austin Metro Area",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Software and Services",
+        "title": "Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform",
+        "url": "https://jobs.apple.com/en-us/details/200700325-0240/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-16"
