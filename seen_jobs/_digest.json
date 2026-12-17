@@ -314,6 +314,21 @@
       "at": "Dec 17 11:41 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 11:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 11:51 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 11:51 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1179,6 +1194,56 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700585-3956",
+        "key": "200700585-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "team": "Software and Services",
+        "title": "Sr. Software Development Engineer, AI & Data Platforms (AiDP)",
+        "url": "https://jobs.apple.com/en-us/details/200700585-3956/sr-software-development-engineer-ai-data-platforms-aidp?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "73610",
+        "key": "73610",
+        "location": "Glendale, KY, United States",
+        "posted": "2026-12-17",
+        "salary": "$99K\u2013$166K",
+        "source_posted": "2026-12-17",
+        "title": "Senior Safety Engineer, Ford Energy",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73610",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44165",
+        "key": "790320171313",
+        "location": "Remote, United States",
+        "posted": "2026-12-17",
+        "salary": "$285K\u2013$415K",
+        "source_posted": "",
+        "team": "Netflix Games Studio",
+        "title": "Principle Game Engineer - ISX",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320171313",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-17"
