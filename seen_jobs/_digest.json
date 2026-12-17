@@ -799,6 +799,16 @@
       "at": "Dec 16 07:11 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:21 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:21 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3896,6 +3906,38 @@
         "years": "2+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630424",
+        "key": "10630424",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer II, EBS Snapshots",
+        "url": "https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353689",
+        "key": "353689",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-17",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-11",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353689",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-16"
