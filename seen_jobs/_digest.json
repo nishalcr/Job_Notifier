@@ -1004,6 +1004,31 @@
       "at": "Dec 16 10:40 PM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 10:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:51 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 10:51 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4334,6 +4359,42 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our mission is to protect user privacy through timely and innovative incident response, communication, and remediation. You will join a high-caliber team of experienced responders dedicated to safeguarding Alphabet and its users globally. Individual pay is determined by factors i",
+        "job_id": "127802426940891846",
+        "key": "127802426940891846",
+        "location": "New York, NY, USA; +1 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Privacy Incidents and Incident Communications Responder",
+        "title": "Privacy Engineer III, Privacy Incidents and Incident Communications Responder",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/127802426940891846",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Google Cloud Platform team helps customers transform and build what's next for their business \u2014 all with technology built in the cloud. Our products are developed for security, reliability and scalability, running the full stack from infrastructure to applications to devices",
+        "job_id": "75549236342465222",
+        "key": "75549236342465222",
+        "location": "San Francisco, CA, USA; +1 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Cloud",
+        "title": "Principal Architect, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/75549236342465222",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-16"
