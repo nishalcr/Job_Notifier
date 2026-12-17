@@ -429,6 +429,11 @@
       "at": "Dec 17 01:31 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 01:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1822,6 +1827,77 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354634",
         "work_type": "",
         "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1128473",
+        "key": "R1128473",
+        "location": "Work at Home, Texas, United States",
+        "posted": "2026-12-17",
+        "salary": "$118K\u2013$237K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Staff Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1128473/Staff-Software-Development-Engineer",
+        "work_type": "Hybrid",
+        "years": "7\u201310 yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1134521",
+        "key": "R1134521",
+        "location": "525 West Monroe Street, Chicago, Illinois,United States",
+        "posted": "2026-12-17",
+        "salary": "$79K\u2013$159K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Software Development Engineer - Operational Analytics",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1134521/Software-Development-Engineer-Operational-Analytics",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149320",
+        "key": "149320",
+        "location": "Dallas, US",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Application Developer-Oracle eBS",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149320",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354256",
+        "key": "354256",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-17",
+        "salary": "$135K\u2013$306K",
+        "source_posted": "2026-12-16",
+        "title": "Lead Principal Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354256",
+        "work_type": "",
+        "years": "10+ yrs"
       },
       "slug": "oracle"
     }
