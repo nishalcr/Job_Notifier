@@ -814,6 +814,21 @@
       "at": "Dec 16 07:31 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 16 07:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:41 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 07:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3959,6 +3974,23 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
+        "key": "598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
+        "location": "US-CA-Menlo Park; +2 more",
+        "posted": "2026-12-17",
+        "salary": "$236K\u2013$339K",
+        "source_posted": "2026-12-17",
+        "team": "Engineering",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/598fc9c7-9d2d-4b94-8557-80b3cdfd76d3",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "snowflake"
     }
   ],
   "last_sent": "2026-12-16"
