@@ -164,6 +164,26 @@
       "at": "Dec 17 09:42 AM",
       "company": "AMD",
       "message": "Broken for 3 consecutive runs. Last error: Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: */*\n    - accept-encoding: gzip,deflate,br\n"
+    },
+    {
+      "at": "Dec 17 10:01 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 10:01 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 10:01 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 10:02 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -496,6 +516,54 @@
         "years": "5\u20137 yrs"
       },
       "slug": "goldman-sachs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632069",
+        "key": "10632069",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Research Scientist II, PXT Central Science",
+        "url": "https://www.amazon.jobs/en/jobs/10632069/research-scientist-ii-pxt-central-science",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75938",
+        "key": "75938",
+        "location": "Allen Park, MI, United States",
+        "posted": "2026-12-17",
+        "salary": "$115K\u2013$193K",
+        "source_posted": "2026-12-17",
+        "title": "Senior Embedded Software Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75938",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354596",
+        "key": "354596",
+        "location": "United States",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Principal Core Infrastructure Engineer, Media Services",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354596",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-17"
