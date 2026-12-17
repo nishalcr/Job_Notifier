@@ -209,6 +209,16 @@
       "at": "Dec 17 10:31 AM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 10:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 10:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -686,6 +696,86 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632116",
+        "key": "10632116",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Software Development Engineer, Agentic AI, Velocity Labs",
+        "url": "https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10626519",
+        "key": "10626519",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 10, 2026",
+        "title": "Software Dev Engineer II, Sort Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10626519/software-dev-engineer-ii-sort-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10624500",
+        "key": "10624500",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "December 9, 2026",
+        "title": "Software Dev Engineer II, Sort Tech",
+        "url": "https://www.amazon.jobs/en/jobs/10624500/software-dev-engineer-ii-sort-tech",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032109",
+        "key": "JR2032109",
+        "location": "3 Locations",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Systems Software Engineer, CUDA Driver - Multi-Node and Memory Model",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer--CUDA-Driver---Multi-Node-and-Memory-Model_JR2032109",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018117",
+        "key": "26018117",
+        "location": "Phoenix, AZ, United States; +2 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Staff - Software Engineer",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018117",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-17"
