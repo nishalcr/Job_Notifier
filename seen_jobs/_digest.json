@@ -1684,6 +1684,11 @@
       "at": "Dec 17 07:41 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 07:51 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -5340,6 +5345,22 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354011",
+        "key": "354011",
+        "location": "West Jordan, UT, United States; +1 more",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Principal Planning & Deployment Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354011",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-16"
