@@ -889,6 +889,16 @@
       "at": "Dec 16 08:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 08:41 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 16 08:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4084,6 +4094,24 @@
         "years": "3+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "118208088476918470",
+        "key": "118208088476918470",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-17",
+        "salary": "",
+        "source_posted": "",
+        "team": "Applied ML Modeling / Google Store/Google Fi",
+        "title": "Senior Software Engineer, Applied ML Modeling, Google Store/Google Fi",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/118208088476918470",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-16"
