@@ -419,6 +419,26 @@
       "at": "Dec 18 01:31 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 01:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 01:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 01:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 01:42 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1861,6 +1881,54 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354519",
         "work_type": "",
         "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633563",
+        "key": "10633563",
+        "location": "New York, New York",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Data Engineer I, Advertising Demand Enablement & Product Ops (DEPO)",
+        "url": "https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008028",
+        "key": "R1008028",
+        "location": "3 Locations",
+        "posted": "2026-12-18",
+        "salary": "$162K\u2013$201K",
+        "source_posted": "Posted Today",
+        "title": "Principal, Data Science - AI for Data and Assessment",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal--Data-Science---AI-for-Data-and-Assessment_R1008028-1",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354183",
+        "key": "354183",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-18",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-16",
+        "title": "Principal Core Infrastructure Engineer, AI Networking",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354183",
+        "work_type": "",
+        "years": "7+ yrs"
       },
       "slug": "oracle"
     }
