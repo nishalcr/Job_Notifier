@@ -314,6 +314,26 @@
       "at": "Dec 18 12:11 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 12:20 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 12:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:21 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1405,6 +1425,38 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031691",
+        "key": "JR2031691",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI Factory Commissioning Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Commissioning-Engineer_JR2031691",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031275",
+        "key": "JR2031275",
+        "location": "6 Locations",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "DSX Delivery Supply Chain Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/DSX-Delivery-Supply-Chain-Engineer_JR2031275",
+        "work_type": "",
+        "years": "16+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-18"
