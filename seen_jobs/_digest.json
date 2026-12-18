@@ -474,6 +474,21 @@
       "at": "Dec 18 02:21 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:32 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2306,6 +2321,87 @@
         "years": "12+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633721",
+        "key": "10633721",
+        "location": "Austin, Texas",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+        "url": "https://www.amazon.jobs/en/jobs/10633721/software-development-engineer-measurement-ad-tech-and-data-science-mads",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8502159",
+        "key": "8502159",
+        "location": "United States - Remote",
+        "posted": "2026-12-18",
+        "salary": "$160K\u2013$235K",
+        "source_posted": "2026-12-18",
+        "title": "Senior Security Engineer, Proactive Security - Platform",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502159",
+        "work_type": "Remote",
+        "years": "6+ yrs"
+      },
+      "slug": "doordash"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "76002",
+        "key": "76002",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-18",
+        "salary": "$116K\u2013$218K",
+        "source_posted": "2026-12-18",
+        "title": "Lead Systems Engineer: Platform - Defense",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76002",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Snowflake",
+      "job": {
+        "job_id": "2b0155a2-5491-4451-b2fa-5a4354d87e68",
+        "key": "2b0155a2-5491-4451-b2fa-5a4354d87e68",
+        "location": "US-CA-Menlo Park; +4 more",
+        "posted": "2026-12-18",
+        "salary": "$87K\u2013$114K",
+        "source_posted": "2026-12-18",
+        "team": "Solution Engineering",
+        "title": "Associate Account Engineer",
+        "url": "https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "snowflake"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353687",
+        "key": "353687",
+        "location": "Seattle, WA, United States",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Senior Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353687",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
