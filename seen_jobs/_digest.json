@@ -1809,6 +1809,26 @@
       "at": "Dec 18 07:21 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:31 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:31 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:31 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4758,6 +4778,25 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1131665",
+        "key": "R1131665",
+        "location": "Available in 49 locations",
+        "posted": "2026-12-18",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Principal Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1131665/Principal-Software-Development-Engineer",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2026-12-17"
