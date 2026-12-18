@@ -3092,6 +3092,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631444",
+        "key": "10631444",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government",
+        "url": "https://www.amazon.jobs/en/jobs/10631444/forward-deployed-engineer-fde-aws-forward-deployed-engineering-us-government",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632743",
+        "key": "10632743",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632742",
+        "key": "10632742",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10632742/software-development-engineer-leo-telemetry-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-17"
