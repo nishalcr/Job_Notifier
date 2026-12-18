@@ -184,6 +184,26 @@
       "at": "Dec 18 10:22 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:31 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:31 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -539,6 +559,138 @@
         "years": "8+ yrs"
       },
       "slug": "adobe"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633449",
+        "key": "10633449",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Senior Business Intelligence Engineer, Supply Chain Execution",
+        "url": "https://www.amazon.jobs/en/jobs/10633449/senior-business-intelligence-engineer-supply-chain-execution",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1120898",
+        "key": "R1120898",
+        "location": "IRL - Galway",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Software-Development-Engineer_R1120898",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1124609",
+        "key": "R1124609",
+        "location": "IRL - Galway",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Software-Development-Engineer_R1124609",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1101189332938258",
+        "key": "1101189332938258",
+        "location": "Austin, TX",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA / Facebook",
+        "title": "Systems Integration Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/1101189332938258",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031089",
+        "key": "JR2031089",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Integration and Test Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Integration-and-Test-Engineer_JR2031089",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3172113",
+        "key": "3172113",
+        "location": "Spring, Texas, United States",
+        "posted": "2026-12-18",
+        "salary": "$106K\u2013$150K",
+        "source_posted": "Posted Today",
+        "title": "PC Performance Engineer for Agentic AI Box",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1",
+        "work_type": "",
+        "years": "7\u201310 yrs"
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071685",
+        "key": "1970393557139860",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-18",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer - Microsoft Edge, AI Experiences",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139860",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071686",
+        "key": "1970393557139882",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-18",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Microsoft Edge, AI Experiences",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139882",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-18"
