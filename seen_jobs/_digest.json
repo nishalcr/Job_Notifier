@@ -1469,6 +1469,31 @@
       "at": "Dec 18 02:51 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 03:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:11 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 03:11 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 03:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:11 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4264,6 +4289,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/109200545624793798",
         "work_type": "Onsite",
         "years": "6+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "72784720512852678",
+        "key": "72784720512852678",
+        "location": "Reston, VA, USA; +7 more",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Security Engineering / GTIG",
+        "title": "Tech Strategy Lead, Security Engineering, GTIG",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/72784720512852678",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "134946709900796614",
+        "key": "134946709900796614",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Mobile (Android) / Photos Backup Ecosystems Integrations",
+        "title": "Staff Software Engineer, Mobile (Android), Photos Backup Ecosystems Integrations",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/134946709900796614",
+        "work_type": "",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
