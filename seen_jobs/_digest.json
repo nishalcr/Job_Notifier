@@ -639,6 +639,21 @@
       "at": "Dec 18 04:12 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 04:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3012,6 +3027,70 @@
         "years": "8+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373317",
+        "key": "JR373317",
+        "location": "California - San Francisco",
+        "posted": "2026-12-18",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering LMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS_JR373317",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2034177",
+        "key": "2034177",
+        "location": "3 Locations",
+        "posted": "2026-12-18",
+        "salary": "$166K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Leader",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Francisco-California-US/Software-Engineering-Technical-Leader_2034177",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354355",
+        "key": "354355",
+        "location": "CA, United States; +1 more",
+        "posted": "2026-12-18",
+        "salary": "$86K\u2013$210K",
+        "source_posted": "2026-12-16",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354355",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353675",
+        "key": "353675",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-18",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-11",
+        "title": "Principal Security Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353675",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
