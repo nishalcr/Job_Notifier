@@ -2785,6 +2785,54 @@
         "years": "11\u201312 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630472",
+        "key": "10630472",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 17, 2026",
+        "title": "Senior Software Engineer, Requirements, Amazon LEO, D2D Software",
+        "url": "https://www.amazon.jobs/en/jobs/10630472/senior-software-engineer-requirements-amazon-leo-d2d-software",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351612",
+        "key": "351612",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-18",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-11-25",
+        "title": "Principal Core Infrastructure Engineer - Nashville",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351612",
+        "work_type": "",
+        "years": "7\u20138 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351617",
+        "key": "351617",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-18",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-11-25",
+        "title": "Senior Core Infrastructure Engineer- Nashville",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351617",
+        "work_type": "",
+        "years": "4\u20135 yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-17"
