@@ -49,6 +49,21 @@
       "at": "Dec 18 08:41 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:51 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:51 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -99,6 +114,54 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631489",
+        "key": "10631489",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Amazon Knowledge Grap Weather & Partner Integrations",
+        "url": "https://www.amazon.jobs/en/jobs/10631489/software-development-engineer-amazon-knowledge-grap-weather-partner-integrations",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007411",
+        "key": "R1007411",
+        "location": "Chicago, IL",
+        "posted": "2026-12-18",
+        "salary": "$179K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Network-Engineer-4_R1007411-1",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354734",
+        "key": "354734",
+        "location": "United States",
+        "posted": "2026-12-18",
+        "salary": "$88K\u2013$210K",
+        "source_posted": "2026-12-18",
+        "title": "Senior Platform Software Engineer \u2013 Oracle Health | US Citizens & Green Card Holders Only",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354734",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
