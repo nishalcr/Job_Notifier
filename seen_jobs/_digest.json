@@ -459,6 +459,21 @@
       "at": "Dec 18 02:11 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 02:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 02:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2177,6 +2192,120 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633461",
+        "key": "10633461",
+        "location": "Detroit, Michigan",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer II, Business Data Technologies - Huron",
+        "url": "https://www.amazon.jobs/en/jobs/10633461/software-development-engineer-ii-business-data-technologies-huron",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632618",
+        "key": "10632618",
+        "location": "New York, New York",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Applied Scientist- Robotics/AI Motor, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10632618/applied-scientist-robotics-ai-motor-fauna",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632617",
+        "key": "10632617",
+        "location": "New York, New York",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Senior Applied Scientist- Robotics/AI Motor, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10632617/senior-applied-scientist-robotics-ai-motor-fauna",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632620",
+        "key": "10632620",
+        "location": "New York, New York",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Sr Software Engineer- Simulation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10632620/sr-software-engineer-simulation-fauna",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632619",
+        "key": "10632619",
+        "location": "New York, New York",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Sr Software Engineer- Simulation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10632619/sr-software-engineer-simulation-fauna",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1131854",
+        "key": "R1131854",
+        "location": "TX - Work from home",
+        "posted": "2026-12-18",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Development Engineer (.Net , C#)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Work-from-home/Senior-Software-Development-Engineer--Net---C--_R1131854",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "40971377985809315",
+        "key": "40971377985809315",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Washington, DC / Security",
+        "title": "Security Engineer",
+        "url": "https://www.metacareers.com/profile/job_details/40971377985809315",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-18"
