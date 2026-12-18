@@ -2963,6 +2963,55 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633790",
+        "key": "10633790",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, CLOS Fabric Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10633790/software-development-engineer-clos-fabric-engineering",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373270",
+        "key": "JR373270",
+        "location": "California - San Francisco",
+        "posted": "2026-12-18",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Forward Deployed Engineer Senior",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071096",
+        "key": "1970393557138228",
+        "location": "Mountain View, California; +1 more",
+        "posted": "2026-12-18",
+        "salary": "$166K\u2013$331K",
+        "source_posted": "2026-12-18",
+        "team": "Software Engineering",
+        "title": "Principal Architect",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138228",
+        "work_type": "Onsite",
+        "years": "8+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-18"
