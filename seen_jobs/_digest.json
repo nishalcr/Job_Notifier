@@ -224,6 +224,11 @@
       "at": "Dec 18 10:52 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:01 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1018,6 +1023,90 @@
         "years": "11+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701690-0836",
+        "key": "200701690-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Software and Services",
+        "title": "Senior Architect - Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200701690-0836/senior-architect-apple-ads?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701690-2459",
+        "key": "200701690-2459",
+        "location": "New York City",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Software and Services",
+        "title": "Senior Architect - Apple Ads",
+        "url": "https://jobs.apple.com/en-us/details/200701690-2459/senior-architect-apple-ads?team=SFTWR",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633428",
+        "key": "10633428",
+        "location": "Nashville, Tennessee",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer II, SWA-TNT",
+        "url": "https://www.amazon.jobs/en/jobs/10633428/software-development-engineer-ii-swa-tnt",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633425",
+        "key": "10633425",
+        "location": "Nashville, Tennessee",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer \u2013 Amazon Transportation",
+        "url": "https://www.amazon.jobs/en/jobs/10633425/software-development-engineer-amazon-transportation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "184738",
+        "key": "184738",
+        "location": "Dallas, United States",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:",
+        "title": "The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:",
+        "url": "https://higher.gs.com/roles/184738",
+        "work_type": "Onsite",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-18"
