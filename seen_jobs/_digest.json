@@ -204,6 +204,16 @@
       "at": "Dec 18 10:31 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 10:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 10:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -687,6 +697,215 @@
         "team": "Software Engineering",
         "title": "Senior Software Engineer - Microsoft Edge, AI Experiences",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557139882",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633456",
+        "key": "10633456",
+        "location": "Cupertino, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
+        "url": "https://www.amazon.jobs/en/jobs/10633456/ml-kernel-performance-engineer-aws-neuron-annapurna-labs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633464",
+        "key": "10633464",
+        "location": "New York, New York",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10633464/software-development-engineer",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1120883",
+        "key": "R1120883",
+        "location": "IRL - Galway",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Senior-Software-Development-Engineer_R1120883",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031816",
+        "key": "2031816",
+        "location": "Austin, Texas, US",
+        "posted": "2026-12-18",
+        "salary": "$152K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Leader - ThousandEyes (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Software-Engineering-Technical-Leader---ThousandEyes--Remote-_2031816",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031817",
+        "key": "2031817",
+        "location": "Austin, Texas, US",
+        "posted": "2026-12-18",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - ThousandEyes (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Senior-Software-Engineer---ThousandEyes--Remote-_2031817",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032797",
+        "key": "2032797",
+        "location": "14 Locations",
+        "posted": "2026-12-18",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Software-Engineer_2032797",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031818",
+        "key": "2031818",
+        "location": "Austin, Texas, US",
+        "posted": "2026-12-18",
+        "salary": "$129K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer - ThousandEyes (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Software-Engineer---ThousandEyes--Remote-_2031818",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2031815",
+        "key": "2031815",
+        "location": "Austin, Texas, US",
+        "posted": "2026-12-18",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - ThousandEyes (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Senior-Software-Engineer---ThousandEyes--Remote-_2031815",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2034538",
+        "key": "2034538",
+        "location": "McLean, Virginia, US",
+        "posted": "2026-12-18",
+        "salary": "$161K\u2013$265K",
+        "source_posted": "Posted Today",
+        "title": "Technical Architect, Value Platforms - Splunk (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/McLean-Virginia-US/Technical-Architect--Value-Platforms---Splunk--Remote-_2034538-1",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2026500",
+        "key": "2026500",
+        "location": "19 Locations",
+        "posted": "2026-12-18",
+        "salary": "$129K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Full Stack Software Engineer, Dashboard",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Chicago-Illinois-US/Full-Stack-Software-Engineer--Dashboard_2026500",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032671",
+        "key": "2032671",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer_2032671-1",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2030909",
+        "key": "2030909",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Yesterday",
+        "title": "IT Software Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/IT-Software-Engineer_2030909",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071498",
+        "key": "1970393557139253",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-18",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139253",
         "work_type": "Onsite",
         "years": "4+ yrs"
       },
