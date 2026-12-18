@@ -164,6 +164,26 @@
       "at": "Dec 18 10:11 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 10:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:22 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -423,6 +443,102 @@
         "years": ""
       },
       "slug": "samsung"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633441",
+        "key": "10633441",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Applied Scientist, Manipulation, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633435",
+        "key": "10633435",
+        "location": "Nashville, Tennessee",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "EDI Engineer, Amazon Supply Chain Services",
+        "url": "https://www.amazon.jobs/en/jobs/10633435/edi-engineer-amazon-supply-chain-services",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1121675",
+        "key": "R1121675",
+        "location": "IRL - Galway",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Software-Development-Engineer_R1121675",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1120872",
+        "key": "R1120872",
+        "location": "IRL - Galway",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Software-Development-Engineer_R1120872",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1132437",
+        "key": "R1132437",
+        "location": "CA - Work from home",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CA---Work-from-home/Software-Development-Engineer_R1132437",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R174290",
+        "key": "R174290",
+        "location": "Chicago",
+        "posted": "2026-12-18",
+        "salary": "$109K\u2013$184K",
+        "source_posted": "Posted Today",
+        "title": "Senior Learning Architect",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Chicago/Senior-Learning-Architect_R174290",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-18"
