@@ -1515,6 +1515,38 @@
         "years": ""
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629328",
+        "key": "10629328",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Amazon Leo Embedded Platform SW",
+        "url": "https://www.amazon.jobs/en/jobs/10629328/software-development-engineer-amazon-leo-embedded-platform-sw",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Reddit",
+      "job": {
+        "job_id": "8501777",
+        "key": "8501777",
+        "location": "Remote - United States",
+        "posted": "2026-12-18",
+        "salary": "$180K\u2013$252K",
+        "source_posted": "2026-12-18",
+        "title": "Senior Business Engineer - Ads",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8501777",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "reddit"
     }
   ],
   "last_sent": "2026-12-18"
