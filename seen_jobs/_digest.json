@@ -654,6 +654,16 @@
       "at": "Dec 18 04:31 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3124,6 +3134,54 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032022",
+        "key": "JR2032022",
+        "location": "US, CA, Remote",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Software-Engineer--Fault-Tolerant-Quantum-Computing_JR2032022",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3159497",
+        "key": "3159497",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "[Agentic AI] Software Engineering - Distributed Agentic AI Systems",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States/Software-Engineering---Distributed-Agentic-AI-Systems_3159497-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "hp"
+    },
+    {
+      "company": "HP",
+      "job": {
+        "job_id": "3170261",
+        "key": "3170261",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$131K\u2013$205K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering - Distributed Agentic AI Systems",
+        "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States/Software-Engineering---Distributed-Agentic-AI-Systems_3170261-1",
+        "work_type": "",
+        "years": "7\u201310 yrs"
+      },
+      "slug": "hp"
     }
   ],
   "last_sent": "2026-12-18"
