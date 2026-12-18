@@ -489,6 +489,26 @@
       "at": "Dec 18 02:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 02:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 02:41 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:41 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2398,6 +2418,185 @@
         "source_posted": "2026-12-18",
         "title": "Senior Security Engineer",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353687",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633738",
+        "key": "10633738",
+        "location": "San Francisco, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+        "url": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633736",
+        "key": "10633736",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Dev Engineer - II, AZA",
+        "url": "https://www.amazon.jobs/en/jobs/10633736/software-dev-engineer-ii-aza",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633735",
+        "key": "10633735",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Dev Engineer - II, AZA",
+        "url": "https://www.amazon.jobs/en/jobs/10633735/software-dev-engineer-ii-aza",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633734",
+        "key": "10633734",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Dev Engineer - II, AZA",
+        "url": "https://www.amazon.jobs/en/jobs/10633734/software-dev-engineer-ii-aza",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633733",
+        "key": "10633733",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Dev Engineer - II, AtoZ Nexus Team",
+        "url": "https://www.amazon.jobs/en/jobs/10633733/software-dev-engineer-ii-atoz-nexus-team",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633731",
+        "key": "10633731",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Senior Software Development Engineer, AZA",
+        "url": "https://www.amazon.jobs/en/jobs/10633731/senior-software-development-engineer-aza",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633727",
+        "key": "10633727",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer - Apache Flink Engineer, Amazon Managed Service for Apache Flink",
+        "url": "https://www.amazon.jobs/en/jobs/10633727/software-development-engineer-apache-flink-engineer-amazon-managed-service-for-apache-flink",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1460936037111355",
+        "key": "1460936037111355",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / New York, NY / AI Infrastructure",
+        "title": "Software Engineer, AI Kernels & Performance Optimization \u2014 MTIA Software (Technical Leadership)",
+        "url": "https://www.metacareers.com/profile/job_details/1460936037111355",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "76016",
+        "key": "76016",
+        "location": "Dearborn, MI, United States",
+        "posted": "2026-12-18",
+        "salary": "$99K\u2013$166K",
+        "source_posted": "2026-12-18",
+        "title": "Structures Design and Release Engineer, Primary Structure - Defense",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76016",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44197",
+        "key": "790320199894",
+        "location": "Remote, United States",
+        "posted": "2026-12-18",
+        "salary": "$250K\u2013$413K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer 4 - Data Foundations",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320199894",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "netflix"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354153",
+        "key": "354153",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354153",
         "work_type": "",
         "years": "8+ yrs"
       },
