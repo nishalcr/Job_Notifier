@@ -604,6 +604,21 @@
       "at": "Dec 18 03:51 PM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 04:01 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 04:02 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:02 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2894,6 +2909,40 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the Team Earners (drivers and couriers) are an integral part of Uber\u2019s multi sided marketplace. They provide the time and the means to move people and things. Importantly, they enable the connection between the physical and digital world to make the movement happen at the p",
+        "job_id": "304685",
+        "key": "304685",
+        "location": "San Francisco, California; +3 more",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Engineer",
+        "title": "Machine Learning Engineer II",
+        "url": "https://jobs.uber.com/en/jobs/304685/",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032213",
+        "key": "JR2032213",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Physical AI Data Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Physical-AI-Data-Engineer_JR2032213",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-18"
