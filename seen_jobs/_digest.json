@@ -1429,6 +1429,21 @@
       "at": "Dec 18 02:31 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 02:42 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 02:42 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4208,6 +4223,24 @@
         "years": "8+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Google Cloud Consulting Professional Services team guides customers through the moments that matter most in their cloud journey to help businesses thrive. We help customers transform and evolve their business through the use of Google\u2019s global network, web-scale data centers,",
+        "job_id": "109200545624793798",
+        "key": "109200545624793798",
+        "location": "Austin, TX, USA; +7 more",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "TPU/GPU",
+        "title": "Cloud Platforms and Infrastructure Engineer, TPU/GPU",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/109200545624793798",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-17"
