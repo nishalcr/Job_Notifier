@@ -574,6 +574,31 @@
       "at": "Dec 18 03:31 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 03:40 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 03:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2764,6 +2789,70 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633785",
+        "key": "10633785",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Dev Engineer, Product Knowledge Store",
+        "url": "https://www.amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632509",
+        "key": "10632509",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Data Engineer II, Advertising & Marketing Performance Intelligence",
+        "url": "https://www.amazon.jobs/en/jobs/10632509/data-engineer-ii-advertising-marketing-performance-intelligence",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139520",
+        "key": "R0139520",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$160K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Data-Scientist_R0139520-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139692",
+        "key": "R0139692",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-18",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Backend Engineer - Java",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139692",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-18"
