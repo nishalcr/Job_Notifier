@@ -244,6 +244,16 @@
       "at": "Dec 18 11:12 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 11:21 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 11:21 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1154,6 +1164,87 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633341",
+        "key": "10633341",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Engineer- AI/ML, Amazon Neuron Training",
+        "url": "https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633507",
+        "key": "10633507",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer II, ML Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10633507/software-development-engineer-ii-ml-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633509",
+        "key": "10633509",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer II, ML Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10633509/software-development-engineer-ii-ml-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633506",
+        "key": "10633506",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer II, ML Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10633506/software-development-engineer-ii-ml-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071676",
+        "key": "1970393557139818",
+        "location": "Redmond, Washington; +4 more",
+        "posted": "2026-12-18",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-18",
+        "team": "Firmware Engineering",
+        "title": "Principal Firmware Architect",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139818",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-18"
