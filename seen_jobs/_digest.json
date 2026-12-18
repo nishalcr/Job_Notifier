@@ -334,6 +334,16 @@
       "at": "Dec 18 12:21 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:32 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1457,6 +1467,54 @@
         "years": "16+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632435",
+        "key": "10632435",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Applied Scientist, Sales AI",
+        "url": "https://www.amazon.jobs/en/jobs/10632435/applied-scientist-sales-ai",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1126983",
+        "key": "R1126983",
+        "location": "TN - Franklin",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer (.NET/Python)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TN---Franklin/Software-Development-Engineer--NET-Python-_R1126983",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR372588",
+        "key": "JR372588",
+        "location": "California - San Francisco",
+        "posted": "2026-12-18",
+        "salary": "$197K\u2013$401K",
+        "source_posted": "Posted Today",
+        "title": "Performance Architect, Distributed Database Systems",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Performance-Architect--Distributed-Database-Systems_JR372588",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-18"
