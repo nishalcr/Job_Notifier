@@ -139,6 +139,21 @@
       "at": "Dec 18 09:51 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 10:01 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 10:01 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -314,6 +329,54 @@
         "source_posted": "2026-12-18",
         "title": "Principal Software Engineer, Core Infrastructure - Nashville",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351327",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633411",
+        "key": "10633411",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Senior SDE, OpenSearch, AWS OpenSearch",
+        "url": "https://www.amazon.jobs/en/jobs/10633411/senior-sde-opensearch-aws-opensearch",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8500235",
+        "key": "8500235",
+        "location": "United States - Remote",
+        "posted": "2026-12-18",
+        "salary": "$83K\u2013$122K",
+        "source_posted": "2026-12-18",
+        "title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "doordash"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "351326",
+        "key": "351326",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-18",
+        "salary": "$106K\u2013$235K",
+        "source_posted": "2026-12-18",
+        "title": "Principal Software Engineer, Platform - Nashville",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351326",
         "work_type": "Hybrid",
         "years": "7+ yrs"
       },
