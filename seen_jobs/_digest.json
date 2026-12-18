@@ -724,6 +724,11 @@
       "at": "Dec 17 05:31 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 05:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2973,6 +2978,23 @@
         "years": "4\u20137 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701108-0836",
+        "key": "200701108-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Software and Services",
+        "title": "Secure Systems Engineer - Platform Architecture",
+        "url": "https://jobs.apple.com/en-us/details/200701108-0836/secure-systems-engineer-platform-architecture?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-17"
