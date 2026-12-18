@@ -374,6 +374,16 @@
       "at": "Dec 18 01:01 PM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 01:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 01:11 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1672,6 +1682,22 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353993",
         "work_type": "",
         "years": "12+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "343183",
+        "key": "343183",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-18",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-18",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343183",
+        "work_type": "",
+        "years": "8+ yrs"
       },
       "slug": "oracle"
     }
