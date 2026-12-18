@@ -17,11 +17,9 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
-  "cvs_wd": {
-    "broken_since": "2026-12-18T04:11:01+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "disney": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "hp": {
     "broken_since": "2026-12-18T05:01:32+00:00",
@@ -41,15 +39,11 @@
     "last_error": "Error on page 1: Oracle API request failed with status 302",
     "status": "broken"
   },
-  "nvidia": {
-    "broken_since": "2026-12-18T05:01:29+00:00",
+  "paloalto": {
+    "broken_since": "2026-12-18T05:11:48+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
-  },
-  "paloalto": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "paypal": {
     "broken_since": "2026-12-18T04:02:07+00:00",
