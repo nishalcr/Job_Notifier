@@ -1339,6 +1339,16 @@
       "at": "Dec 18 01:31 AM",
       "company": "Cisco",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 01:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 01:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3992,6 +4002,78 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/122834489809216198",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "85816132325253830",
+        "key": "85816132325253830",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Content Ranking",
+        "title": "Senior Software Engineer, AI/ML, Content Ranking",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/85816132325253830",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "143540492783493830",
+        "key": "143540492783493830",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/Machine Learning / Ask Advisor Sales",
+        "title": "Software Engineering, AI/Machine Learning, Ask Advisor Sales",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/143540492783493830",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "116061498182116038",
+        "key": "116061498182116038",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Search Ads and Ads on Google Experience",
+        "title": "Senior ML Software Engineer, Search Ads and Ads on Google Experience",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116061498182116038",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Ads Metrics is the Data Science team for Search Ads. Our mission is to enable high-stakes product decisions through rigorous analyses and powerful analysis methods. As part of SAGE (Search Ads and Google Experiences), we work closely with the engineering teams around us to manage",
+        "job_id": "73519194280207046",
+        "key": "73519194280207046",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Ads Metrics",
+        "title": "Research Data Scientist, Ads Metrics",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/73519194280207046",
+        "work_type": "",
+        "years": "3+ yrs"
       },
       "slug": "google"
     }
