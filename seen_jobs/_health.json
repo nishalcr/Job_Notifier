@@ -11,6 +11,10 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
+  "cisco": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "disney": {
     "broken_since": "2026-12-18T23:01:54+00:00",
     "consecutive_failures": 3,
@@ -47,6 +51,10 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
+  "redhat": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "samsung": {
     "broken_since": "2026-12-18T21:21:14+00:00",
     "consecutive_failures": 3,
@@ -58,5 +66,9 @@
     "consecutive_failures": 3,
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
+  },
+  "yahoo": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   }
 }

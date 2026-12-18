@@ -3091,6 +3091,39 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701048-0836",
+        "key": "200701048-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Software and Services",
+        "title": "Machine Learning Research Engineer, Siri Agent Modeling",
+        "url": "https://jobs.apple.com/en-us/details/200701048-0836/machine-learning-research-engineer-siri-agent-modeling?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633825",
+        "key": "10633825",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Sr. Applied Scientist, Amazon Customer Service",
+        "url": "https://www.amazon.jobs/en/jobs/10633825/sr-applied-scientist-amazon-customer-service",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-18"
