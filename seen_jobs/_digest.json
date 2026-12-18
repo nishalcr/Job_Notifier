@@ -1931,6 +1931,40 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10508336",
+        "key": "10508336",
+        "location": "Cupertino, California",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10508336/software-development-engineer",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1133607676345910",
+        "key": "1133607676345910",
+        "location": "Redmond, WA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Burlingame, CA / AR/VR",
+        "title": "Software Engineer, Machine Learning",
+        "url": "https://www.metacareers.com/profile/job_details/1133607676345910",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-18"
