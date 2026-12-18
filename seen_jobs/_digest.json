@@ -704,6 +704,11 @@
       "at": "Dec 17 05:12 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 17 05:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2887,6 +2892,23 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44172",
+        "key": "790320175578",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Software Engineer L4, Media Infra Systems & Observability",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320175578",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-17"
