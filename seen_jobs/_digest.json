@@ -929,6 +929,16 @@
       "at": "Dec 17 08:41 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 08:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3486,6 +3496,38 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025492",
+        "key": "JR-025492",
+        "location": "Santa Clara, United States of America",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Principal Software Engineer (App-ID Research and Engineering)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Principal-Software-Engineer--App-ID-Research-and-Engineering-_JR-025492",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025486",
+        "key": "JR-025486",
+        "location": "Santa Clara, United States of America",
+        "posted": "2026-12-18",
+        "salary": "$172K\u2013$278K",
+        "source_posted": "Posted Today",
+        "title": "Principal Security Researcher (App-ID Research)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Principal-Security-Researcher--App-ID-Research-_JR-025486",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-17"
