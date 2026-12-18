@@ -1,5 +1,33 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 18 08:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:11 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R249534",
+        "key": "R249534",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$101K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Analyst - Commercial Deposit Analytics",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Deposit-Analytics_R249534-2",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    }
+  ],
   "last_sent": "2026-12-18"
 }
