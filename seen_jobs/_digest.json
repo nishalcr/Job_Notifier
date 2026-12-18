@@ -1549,6 +1549,16 @@
       "at": "Dec 18 04:01 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 04:11 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4380,6 +4390,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/134946709900796614",
         "work_type": "",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google is proud to boast a network that provides service to millions of Internet users around the world. The Network Engineering team is responsible for operating that network reliably and at scale. As a member of the team, you have a direct impact on design and feature enhanceme",
+        "job_id": "138182984938201798",
+        "key": "138182984938201798",
+        "location": "Austin, TX, USA; +2 more",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Enterprise Network",
+        "title": "Senior Network Security Engineer, Google Enterprise Network",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/138182984938201798",
+        "work_type": "",
+        "years": "6+ yrs"
       },
       "slug": "google"
     }
