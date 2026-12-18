@@ -344,6 +344,31 @@
       "at": "Dec 18 12:32 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 12:51 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 12:51 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:51 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 12:51 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1547,6 +1572,103 @@
         "years": "5+ yrs"
       },
       "slug": "reddit"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633605",
+        "key": "10633605",
+        "location": "Austin, Texas",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Front-End Engineer, Measurement, Ad Tech, and Data Science - Reporting Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10633605/front-end-engineer-measurement-ad-tech-and-data-science-reporting-experience",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629329",
+        "key": "10629329",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Amazon Leo Embedded Platform SW",
+        "url": "https://www.amazon.jobs/en/jobs/10629329/software-development-engineer-amazon-leo-embedded-platform-sw",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017575",
+        "key": "26017575",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Software Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575",
+        "work_type": "Hybrid",
+        "years": "4\u20138 yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071622",
+        "key": "1970393557139554",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-18",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-18",
+        "team": "Applied Sciences",
+        "title": "Principal Machine Learning Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139554",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "342844",
+        "key": "342844",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-18",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-18",
+        "title": "Senior Software Engineer, Core Infrastructure",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342844",
+        "work_type": "Hybrid",
+        "years": "5\u20138 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353993",
+        "key": "353993",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Senior Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353993",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
