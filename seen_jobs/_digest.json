@@ -39,6 +39,16 @@
       "at": "Dec 18 08:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:41 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -71,6 +81,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10633321/senior-software-development-engineer-deployment-service-support",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633340",
+        "key": "10633340",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Senior Quality Assurance Engineer, Systems V&V, Advanced Robotics",
+        "url": "https://www.amazon.jobs/en/jobs/10633340/senior-quality-assurance-engineer-systems-v-v-advanced-robotics",
+        "work_type": "",
+        "years": "6+ yrs"
       },
       "slug": "amazon"
     }
