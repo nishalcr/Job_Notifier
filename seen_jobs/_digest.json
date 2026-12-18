@@ -94,6 +94,26 @@
       "at": "Dec 18 09:11 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:21 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:21 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:21 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -208,6 +228,55 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632729",
+        "key": "10632729",
+        "location": "Austin, Texas",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Robotics System Engineer, Amazon Robotics - Technology Deployment",
+        "url": "https://www.amazon.jobs/en/jobs/10632729/robotics-system-engineer-amazon-robotics-technology-deployment",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1121015",
+        "key": "R1121015",
+        "location": "IRL - Galway",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IRL---Galway/Software-Development-Engineer_R1121015",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071586",
+        "key": "1970393557139505",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-18",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer - Engineering Systems",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139505",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-18"
