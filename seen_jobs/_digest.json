@@ -254,6 +254,31 @@
       "at": "Dec 18 11:21 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:31 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:31 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1245,6 +1270,41 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "170575",
+        "key": "170575",
+        "location": "Dallas, United States",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas",
+        "title": "Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas",
+        "url": "https://higher.gs.com/roles/170575",
+        "work_type": "Onsite",
+        "years": "4\u20136 yrs"
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149483",
+        "key": "149483",
+        "location": "Multiple Cities",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149483",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-18"
