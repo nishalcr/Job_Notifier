@@ -279,6 +279,16 @@
       "at": "Dec 18 11:31 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 11:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:42 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1305,6 +1315,22 @@
         "years": "5+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104772140544",
+        "key": "104772140544",
+        "location": "Mountain View; +more",
+        "posted": "2026-12-18",
+        "salary": "$210K\u2013$284K",
+        "source_posted": "",
+        "title": "Senior Staff Data Scientist, AI Agents and Infrastructure for Analytics",
+        "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-data-scientist-ai-agents-and-infrastructure-for-analytics/27595/104772140544",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-18"
