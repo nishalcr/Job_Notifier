@@ -1834,6 +1834,31 @@
       "at": "Dec 18 07:41 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:51 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:51 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4820,6 +4845,22 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "304402",
+        "key": "304402",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Agent Ops, Technical Product Management (Forward Deployed Engineer)",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304402",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-17"
