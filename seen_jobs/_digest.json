@@ -229,6 +229,21 @@
       "at": "Dec 18 11:01 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 11:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 11:11 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 11:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1107,6 +1122,38 @@
         "years": "3\u20135 yrs"
       },
       "slug": "goldman-sachs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633496",
+        "key": "10633496",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Drone IoT Services, Sys Dev Engineer, Prime Air",
+        "url": "https://www.amazon.jobs/en/jobs/10633496/drone-iot-services-sys-dev-engineer-prime-air",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633494",
+        "key": "10633494",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer, Global Connectivity Infrastructure Development, DevLabs",
+        "url": "https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-18"
