@@ -214,6 +214,16 @@
       "at": "Dec 18 10:41 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 10:52 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 10:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -910,6 +920,104 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631736",
+        "key": "10631736",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "SAP Integration Developer, SAP ERP Team",
+        "url": "https://www.amazon.jobs/en/jobs/10631736/sap-integration-developer-sap-erp-team",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1385120943705766",
+        "key": "1385120943705766",
+        "location": "Austin, TX",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA",
+        "title": "Production Systems Engineer, AI Systems",
+        "url": "https://www.metacareers.com/profile/job_details/1385120943705766",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007974",
+        "key": "R1007974",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$111K\u2013$138K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Business Analyst, AI Underwriting Infrastructure",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Sr-Business-Analyst--AI-Underwriting-Infrastructure_R1007974-1",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007976",
+        "key": "R1007976",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "$111K\u2013$138K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Business Analyst, Credit & Sales Intelligence",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Business-Analyst--Credit---Sales-Intelligence_R1007976-1",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8501360",
+        "key": "8501360",
+        "location": "Seattle",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Staff Software Engineer, Transactional Databases",
+        "url": "https://stripe.com/jobs/search?gh_jid=8501360",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353617",
+        "key": "353617",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Principal Production Service Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353617",
+        "work_type": "",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
