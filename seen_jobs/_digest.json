@@ -759,6 +759,21 @@
       "at": "Dec 17 06:12 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 06:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 06:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 06:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3138,6 +3153,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10632742/software-development-engineer-leo-telemetry-platform",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10632745",
+        "key": "10632745",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Senior Software Dev Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10632745/senior-software-dev-engineer-leo-telemetry-platform",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
       },
       "slug": "amazon"
     }
