@@ -684,6 +684,26 @@
       "at": "Dec 17 04:51 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 05:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 05:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 05:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 17 05:12 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2833,6 +2853,40 @@
         "years": "4\u20135 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1704822071642848",
+        "key": "1704822071642848",
+        "location": "Pittsburgh, PA",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Redmond, WA",
+        "title": "Research Scientist, Multi-Modal Human Understanding",
+        "url": "https://www.metacareers.com/profile/job_details/1704822071642848",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290120",
+        "key": "JR0290120",
+        "location": "2 Locations",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Memory Research Scientist / Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Memory-Research-Scientist---Engineer_JR0290120",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-17"
