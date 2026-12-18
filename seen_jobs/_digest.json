@@ -514,6 +514,31 @@
       "at": "Dec 18 02:51 PM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 03:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:01 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:01 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 03:01 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2606,6 +2631,54 @@
         "years": "8+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629352",
+        "key": "10629352",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "December 18, 2026",
+        "title": "Software Development Engineer II, Amazon Leo - Developer Productivity - SPOCK Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10629352/software-development-engineer-ii-amazon-leo-developer-productivity-spock-platform",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1135262",
+        "key": "R1135262",
+        "location": "34 Locations",
+        "posted": "2026-12-18",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Workday Security Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Illinois/Senior-Workday-Security-Engineer_R1135262",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139678",
+        "key": "R0139678",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-18",
+        "salary": "$176K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer- Backend",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Backend_R0139678",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-18"
