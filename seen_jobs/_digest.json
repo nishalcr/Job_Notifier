@@ -754,6 +754,26 @@
       "at": "Dec 18 06:01 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:11 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3556,6 +3576,92 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role: As a senior backend engineer on Catering, you'll lead the design of the services behind ordering food for groups on Uber Eats: catering menus and ordering, scheduled orders, group ordering, and the order lifecycle from checkout to delivery. You'll set technical di",
+        "job_id": "306827",
+        "key": "306827",
+        "location": "San Francisco, California",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Engineer",
+        "title": "Sr Software Engineer - Eats for Business",
+        "url": "https://jobs.uber.com/en/jobs/306827/",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Engineering at Uber means building for real world impact under real world constraints. As a Software Engineer on Eats for Business, you'll build the services behind ordering food for groups on Uber Eats: catering menus and ordering, scheduled orders, group",
+        "job_id": "306828",
+        "key": "306828",
+        "location": "San Francisco, California",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Engineer",
+        "title": "Software Engineer II",
+        "url": "https://jobs.uber.com/en/jobs/306828/",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Leading at Uber means setting direction in motion, not waiting for perfect conditions. As a Staff Software Engineer, you will be a technical anchor for the foundational systems that move the world from building the next generation of orchestration platform",
+        "job_id": "306831",
+        "key": "306831",
+        "location": "San Francisco, California",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "team": "Engineer",
+        "title": "Staff Software Engineer",
+        "url": "https://jobs.uber.com/en/jobs/306831/",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032709",
+        "key": "2032709",
+        "location": "Milpitas, California, US",
+        "posted": "2026-12-19",
+        "salary": "$198K\u2013$323K",
+        "source_posted": "Posted Today",
+        "title": "AI Operations Engineering Technical Leader (Hybrid)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Milpitas-California-US/AI-Operations-Engineering-Technical-Leader--Hybrid-_2032709",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2035175",
+        "key": "2035175",
+        "location": "Seattle, Washington, US",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Lead - IAM Platform / Identity Fabric (remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Seattle-Washington-US/XMLNAME-2031139-Software-Engineering-Technical-Lead---IAM-Platform---Identity-Fabric--2031139-Software-Engineering-Technical-Lead---IAM-Platform---Identity-Fabric--Remote-_2035175",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-18"
