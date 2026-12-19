@@ -854,6 +854,16 @@
       "at": "Dec 18 07:21 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3924,6 +3934,86 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354463",
+        "key": "354463",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-19",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-17",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354463",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353941",
+        "key": "353941",
+        "location": "United States",
+        "posted": "2026-12-19",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-14",
+        "title": "Principal Data Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353941",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353608",
+        "key": "353608",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-19",
+        "salary": "$76K\u2013$187K",
+        "source_posted": "2026-12-11",
+        "title": "Senior Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353608",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353241",
+        "key": "353241",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-19",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-07",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353241",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353052",
+        "key": "353052",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-19",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-05",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353052",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
