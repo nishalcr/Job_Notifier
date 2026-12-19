@@ -1394,6 +1394,26 @@
       "at": "Dec 19 04:21 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 04:31 AM",
+      "company": "Ford",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
+    },
+    {
+      "at": "Dec 19 04:31 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 19 04:31 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 19 04:31 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
