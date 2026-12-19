@@ -1219,6 +1219,11 @@
       "at": "Dec 19 12:30 AM",
       "company": "CVS Health (Workday)",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "at": "Dec 19 01:32 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
