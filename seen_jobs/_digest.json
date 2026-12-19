@@ -904,6 +904,16 @@
       "at": "Dec 18 07:51 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 08:11 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:11 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4166,6 +4176,22 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "303228",
+        "key": "303228",
+        "location": "Round Rock, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "title": "Technical Staff, Software Engineer - IT",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303228",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-18"
