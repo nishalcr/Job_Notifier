@@ -809,6 +809,11 @@
       "at": "Dec 18 06:41 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3815,6 +3820,22 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629450",
+        "key": "10629450",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Software Dev Engineer II, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10629450/software-dev-engineer-ii-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-18"
