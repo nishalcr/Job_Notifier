@@ -914,6 +914,31 @@
       "at": "Dec 18 08:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 08:22 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 08:22 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 08:22 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 08:22 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4192,6 +4217,38 @@
         "years": "15+ yrs"
       },
       "slug": "dell"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633879",
+        "key": "10633879",
+        "location": "Irvine, California",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Sr. Quality Engineer, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10633879/sr-quality-engineer-alexa-personal-agents",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354788",
+        "key": "354788",
+        "location": "United States; +6 more",
+        "posted": "2026-12-19",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-12-19",
+        "title": "Senior Network Developer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354788",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-18"
