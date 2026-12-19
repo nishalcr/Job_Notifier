@@ -1184,6 +1184,26 @@
       "at": "Dec 19 12:01 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 12:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "at": "Dec 19 12:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 12:12 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 12:12 AM",
+      "company": "JPMorgan Chase",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4558,6 +4578,422 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210769872",
+        "key": "210769872",
+        "location": "Jersey City, NJ, United States; +2 more",
+        "posted": "2026-12-19",
+        "salary": "$171K\u2013$260K",
+        "source_posted": "2026-12-18",
+        "title": "Lead Machine Learning Engineer - Generative AI and Agent Platforms",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210769872",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210788270",
+        "key": "210788270",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Data Scientist \u2013 Process Intelligence Analytics",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788270",
+        "work_type": "Onsite",
+        "years": "1\u20133 yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210795601",
+        "key": "210795601",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Software Engineer III \u2013 MLOps",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795601",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811130",
+        "key": "210811130",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Full-stack Java & React Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811130",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812204",
+        "key": "210812204",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Software Engineer III- Java Full Stack",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812204",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813261",
+        "key": "210813261",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Lead Infrastructure Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813261",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813798",
+        "key": "210813798",
+        "location": "OH, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Lead Software Engineer - iOS or Android",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813798",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816513",
+        "key": "210816513",
+        "location": "Chicago Heights, IL, United States",
+        "posted": "2026-12-19",
+        "salary": "$119K\u2013$185K",
+        "source_posted": "2026-12-18",
+        "title": "Applied AI/ML Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816513",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817076",
+        "key": "210817076",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-19",
+        "salary": "$100K\u2013$120K",
+        "source_posted": "2026-12-18",
+        "title": "Time Series Analytics - Market Risk - Analyst",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818815",
+        "key": "210818815",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Lead Software Engineer - AI/ML Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818815",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818841",
+        "key": "210818841",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-18",
+        "title": "Senior Lead Software Engineer - AI/ML Sr Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818841",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210767166",
+        "key": "210767166",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Lead Software Engineer - Java/Microservices/AWS/AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210767166",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210797528",
+        "key": "210797528",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-19",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-17",
+        "title": "Software Engineer III - DGT Agentic Digital Assistance",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797528",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210809352",
+        "key": "210809352",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-19",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-17",
+        "title": "Security Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809352",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812637",
+        "key": "210812637",
+        "location": "Houston, TX, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "Lead Infrastructure Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812637",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815117",
+        "key": "210815117",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-19",
+        "salary": "$100K\u2013$155K",
+        "source_posted": "2026-12-17",
+        "title": "AI Pricing and Analytics - Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815117",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816514",
+        "key": "210816514",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-19",
+        "salary": "$119K\u2013$185K",
+        "source_posted": "2026-12-17",
+        "title": "Machine Learning Engineer Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816514",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816754",
+        "key": "210816754",
+        "location": "Columbus, OH, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-17",
+        "title": "J.P. Morgan Wealth Management - Senior Associate, Data Scientist, Sales Optimization",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816754",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816988",
+        "key": "210816988",
+        "location": "Palo Alto, CA, United States; +1 more",
+        "posted": "2026-12-19",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-17",
+        "title": "Sr Lead Network Access Control Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816988",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818353",
+        "key": "210818353",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-19",
+        "salary": "$124K\u2013$150K",
+        "source_posted": "2026-12-17",
+        "title": "Software Engineer II - Quant Developer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818353",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210783301",
+        "key": "210783301",
+        "location": "Newark, DE, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Java Software Engineer II",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783301",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210800939",
+        "key": "210800939",
+        "location": "Wilmington, DE, United States; +2 more",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Lead Cybersecurity Architect - Threat Modeler",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800939",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210808337",
+        "key": "210808337",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-19",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-16",
+        "title": "Mainframe Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808337",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210811924",
+        "key": "210811924",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-19",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-16",
+        "title": "Lead Software Engineer - Java, Spring Boot, Kafka, Postgres, AWS, AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811924",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813729",
+        "key": "210813729",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-16",
+        "title": "Software Engineer III-ETL/PySpark",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813729",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817278",
+        "key": "210817278",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-19",
+        "salary": "$100K\u2013$125K",
+        "source_posted": "2026-12-16",
+        "title": "Software Engineer II - Fullstack, Controls",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817278",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-18"
