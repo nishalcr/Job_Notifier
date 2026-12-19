@@ -1019,6 +1019,21 @@
       "at": "Dec 18 09:41 PM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:51 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 09:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -4357,6 +4372,22 @@
         "source_posted": "December 19, 2026",
         "title": "Software Development Engineer, Leo Software and Networking Lab",
         "url": "https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633947",
+        "key": "10633947",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering, National Government",
+        "url": "https://www.amazon.jobs/en/jobs/10633947/forward-deployed-engineer-aws-forward-deployed-engineering-national-government",
         "work_type": "",
         "years": "3+ yrs"
       },
