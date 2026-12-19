@@ -449,8 +449,40 @@
       "at": "Dec 19 02:01 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 02:11 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 19 02:11 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 19 02:11 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "74151",
+        "key": "74151",
+        "location": "United States",
+        "posted": "2026-12-19",
+        "salary": "$100K\u2013$233K",
+        "source_posted": "2026-12-19",
+        "title": "Senior Software Development Engineer, iOS",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74151",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
+    }
+  ],
   "last_sent": "2026-12-19"
 }
