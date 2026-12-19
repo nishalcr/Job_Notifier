@@ -789,6 +789,26 @@
       "at": "Dec 18 06:32 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 06:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 06:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 06:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3728,6 +3748,73 @@
         "years": "5+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701920-0836",
+        "key": "200701920-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Software and Services",
+        "title": "Senior Software Engineer, ACDI",
+        "url": "https://jobs.apple.com/en-us/details/200701920-0836/senior-software-engineer-acdi?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2707337663040171",
+        "key": "2707337663040171",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Network Engineering",
+        "title": "Network Production Engineer - Systems",
+        "url": "https://www.metacareers.com/profile/job_details/2707337663040171",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025867",
+        "key": "JR-025867",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-19",
+        "salary": "$135K\u2013$218K",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Forward Deployed Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-Staff-Forward-Deployed-Engineer_JR-025867",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "paloalto"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025866",
+        "key": "JR-025866",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-19",
+        "salary": "$184K\u2013$297K",
+        "source_posted": "Posted Today",
+        "title": "Senior Principal Forward Deployed Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-Principal-Forward-Deployed-Engineer_JR-025866",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-18"
