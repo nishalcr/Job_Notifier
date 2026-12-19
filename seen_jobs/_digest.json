@@ -774,6 +774,11 @@
       "at": "Dec 18 06:11 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 06:21 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3662,6 +3667,57 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701727-0836",
+        "key": "200701727-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Software and Services",
+        "title": "Software Development Engineer - iOS for Keyboard",
+        "url": "https://jobs.apple.com/en-us/details/200701727-0836/software-development-engineer-ios-for-keyboard?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701763-0836",
+        "key": "200701763-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Software and Services",
+        "title": "iOS & macOS Software Engineer, Screen Time",
+        "url": "https://jobs.apple.com/en-us/details/200701763-0836/ios-macos-software-engineer-screen-time?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701810-0836",
+        "key": "200701810-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Software and Services",
+        "title": "Senior UI Software Engineer, Photos Workflows",
+        "url": "https://jobs.apple.com/en-us/details/200701810-0836/senior-ui-software-engineer-photos-workflows?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-18"
