@@ -694,6 +694,11 @@
       "at": "Dec 18 05:11 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 05:21 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3276,6 +3281,40 @@
         "years": "8+ yrs"
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701808-0836",
+        "key": "200701808-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Software and Services",
+        "title": "Sr. Analytics Data Instrumentation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200701808-0836/sr-analytics-data-instrumentation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701808-3543",
+        "key": "200701808-3543",
+        "location": "San Diego",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "2026-12-19",
+        "team": "Software and Services",
+        "title": "Sr. Analytics Data Instrumentation Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200701808-3543/sr-analytics-data-instrumentation-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-18"
