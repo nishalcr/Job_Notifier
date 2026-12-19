@@ -864,6 +864,21 @@
       "at": "Dec 18 07:31 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:41 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -4014,6 +4029,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025842",
+        "key": "JR-025842",
+        "location": "Santa Clara, United States of America",
+        "posted": "2026-12-19",
+        "salary": "$172K\u2013$278K",
+        "source_posted": "Posted Today",
+        "title": "Principal Security Researcher (Deception and Honeypots)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Santa-Clara-United-States-of-America/Principal-Security-Researcher--Deception-and-Honeypots-_JR-025842",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-18"
