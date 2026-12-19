@@ -129,6 +129,21 @@
       "at": "Dec 19 09:51 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 10:01 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 10:01 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 19 10:02 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [],
