@@ -814,6 +814,21 @@
       "at": "Dec 18 06:51 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 07:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:02 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 07:02 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3832,6 +3847,54 @@
         "source_posted": "December 19, 2026",
         "title": "Software Dev Engineer II, Amazon Leo",
         "url": "https://www.amazon.jobs/en/jobs/10629450/software-dev-engineer-ii-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629451",
+        "key": "10629451",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Software Dev Engineer II, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10629451/software-dev-engineer-ii-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629449",
+        "key": "10629449",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Software Dev Engineer II, Amazon Leo",
+        "url": "https://www.amazon.jobs/en/jobs/10629449/software-dev-engineer-ii-amazon-leo",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10629448",
+        "key": "10629448",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Software Dev Engineer, Amazon Leo Live",
+        "url": "https://www.amazon.jobs/en/jobs/10629448/software-dev-engineer-amazon-leo-live",
         "work_type": "",
         "years": "3+ yrs"
       },
