@@ -679,6 +679,21 @@
       "at": "Dec 18 05:01 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 05:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 18 05:11 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 18 05:11 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3197,6 +3212,70 @@
         "years": "7\u201310 yrs"
       },
       "slug": "hp"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633377",
+        "key": "10633377",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-19",
+        "salary": "",
+        "source_posted": "December 19, 2026",
+        "title": "Machine Learning Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10633377/machine-learning-engineer",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR372299",
+        "key": "JR372299",
+        "location": "Washington - Bellevue",
+        "posted": "2026-12-19",
+        "salary": "$117K\u2013$260K",
+        "source_posted": "Posted Today",
+        "title": "Network Engineer (Multiple Levels)",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Washington---Bellevue/Network-Engineer--Multiple-Levels-_JR372299",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373283",
+        "key": "JR373283",
+        "location": "California - San Francisco",
+        "posted": "2026-12-19",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Systems Engineering Engineer",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025449",
+        "key": "JR-025449",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-19",
+        "salary": "$154K\u2013$249K",
+        "source_posted": "Posted Today",
+        "title": "Sr Staff IT Software Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Sr-Staff-IT-Software-Engineer_JR-025449",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-18"
