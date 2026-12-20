@@ -709,6 +709,16 @@
       "at": "Dec 19 05:51 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 06:01 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 19 06:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -727,6 +737,22 @@
         "years": "5+ yrs"
       },
       "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631671",
+        "key": "10631671",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-20",
+        "salary": "",
+        "source_posted": "December 20, 2026",
+        "title": "Research Scientist I",
+        "url": "https://www.amazon.jobs/en/jobs/10631671/research-scientist-i",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-19"
