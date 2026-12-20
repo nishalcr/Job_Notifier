@@ -17,6 +17,10 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
+  "cisco": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "cvs_wd": {
     "broken_since": "2026-12-20T13:21:13+00:00",
     "consecutive_failures": 3,
@@ -29,9 +33,15 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "intel": {
-    "consecutive_failures": 2,
+  "hp": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "intel": {
+    "broken_since": "2026-12-20T13:31:52+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "nvidia": {
     "broken_since": "2026-12-20T13:11:34+00:00",
@@ -45,11 +55,9 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "redhat": {
-    "broken_since": "2026-12-20T13:02:13+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "paypal": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "samsung": {
     "broken_since": "2026-12-20T12:11:45+00:00",
