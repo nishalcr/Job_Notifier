@@ -159,8 +159,40 @@
       "at": "Dec 20 09:51 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 20 10:01 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 20 10:01 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 20 10:01 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032050",
+        "key": "JR2032050",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-20",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer - Networking",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer---Networking_JR2032050",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    }
+  ],
   "last_sent": "2026-12-20"
 }
