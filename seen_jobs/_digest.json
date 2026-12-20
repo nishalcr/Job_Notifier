@@ -584,6 +584,11 @@
       "at": "Dec 20 03:41 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 20 04:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -666,6 +671,22 @@
         "years": "11+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814531",
+        "key": "210814531",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-20",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-20",
+        "title": "Senior Lead Software Engineer \u2013 On Prem OpenShift Platform",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814531",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-20"
