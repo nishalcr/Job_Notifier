@@ -1,4 +1,8 @@
 {
+  "adobe": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "amd": {
     "broken_since": "2026-12-17T16:42:03+00:00",
     "consecutive_failures": 3,
@@ -23,14 +27,6 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "disney": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "hp": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "intel": {
     "broken_since": "2026-12-20T09:31:31+00:00",
     "consecutive_failures": 3,
@@ -38,6 +34,10 @@
     "status": "broken"
   },
   "nvidia": {
+    "consecutive_failures": 2,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "paloalto": {
     "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
@@ -64,9 +64,5 @@
     "consecutive_failures": 3,
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
-  },
-  "yahoo": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
   }
 }
