@@ -334,6 +334,16 @@
       "at": "Dec 20 12:11 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 20 12:21 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 20 12:21 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -368,6 +378,54 @@
         "years": "5+ yrs"
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352950",
+        "key": "352950",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-20",
+        "salary": "",
+        "source_posted": "2026-12-20",
+        "title": "Core Infrastructure Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "352986",
+        "key": "352986",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-20",
+        "salary": "",
+        "source_posted": "2026-12-20",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352986",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353019",
+        "key": "353019",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-20",
+        "salary": "",
+        "source_posted": "2026-12-20",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353019",
+        "work_type": "",
+        "years": "11+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-20"
