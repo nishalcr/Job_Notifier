@@ -1469,6 +1469,16 @@
       "at": "Dec 20 05:42 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 20 05:51 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 20 05:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1535,6 +1545,102 @@
         "years": ""
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354391",
+        "key": "354391",
+        "location": "United States",
+        "posted": "2026-12-20",
+        "salary": "$78K\u2013$166K",
+        "source_posted": "2026-12-17",
+        "title": "Oracle Health - Senior Advanced Services Engineer (BMDI)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354391",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354392",
+        "key": "354392",
+        "location": "United States",
+        "posted": "2026-12-20",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-17",
+        "title": "Oracle Health - Principal Advanced Services Engineer (Cardio/Imaging)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354392",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354412",
+        "key": "354412",
+        "location": "United States",
+        "posted": "2026-12-20",
+        "salary": "$78K\u2013$166K",
+        "source_posted": "2026-12-17",
+        "title": "Oracle Health - Senior Advanced Services Engineer (Pharmacy)",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354412",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354594",
+        "key": "354594",
+        "location": "Nashville, TN, United States",
+        "posted": "2026-12-20",
+        "salary": "$74K\u2013$148K",
+        "source_posted": "2026-12-17",
+        "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354217",
+        "key": "354217",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-20",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-16",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354217",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354216",
+        "key": "354216",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-20",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-16",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354216",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-19"
