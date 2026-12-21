@@ -249,6 +249,21 @@
       "at": "Dec 21 11:21 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 11:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 11:31 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 11:32 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -870,6 +885,38 @@
         "years": ""
       },
       "slug": "pinterest"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2034196",
+        "key": "2034196",
+        "location": "7 Locations",
+        "posted": "2026-12-21",
+        "salary": "$152K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Staff Site Reliability Engineer (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Staff-Site-Reliability-Engineer--Remote-_2034196",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008041",
+        "key": "R1008041",
+        "location": "2 Locations",
+        "posted": "2026-12-21",
+        "salary": "$286K\u2013$359K",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Full Stack Engineer - Real-Time Systems & Cloud Architecture",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Senior-Staff-Full-Stack-Engineer---Real-Time-Systems---Cloud-Architecture_R1008041-2",
+        "work_type": "Hybrid",
+        "years": "9+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-21"
