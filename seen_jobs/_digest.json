@@ -334,6 +334,21 @@
       "at": "Dec 21 12:32 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:42 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:42 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1242,6 +1257,39 @@
         "url": "https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702298-0836",
+        "key": "200702298-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Software and Services",
+        "title": "Video Apps Performance Test Engineer, Creativity Apps",
+        "url": "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631667",
+        "key": "10631667",
+        "location": "San Francisco, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Dev Engineer III - AWS Interactive Video Service, Media Foundations",
+        "url": "https://www.amazon.jobs/en/jobs/10631667/software-dev-engineer-iii-aws-interactive-video-service-media-foundations",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "amazon"
     }
