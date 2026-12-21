@@ -404,6 +404,36 @@
       "at": "Dec 21 01:11 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 01:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 01:21 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 01:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 01:21 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 01:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 01:21 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1395,6 +1425,24 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Uber\u2019s Delivery Marketplace is at the heart of Uber\u2019s Delivery business. The team develops the ML models, OR algorithms, signals, and large scale distributed systems that power real time Eater Experience and real time matching decisions for billions of tri",
+        "job_id": "305034",
+        "key": "305034",
+        "location": "New York City, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Engineer",
+        "title": "Staff Software Engineer - Delivery Marketplace",
+        "url": "https://jobs.uber.com/en/jobs/305034/",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-21"
