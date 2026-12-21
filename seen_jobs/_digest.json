@@ -814,6 +814,11 @@
       "at": "Dec 20 07:21 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 20 07:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -912,6 +917,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354816",
+        "key": "354816",
+        "location": "Santa Clara, CA, United States; +2 more",
+        "posted": "2026-12-21",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-18",
+        "title": "Lead Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354816",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-20"
