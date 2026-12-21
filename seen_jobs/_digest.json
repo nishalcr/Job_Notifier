@@ -39,6 +39,11 @@
       "at": "Dec 21 08:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 08:41 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -71,6 +76,38 @@
         "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75756",
         "work_type": "Hybrid",
         "years": "6+ yrs"
+      },
+      "slug": "ford"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634297",
+        "key": "10634297",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer, Ads AI Core Infra",
+        "url": "https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75963",
+        "key": "75963",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-21",
+        "salary": "$139K\u2013$233K",
+        "source_posted": "2026-12-21",
+        "title": "Senior Software Test Automation Engineer, OTA",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75963",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
       },
       "slug": "ford"
     }
