@@ -639,6 +639,26 @@
       "at": "Dec 21 04:21 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 04:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 04:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:31 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:31 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2042,6 +2062,38 @@
         "years": "8+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032150",
+        "key": "JR2032150",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Site Reliability Engineer - Storage",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Site-Reliability-Engineer---Storage_JR2032150",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354220",
+        "key": "354220",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-21",
+        "salary": "$91K\u2013$187K",
+        "source_posted": "2026-12-16",
+        "title": "Senior Security Researcher",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354220",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-21"
