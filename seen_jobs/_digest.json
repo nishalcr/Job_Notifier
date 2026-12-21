@@ -314,6 +314,11 @@
       "at": "Dec 21 12:01 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 12:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1176,6 +1181,22 @@
         "years": "6+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634664",
+        "key": "10634664",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Sr. Applied Scientist, Amazon Ads",
+        "url": "https://www.amazon.jobs/en/jobs/10634664/sr-applied-scientist-amazon-ads",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-21"
