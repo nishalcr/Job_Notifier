@@ -659,6 +659,26 @@
       "at": "Dec 21 04:31 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 04:41 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 04:41 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2094,6 +2114,24 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Uber",
+      "job": {
+        "description": "About the role and team Engineering at Uber means building for real world impact under real world constraints. As a L4 Backend on the Pricing & Incentives team, you will build innovative products and scalable systems that power our global marketplace. Our systems produce real tim",
+        "job_id": "302442",
+        "key": "302442",
+        "location": "San Francisco, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Engineer",
+        "title": "Software Engineer II - Backend",
+        "url": "https://jobs.uber.com/en/jobs/302442/",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "uber"
     }
   ],
   "last_sent": "2026-12-21"
