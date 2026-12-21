@@ -129,6 +129,16 @@
       "at": "Dec 21 10:02 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 10:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -453,6 +463,90 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634062",
+        "key": "10634062",
+        "location": "Austin, Texas",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Sr. Software Development Engineer, Provisioning and Monitoring, Trainium Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10634062/sr-software-development-engineer-provisioning-and-monitoring-trainium-systems",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634416",
+        "key": "10634416",
+        "location": "New York, New York",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer, Amazon Brand Stores",
+        "url": "https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1135754",
+        "key": "R1135754",
+        "location": "AZ - Scottsdale",
+        "posted": "2026-12-21",
+        "salary": "$118K\u2013$237K",
+        "source_posted": "Posted Today",
+        "title": "Senior Technical Process Architect - HR Technology",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/AZ---Scottsdale/Senior-Technical-Process-Architect---HR-Technology_R1135754",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191633",
+        "key": "191633",
+        "location": "Seattle, United States",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle",
+        "title": "Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle",
+        "url": "https://higher.gs.com/roles/191633",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191632",
+        "key": "191632",
+        "location": "Seattle, United States",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering - Cloud Refstack - Software Engineer - Associate - Seattle",
+        "title": "Engineering - Cloud Refstack - Software Engineer - Associate - Seattle",
+        "url": "https://higher.gs.com/roles/191632",
+        "work_type": "Onsite",
+        "years": "1\u20135 yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-21"
