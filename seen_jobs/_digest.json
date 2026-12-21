@@ -434,6 +434,16 @@
       "at": "Dec 21 01:21 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 01:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 01:42 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1443,6 +1453,39 @@
         "years": "8+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634457",
+        "key": "10634457",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Front-End Engineer",
+        "url": "https://www.amazon.jobs/en/jobs/10634457/front-end-engineer",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200065244",
+        "key": "1970393557053123",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-21",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-21",
+        "team": "Quantum Engineering",
+        "title": "Quantum Measurement Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557053123",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-21"
