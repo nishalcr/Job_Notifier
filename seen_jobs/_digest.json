@@ -1334,6 +1334,11 @@
       "at": "Dec 21 02:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 02:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1743,6 +1748,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/119701946821944006",
         "work_type": "",
         "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "95675418731782854",
+        "key": "95675418731782854",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Frontend/Fullstack / GenAI",
+        "title": "Senior Software Engineer, Frontend/Fullstack, GenAI, Agentic Automations, Connect Sales AI Platform",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/95675418731782854",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
