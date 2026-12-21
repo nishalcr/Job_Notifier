@@ -329,6 +329,11 @@
       "at": "Dec 21 12:21 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 12:32 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1223,6 +1228,22 @@
         "years": "5+ yrs"
       },
       "slug": "paramount"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634672",
+        "key": "10634672",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer - Amazon MSK, Managed Streaming for Kafka",
+        "url": "https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-21"
