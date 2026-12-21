@@ -144,6 +144,31 @@
       "at": "Dec 21 10:21 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 10:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 10:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:31 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:32 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 10:32 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -552,6 +577,88 @@
         "years": "1\u20135 yrs"
       },
       "slug": "goldman-sachs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634443",
+        "key": "10634443",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Quality Assurance Engineer, Systems V&V, Advanced Robotics",
+        "url": "https://www.amazon.jobs/en/jobs/10634443/quality-assurance-engineer-systems-v-v-advanced-robotics",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191617",
+        "key": "191617",
+        "location": "Dallas, United States",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering - Identity & Access Management Engineering - Software Engineer - Associate",
+        "title": "Engineering - Identity & Access Management Engineering - Software Engineer - Associate",
+        "url": "https://higher.gs.com/roles/191617",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "346775",
+        "key": "346775",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-21",
+        "salary": "$92K\u2013$210K",
+        "source_posted": "2026-12-21",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346775",
+        "work_type": "",
+        "years": "5\u20136 yrs"
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354964",
+        "key": "354964",
+        "location": "United States",
+        "posted": "2026-12-21",
+        "salary": "$146K\u2013$306K",
+        "source_posted": "2026-12-21",
+        "title": "Product Management Architect",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354964",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354275",
+        "key": "354275",
+        "location": "Redwood City, CA, United States",
+        "posted": "2026-12-21",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-16",
+        "title": "Applications Developer 4",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354275",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-21"
