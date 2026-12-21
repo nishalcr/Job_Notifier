@@ -534,6 +534,11 @@
       "at": "Dec 21 02:51 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 03:21 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1768,6 +1773,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10634811/sr-software-development-engineer-amazon-redshift-query-processing",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634823",
+        "key": "10634823",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Front End Engineer, Amazon Leo - Deployment & Release Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10634823/front-end-engineer-amazon-leo-deployment-release-engineering",
+        "work_type": "",
+        "years": "1+ yrs"
       },
       "slug": "amazon"
     }
