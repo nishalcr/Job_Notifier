@@ -284,6 +284,11 @@
       "at": "Dec 21 11:42 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 11:51 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -983,6 +988,55 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810582",
         "work_type": "Onsite",
         "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702230-0836",
+        "key": "200702230-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Software and Services",
+        "title": "Video Apps Performance Test Engineer, Creativity Apps",
+        "url": "https://jobs.apple.com/en-us/details/200702230-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634531",
+        "key": "10634531",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Applied Scientist, Last Mile Science",
+        "url": "https://www.amazon.jobs/en/jobs/10634531/applied-scientist-last-mile-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819046",
+        "key": "210819046",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "AWS Software Engineer III - Backend/Java/Python",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819046",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
       },
       "slug": "jpmc"
     }
