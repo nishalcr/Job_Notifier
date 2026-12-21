@@ -539,6 +539,21 @@
       "at": "Dec 21 03:21 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 03:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 03:31 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 03:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1791,6 +1806,22 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032089",
+        "key": "JR2032089",
+        "location": "2 Locations",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Postdoctoral Researcher, Quantum Simulation and AI Research - New College Grad 2027",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-21"
