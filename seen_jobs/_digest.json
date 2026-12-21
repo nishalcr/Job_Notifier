@@ -829,6 +829,11 @@
       "at": "Dec 20 07:45 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 20 08:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
