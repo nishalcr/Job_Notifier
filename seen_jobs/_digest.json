@@ -1654,6 +1654,31 @@
       "at": "Dec 21 07:01 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 07:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 07:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 07:12 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 07:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 07:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2117,6 +2142,74 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "122411143472784070",
+        "key": "122411143472784070",
+        "location": "Mountain View, CA, USA; +1 more",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Evaluation Systems / Search",
+        "title": "Senior Staff AI Researcher, AI Evaluation Systems, Search",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/122411143472784070",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "86382346453820102",
+        "key": "86382346453820102",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Accelerators Systems Platforms Software Architect",
+        "title": "Staff Software Engineer, Accelerators Systems Platforms Software Architect",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/86382346453820102",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816650",
+        "key": "210816650",
+        "location": "Chicago, IL, United States",
+        "posted": "2026-12-21",
+        "salary": "$140K\u2013$155K",
+        "source_posted": "2026-12-21",
+        "title": "Quant Analytics [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816650",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817861",
+        "key": "210817861",
+        "location": "McLean, VA, United States",
+        "posted": "2026-12-21",
+        "salary": "$213K\u2013$215K",
+        "source_posted": "2026-12-21",
+        "title": "Architect [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817861",
+        "work_type": "Onsite",
+        "years": "7+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-20"
