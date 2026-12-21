@@ -1194,6 +1194,11 @@
       "at": "Dec 21 12:32 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:41 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1427,6 +1432,60 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's brand is only as strong as our users' trust and their steadfast belief that our guiding principles are what's best for them. Our Trust and Safety (T&S) team has the critical responsibility of protecting Google's users by ensuring online safety through web abuse deterrenc",
+        "job_id": "134659703006208710",
+        "key": "134659703006208710",
+        "location": "Kirkland, WA, USA; +2 more",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Trust and Safety",
+        "title": "Senior Business Data Analyst, Trust and Safety",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/134659703006208710",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "139004972959179462",
+        "key": "139004972959179462",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML Ops / Google Maps",
+        "title": "Software Engineer, AI/ML Ops, Google Maps",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139004972959179462",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "116645304496726726",
+        "key": "116645304496726726",
+        "location": "Austin, TX, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Google Enterprise Network",
+        "title": "Senior Staff Software Engineer, Google Enterprise Network",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116645304496726726",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-20"
