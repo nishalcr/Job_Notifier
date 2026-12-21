@@ -289,6 +289,31 @@
       "at": "Dec 21 11:51 AM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:01 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 12:01 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 12:01 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1039,6 +1064,118 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634534",
+        "key": "10634534",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Business Intelligence Engineer, Listing Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10634534/business-intelligence-engineer-listing-analytics",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813532",
+        "key": "210813532",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-21",
+        "salary": "$204K\u2013$285K",
+        "source_posted": "2026-12-21",
+        "title": "Principal Architect- Network Products",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813532",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813536",
+        "key": "210813536",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-21",
+        "salary": "$204K\u2013$285K",
+        "source_posted": "2026-12-21",
+        "title": "Principal Architect- Network Products",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813536",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813543",
+        "key": "210813543",
+        "location": "Seattle, WA, United States; +2 more",
+        "posted": "2026-12-21",
+        "salary": "$204K\u2013$285K",
+        "source_posted": "2026-12-21",
+        "title": "Principal Architect- Network Products",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813543",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816752",
+        "key": "210816752",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer III (Java/React/AWS)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816752",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Yahoo",
+      "job": {
+        "job_id": "JR0027733",
+        "key": "JR0027733",
+        "location": "United States of America",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Principal Data Engineer",
+        "url": "https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/United-States-of-America/Senior-Principal-Data-Engineer_JR0027733",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "yahoo"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5291918007",
+        "key": "5291918007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-21",
+        "salary": "$152K\u2013$190K",
+        "source_posted": "2026-12-21",
+        "title": "Staff Inference Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291918007",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-21"
