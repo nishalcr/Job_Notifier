@@ -609,6 +609,16 @@
       "at": "Dec 21 04:02 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1995,6 +2005,23 @@
         "years": "2+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200695836-3956",
+        "key": "200695836-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Software and Services",
+        "title": "Sr Software Engineer (Fullstack Java), eBusiness Services",
+        "url": "https://jobs.apple.com/en-us/details/200695836-3956/sr-software-engineer-fullstack-java-ebusiness-services?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-21"
