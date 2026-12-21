@@ -1384,6 +1384,16 @@
       "at": "Dec 21 03:11 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 03:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 03:21 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1829,6 +1839,24 @@
         "years": "8+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "120093372961432262",
+        "key": "120093372961432262",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Control Plane",
+        "title": "Software Engineer, Control Plane",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/120093372961432262",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-20"
