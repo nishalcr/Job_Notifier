@@ -1274,6 +1274,11 @@
       "at": "Dec 21 01:31 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 01:41 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1631,6 +1636,60 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "94461557894718150",
+        "key": "94461557894718150",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Enterprise Security",
+        "title": "Security Engineer, Enterprise Security",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94461557894718150",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "93546764220408518",
+        "key": "93546764220408518",
+        "location": "Kirkland, WA, USA; +1 more",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Google Cloud Compute Infrastructure",
+        "title": "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/93546764220408518",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "119701946821944006",
+        "key": "119701946821944006",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Semantic Understanding / Search Ads Personalization",
+        "title": "Software Engineer, Semantic Understanding, Search Ads Personalization",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/119701946821944006",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-20"
