@@ -1754,6 +1754,22 @@
         "years": "5+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634811",
+        "key": "10634811",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Sr. Software Development Engineer - Amazon Redshift, Query Processing",
+        "url": "https://www.amazon.jobs/en/jobs/10634811/sr-software-development-engineer-amazon-redshift-query-processing",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-21"
