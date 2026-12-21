@@ -679,6 +679,21 @@
       "at": "Dec 21 04:41 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 04:51 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:51 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 04:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2132,6 +2147,57 @@
         "years": "3+ yrs"
       },
       "slug": "uber"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200701817-0836",
+        "key": "200701817-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Software and Services",
+        "title": "Data Scientist, Subscriptions, Marketing and Growth Analytics",
+        "url": "https://jobs.apple.com/en-us/details/200701817-0836/data-scientist-subscriptions-marketing-and-growth-analytics?team=SFTWR",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634677",
+        "key": "10634677",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer II, PowerGrid",
+        "url": "https://www.amazon.jobs/en/jobs/10634677/software-development-engineer-ii-powergrid",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1889721088833773",
+        "key": "1889721088833773",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure / Computer Vision / 3D Software Engineering",
+        "title": "Software Engineer - Spatial Computing",
+        "url": "https://www.metacareers.com/profile/job_details/1889721088833773",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-21"
