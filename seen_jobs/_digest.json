@@ -69,6 +69,16 @@
       "at": "Dec 21 09:01 AM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 09:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 09:11 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -149,6 +159,38 @@
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818431",
         "work_type": "Onsite",
         "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818399",
+        "key": "210818399",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-21",
+        "salary": "$124K\u2013$150K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer II - iOS Developer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818399",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818428",
+        "key": "210818428",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer III - Android Developer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818428",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
       },
       "slug": "jpmc"
     }
