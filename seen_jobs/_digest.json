@@ -219,6 +219,11 @@
       "at": "Dec 21 11:02 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 11:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -757,6 +762,56 @@
         "years": "10+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699602-0836",
+        "key": "200699602-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Software and Services",
+        "title": "Staff Machine Learning Engineer - Ads Relevance & Quality",
+        "url": "https://jobs.apple.com/en-us/details/200699602-0836/staff-machine-learning-engineer-ads-relevance-quality?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200699604-0836",
+        "key": "200699604-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "2026-12-21",
+        "team": "Software and Services",
+        "title": "Senior Machine Learning Engineer - Ads Relevance & Quality",
+        "url": "https://jobs.apple.com/en-us/details/200699604-0836/senior-machine-learning-engineer-ads-relevance-quality?team=SFTWR",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633874",
+        "key": "10633874",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Network Development Engineer, Network Capacity - Bandwidth Assurance",
+        "url": "https://www.amazon.jobs/en/jobs/10633874/network-development-engineer-network-capacity-bandwidth-assurance",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-21"
