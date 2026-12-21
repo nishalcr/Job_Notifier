@@ -119,6 +119,16 @@
       "at": "Dec 21 09:51 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 10:02 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:02 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -395,6 +405,54 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814647",
+        "key": "210814647",
+        "location": "NY, United States",
+        "posted": "2026-12-21",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-21",
+        "title": "Software Engineer (Java/AWS/Kotlin)",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814647",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Red Hat",
+      "job": {
+        "job_id": "R-061095",
+        "key": "R-061095",
+        "location": "Atlanta - MSO",
+        "posted": "2026-12-21",
+        "salary": "$123K\u2013$203K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+        "url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Atlanta---MSO/Senior-Data-Scientist--Go-To-Market-Strategy---Transformation_R-061095",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "redhat"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008007",
+        "key": "R1008007",
+        "location": "2 Locations",
+        "posted": "2026-12-21",
+        "salary": "$101K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Data Analyst - Retail Bank",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Data-Analyst---Retail-Bank_R1008007-1",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-21"
