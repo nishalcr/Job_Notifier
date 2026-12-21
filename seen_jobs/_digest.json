@@ -94,6 +94,21 @@
       "at": "Dec 21 09:31 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 09:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 09:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 09:41 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -288,6 +303,56 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1126536",
+        "key": "R1126536",
+        "location": "FL - Work from home",
+        "posted": "2026-12-21",
+        "salary": "$144K\u2013$288K",
+        "source_posted": "Posted Today",
+        "title": "Principal Network Engineer - AI  Infrastructure",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Work-from-home/Principal-Network-Engineer---AI--Infrastructure_R1126536",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "103983466030211782",
+        "key": "103983466030211782",
+        "location": "Mountain View, CA, USA; +2 more",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "",
+        "team": "Generative Media AI / Apparel ML",
+        "title": "Software Engineer, Generative Media AI, Apparel ML",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/103983466030211782",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75828",
+        "key": "75828",
+        "location": "Allen Park, MI, United States",
+        "posted": "2026-12-21",
+        "salary": "$65K\u2013$166K",
+        "source_posted": "2026-12-21",
+        "title": "Ford Racing Engine Performance Development Engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75828",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-21"
