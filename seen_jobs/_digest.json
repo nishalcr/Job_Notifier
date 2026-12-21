@@ -489,6 +489,26 @@
       "at": "Dec 21 02:11 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 02:34 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 02:34 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 02:34 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 02:34 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1563,6 +1583,118 @@
         "years": "6+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634704",
+        "key": "10634704",
+        "location": "Irvine, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Security Engineer I, CLS Application Security",
+        "url": "https://www.amazon.jobs/en/jobs/10634704/security-engineer-i-cls-application-security",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634370",
+        "key": "10634370",
+        "location": "Wilmington, Massachusetts",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer II",
+        "url": "https://www.amazon.jobs/en/jobs/10634370/software-development-engineer-ii",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630224",
+        "key": "10630224",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Software Development Engineer, Glacier",
+        "url": "https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634779",
+        "key": "10634779",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Embedded Software Dev Engineer, AWS Hardware Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10634779/embedded-software-dev-engineer-aws-hardware-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1137335",
+        "key": "R1137335",
+        "location": "TX - Dallas",
+        "posted": "2026-12-21",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "Posted Today",
+        "title": "Senior Cloud Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Dallas/Senior-Cloud-Engineer_R1137335",
+        "work_type": "",
+        "years": "7\u201310 yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210816041",
+        "key": "210816041",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-21",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-21",
+        "title": "Lead Software Engineer - Data and Payments Platform",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816041",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Adobe",
+      "job": {
+        "job_id": "R172263",
+        "key": "R172263",
+        "location": "San Jose",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior SAP Platform Engineer",
+        "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Senior-SAP-Platform-Engineer_R172263",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "adobe"
     }
   ],
   "last_sent": "2026-12-21"
