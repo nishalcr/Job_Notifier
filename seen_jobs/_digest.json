@@ -174,6 +174,31 @@
       "at": "Dec 21 10:41 AM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:51 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 10:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:51 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:51 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 10:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -664,6 +689,38 @@
         "years": "7+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633881",
+        "key": "10633881",
+        "location": "Irvine, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Sr. Software Development Engineer, Alexa Personal Agents",
+        "url": "https://www.amazon.jobs/en/jobs/10633881/sr-software-development-engineer-alexa-personal-agents",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634364",
+        "key": "10634364",
+        "location": "Pasadena, California",
+        "posted": "2026-12-21",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Applied Scientist II",
+        "url": "https://www.amazon.jobs/en/jobs/10634364/applied-scientist-ii",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-21"
