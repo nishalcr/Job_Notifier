@@ -89,6 +89,16 @@
       "at": "Dec 22 08:55 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:01 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:02 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -203,6 +213,22 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635341",
+        "key": "10635341",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Dev Engineer, Key Management Service",
+        "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-22"
