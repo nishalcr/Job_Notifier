@@ -184,6 +184,16 @@
       "at": "Dec 22 10:04 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 10:12 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 10:12 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -584,6 +594,24 @@
         "years": "8+ yrs"
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191876",
+        "key": "191876",
+        "location": "Dallas, United States",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Asset & Wealth Management-Cloud Engineer - Software Engineer -Associate-Dallas",
+        "title": "Asset & Wealth Management-Cloud Engineer - Software Engineer -Associate",
+        "url": "https://higher.gs.com/roles/191876",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-22"
