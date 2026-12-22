@@ -734,6 +734,26 @@
       "at": "Dec 21 05:32 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 05:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 05:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 05:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 05:41 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2286,6 +2306,22 @@
         "years": "15+ yrs"
       },
       "slug": "pinterest"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634904",
+        "key": "10634904",
+        "location": "Northridge, California",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Mission Operations Engineer I, Amazon Leo Government",
+        "url": "https://www.amazon.jobs/en/jobs/10634904/mission-operations-engineer-i-amazon-leo-government",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-21"
