@@ -194,6 +194,11 @@
       "at": "Dec 22 10:12 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 10:21 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -612,6 +617,54 @@
         "years": "5+ yrs"
       },
       "slug": "goldman-sachs"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634842",
+        "key": "10634842",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Senior Software Development Engineer, S3 Auth Data Plane",
+        "url": "https://www.amazon.jobs/en/jobs/10634842/senior-software-development-engineer-s3-auth-data-plane",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818168",
+        "key": "210818168",
+        "location": "Chicago, IL, United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "$114K\u2013$155K",
+        "source_posted": "2026-12-22",
+        "title": "Backend Software Engineer III - JAVA/Springboot",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818168",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "75135",
+        "key": "75135",
+        "location": "United States",
+        "posted": "2026-12-22",
+        "salary": "$84K\u2013$166K",
+        "source_posted": "2026-12-22",
+        "title": "Site STA engineer",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75135",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-22"
