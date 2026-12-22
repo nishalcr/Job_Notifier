@@ -664,6 +664,21 @@
       "at": "Dec 22 04:31 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:54 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 04:54 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 04:55 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2187,6 +2202,39 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149735",
+        "key": "149735",
+        "location": "Chicago, US",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Research",
+        "title": "Research Scientist",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149735",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290397",
+        "key": "JR0290397",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-22",
+        "salary": "$52K\u2013$200K",
+        "source_posted": "Posted Today",
+        "title": "Intel Contract Employee - Intel Foundry Module Development Engineer \u2013 Fab 25",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-22"
