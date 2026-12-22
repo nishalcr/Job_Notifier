@@ -144,6 +144,21 @@
       "at": "Dec 22 09:41 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 09:59 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 09:59 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 10:00 AM",
+      "company": "Oracle",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -430,6 +445,56 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635371",
+        "key": "10635371",
+        "location": "Austin, Texas",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Business Intelligence Engineer III, SCOT-FO",
+        "url": "https://www.amazon.jobs/en/jobs/10635371/business-intelligence-engineer-iii-scot-fo",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2103834143641313",
+        "key": "2103834143641313",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Advertising Technology / Engineering",
+        "title": "Software Engineer, Backend (Technical Leadership) - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/2103834143641313",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R123077",
+        "key": "R123077",
+        "location": "3900 N Capital of Texas Hwy, Austin, TX, USA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Staff Engineer, GPU RTL Firmware",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Staff-Engineer--GPU-RTL-Firmware_R123077",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
     }
   ],
   "last_sent": "2026-12-22"
