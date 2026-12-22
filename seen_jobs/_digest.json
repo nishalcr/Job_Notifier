@@ -414,6 +414,21 @@
       "at": "Dec 22 01:32 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 01:41 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 01:42 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 01:42 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1343,6 +1358,74 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702583-3543",
+        "key": "200702583-3543",
+        "location": "San Diego",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
+        "url": "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR",
+        "work_type": "",
+        "years": "4\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702580-3543",
+        "key": "200702580-3543",
+        "location": "San Diego",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Software Engineer - Device Management & Partners, CoreOS",
+        "url": "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200700248-0836",
+        "key": "200700248-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test - Energy Technologies",
+        "url": "https://jobs.apple.com/en-us/details/200700248-0836/software-development-engineer-in-test-energy-technologies?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702574-0836",
+        "key": "200702574-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Machine Learning Research Engineer, Graphics & Compute Accel",
+        "url": "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-22"
