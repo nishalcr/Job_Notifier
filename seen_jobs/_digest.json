@@ -4,8 +4,76 @@
       "at": "Dec 22 08:11 AM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 08:21 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:21 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:21 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:21 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:22 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 08:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8506755",
+        "key": "8506755",
+        "location": "New York City, NY",
+        "posted": "2026-12-22",
+        "salary": "$160K\u2013$235K",
+        "source_posted": "2026-12-22",
+        "title": "Senior Software Engineer, Deploy Platform",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "doordash"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025804",
+        "key": "JR-025804",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-22",
+        "salary": "$135K\u2013$218K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Staff Engineer - Cortex Xpanse, Collections",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Sr-Staff-Engineer---Cortex-Xpanse--Collections_JR-025804",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "paloalto"
+    }
+  ],
   "last_sent": "2026-12-22"
 }
