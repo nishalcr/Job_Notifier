@@ -564,6 +564,36 @@
       "at": "Dec 22 03:32 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 03:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 03:51 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 03:51 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 03:51 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 03:51 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 03:51 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1937,6 +1967,22 @@
         "source_posted": "December 22, 2026",
         "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
         "url": "https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634061",
+        "key": "10634061",
+        "location": "Austin, Texas",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10634061/software-development-engineer-server-platform-software-trainium-systems",
         "work_type": "",
         "years": "3+ yrs"
       },
