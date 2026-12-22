@@ -139,6 +139,11 @@
       "at": "Dec 22 09:31 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -346,6 +351,83 @@
         "source_posted": "2026-12-22",
         "title": "Sr. Staff Certification Platform Engineer",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002"
+      },
+      "slug": "databricks"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10631665",
+        "key": "10631665",
+        "location": "San Francisco, California",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer II, Video Edge, Amazon Interactive Video Service",
+        "url": "https://www.amazon.jobs/en/jobs/10631665/software-development-engineer-ii-video-edge-amazon-interactive-video-service",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818131",
+        "key": "210818131",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-22",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-22",
+        "title": "Python Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818131",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818776",
+        "key": "210818776",
+        "location": "Plano, TX, United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "Software Engineer III- Cassandra /AWS/Databricks",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818776",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139324",
+        "key": "R0139324",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-22",
+        "salary": "$176K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Engineer, Payments Integrity and Resilience",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Payments-Integrity-and-Resilience_R0139324",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8997347002",
+        "key": "8997347002",
+        "location": "New York City, New York",
+        "posted": "2026-12-22",
+        "source_posted": "2026-12-22",
+        "title": "Founding Engineer (Staff level), Stealth AI Product",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002"
       },
       "slug": "databricks"
     }
