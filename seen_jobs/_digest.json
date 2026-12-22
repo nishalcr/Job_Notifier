@@ -1634,6 +1634,26 @@
       "at": "Dec 22 05:01 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 05:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 05:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 05:11 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 05:11 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3451,6 +3471,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/104469999925502662",
         "work_type": "Remote",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "95357247554495174",
+        "key": "95357247554495174",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Cloud Key Management Service",
+        "title": "Staff Software Engineer, Cloud Key Management Service",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/95357247554495174",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
