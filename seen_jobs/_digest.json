@@ -604,6 +604,26 @@
       "at": "Dec 22 04:01 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 04:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 04:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:12 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2045,6 +2065,24 @@
         "years": "8+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Search Ads DS Agentic is part of the Ads Metrics organization supporting Google's core Search Ads products. We build reliable analytical tools, AI-assisted workflows, and core measurement infrastructure that help teams across Search Ads deliver faster, rigorous, and reproducible",
+        "job_id": "140704611777290950",
+        "key": "140704611777290950",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Search Ads Agentic",
+        "title": "Senior Research Data Scientist, Search Ads Agentic",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/140704611777290950",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-22"
