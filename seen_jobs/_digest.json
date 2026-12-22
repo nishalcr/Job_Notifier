@@ -644,6 +644,26 @@
       "at": "Dec 22 04:21 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 04:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:31 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:31 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:31 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2119,6 +2139,38 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373274",
+        "key": "JR373274",
+        "location": "3 Locations",
+        "posted": "2026-12-22",
+        "salary": "$148K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer SMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354639",
+        "key": "354639",
+        "location": "United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "$119K\u2013$194K",
+        "source_posted": "2026-12-17",
+        "title": "Principal Cloud Network Architect",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354639",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-22"
