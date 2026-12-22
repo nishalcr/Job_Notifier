@@ -1354,6 +1354,31 @@
       "at": "Dec 22 01:32 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 01:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 01:41 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 01:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 01:41 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 01:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3101,6 +3126,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/115487106435818182",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "We build the open-source, developer-first orchestration and runtime foundations that power modern AI and autonomous agent workloads. Both Kubernetes and agentic infrastructure are at the core of our work, and we care deeply about advancing the entire open-source AI and agent ecos",
+        "job_id": "76441249510236870",
+        "key": "76441249510236870",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Open Agent Infrastructure / GKE",
+        "title": "Senior Staff Software Engineer, Open Agent Infrastructure, GKE",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/76441249510236870",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
