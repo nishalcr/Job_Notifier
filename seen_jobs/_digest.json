@@ -694,6 +694,11 @@
       "at": "Dec 21 04:51 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 21 05:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2198,6 +2203,38 @@
         "years": "8+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373421",
+        "key": "JR373421",
+        "location": "3 Locations",
+        "posted": "2026-12-22",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Lead AI Engineer - Agent Optimization & RL",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Lead-AI-Engineer---Agent-Optimization---RL_JR373421",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373412",
+        "key": "JR373412",
+        "location": "New York - New York",
+        "posted": "2026-12-22",
+        "salary": "$172K\u2013$286K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/New-York---New-York/Software-Engineering_JR373412",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-21"
