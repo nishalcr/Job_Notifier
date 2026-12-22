@@ -119,6 +119,26 @@
       "at": "Dec 22 09:22 AM",
       "company": "Oracle",
       "message": "Broken for 3 consecutive runs. Last error: Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=25,offset=0,sortBy=POSTING_DATES_DESC,locationId=300000000149325\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: application/json\n    - accept-encoding: gzip,deflate,br\n"
+    },
+    {
+      "at": "Dec 22 09:31 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 09:31 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 09:31 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:31 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -265,6 +285,69 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635356",
+        "key": "10635356",
+        "location": "New York, New York",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Sr. Applied Scientist, Agent Evaluation and Experimentation, DTx Science",
+        "url": "https://www.amazon.jobs/en/jobs/10635356/sr-applied-scientist-agent-evaluation-and-experimentation-dtx-science",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "3421177881408026",
+        "key": "3421177881408026",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Advertising Technology / Engineering",
+        "title": "Software Engineer, Full Stack - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/3421177881408026",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210805890",
+        "key": "210805890",
+        "location": "Wilmington, DE, United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "title": "Quant Analytics Senior Associate - Trust & Security",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805890",
+        "work_type": "Onsite",
+        "years": "10+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8996166002",
+        "key": "8996166002",
+        "location": "United States",
+        "posted": "2026-12-22",
+        "source_posted": "2026-12-22",
+        "title": "Sr. Staff Certification Platform Engineer",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-22"
