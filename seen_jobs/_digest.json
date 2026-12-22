@@ -794,6 +794,21 @@
       "at": "Dec 21 06:12 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 06:26 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 06:26 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 21 06:26 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2394,6 +2409,22 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR371615",
+        "key": "JR371615",
+        "location": "California - San Francisco",
+        "posted": "2026-12-22",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Principal Member of Technical Staff - Core Migration",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Principal-Member-of-Technical-Staff---Core-Migration_JR371615",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-21"
