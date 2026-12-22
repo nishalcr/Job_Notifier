@@ -284,6 +284,21 @@
       "at": "Dec 22 11:21 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:32 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 11:32 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:32 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -881,6 +896,70 @@
         "years": ""
       },
       "slug": "ford"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210813559",
+        "key": "210813559",
+        "location": "Wilmington, DE, United States",
+        "posted": "2026-12-22",
+        "salary": "$100K\u2013$155K",
+        "source_posted": "2026-12-22",
+        "title": "Quant Analytics Senior associate - Card Data Analytics",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813559",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "DoorDash",
+      "job": {
+        "job_id": "8507237",
+        "key": "8507237",
+        "location": "Oakland, CA; +2 more",
+        "posted": "2026-12-22",
+        "salary": "$137K\u2013$292K",
+        "source_posted": "2026-12-22",
+        "title": "Perception Engineer - Dot",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8507237",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "doordash"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290074",
+        "key": "JR0290074",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Module Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0290074",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354184",
+        "key": "354184",
+        "location": "United States",
+        "posted": "2026-12-22",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-22",
+        "title": "Bilingual Sr Licensed Pharmacy Researcher",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354184",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-22"
