@@ -1,7 +1,9 @@
 {
   "adobe": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-22T08:32:25+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "amd": {
     "broken_since": "2026-12-17T16:42:03+00:00",
@@ -9,11 +11,19 @@
     "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://careers.amd.com/api/jobs?page=1&sortBy=posted_date&descending=true&internal=false&country=United+States\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge",
     "status": "broken"
   },
+  "apple": {
+    "consecutive_failures": 1,
+    "last_error": "Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://jobs.apple.com/en-us/search?location=united-states-USA&team=apps-and-frameworks-SFTWR-AF+cloud-and-infrastructure-SFTWR-CLD+core-operating-systems-SFTWR-COS+devops-and-site-reliability-SFTWR-DSR+engineeri"
+  },
   "atlassian": {
     "broken_since": "2026-12-17T16:31:45+00:00",
     "consecutive_failures": 3,
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
+  },
+  "cisco": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "cvs_wd": {
     "broken_since": "2026-12-22T08:01:25+00:00",
@@ -21,26 +31,8 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "databricks": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
-  },
-  "disney": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "godaddy": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
-  },
-  "hp": {
-    "broken_since": "2026-12-22T07:31:20+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
   "intel": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "nvidia": {
@@ -56,19 +48,11 @@
     "status": "broken"
   },
   "paypal": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
-  "pinterest": {
+  "redhat": {
     "consecutive_failures": 1,
-    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
-  },
-  "reddit": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
-  },
-  "samsung": {
-    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "spotify": {
@@ -77,18 +61,10 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
-  "stripe": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
-  },
   "yahoo": {
     "broken_since": "2026-12-22T08:21:52+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
-  },
-  "zscaler": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
   }
 }
