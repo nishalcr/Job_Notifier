@@ -1584,6 +1584,11 @@
       "at": "Dec 22 04:11 AM",
       "company": "NVIDIA",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 04:22 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3369,6 +3374,22 @@
         "years": "5+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290077",
+        "key": "JR0290077",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-22",
+        "salary": "$134K\u2013$189K",
+        "source_posted": "Posted Today",
+        "title": "Module Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0290077",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-21"
