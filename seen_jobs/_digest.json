@@ -449,6 +449,16 @@
       "at": "Dec 22 02:02 PM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 02:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 02:11 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1495,6 +1505,24 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1179914281250695",
+        "key": "1179914281250695",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering / Engineering",
+        "title": "Software Engineer, Multimedia & Multimodal AI",
+        "url": "https://www.metacareers.com/profile/job_details/1179914281250695",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-22"
