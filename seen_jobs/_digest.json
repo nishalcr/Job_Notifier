@@ -384,6 +384,21 @@
       "at": "Dec 22 12:41 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 12:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 12:51 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 12:51 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1143,6 +1158,39 @@
         "source_posted": "December 22, 2026",
         "title": "Software Development Engineer II, EC2 UltraServer Availability",
         "url": "https://www.amazon.jobs/en/jobs/10623996/software-development-engineer-ii-ec2-ultraserver-availability",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200671949-0836",
+        "key": "200671949-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "WPC Apple Card Data Scientist",
+        "url": "https://jobs.apple.com/en-us/details/200671949-0836/wpc-apple-card-data-scientist?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635957",
+        "key": "10635957",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Applied Scientist, WWGS Data and Science",
+        "url": "https://www.amazon.jobs/en/jobs/10635957/applied-scientist-wwgs-data-and-science",
         "work_type": "",
         "years": "3+ yrs"
       },
