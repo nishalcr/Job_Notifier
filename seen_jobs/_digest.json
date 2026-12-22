@@ -104,6 +104,21 @@
       "at": "Dec 22 09:11 AM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:21 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:21 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 09:22 AM",
+      "company": "Oracle",
+      "message": "Broken for 3 consecutive runs. Last error: Timeout on page 1: APIRequestContext.get: Timeout 30000ms exceeded.\nCall log:\n  - \u2192 GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=25,offset=0,sortBy=POSTING_DATES_DESC,locationId=300000000149325\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36\n    - accept: application/json\n    - accept-encoding: gzip,deflate,br\n"
     }
   ],
   "jobs": [
@@ -232,6 +247,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634421",
+        "key": "10634421",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Senior Applied Scientist, Rapid & Rural Logistics (R2L) Analytics",
+        "url": "https://www.amazon.jobs/en/jobs/10634421/senior-applied-scientist-rapid-rural-logistics-r2l-analytics",
+        "work_type": "Hybrid",
+        "years": ""
       },
       "slug": "amazon"
     }
