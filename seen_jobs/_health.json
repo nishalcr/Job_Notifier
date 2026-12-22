@@ -1,6 +1,6 @@
 {
   "adobe": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "amd": {
@@ -21,15 +21,33 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
+  "databricks": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "disney": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "godaddy": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
   "hp": {
     "broken_since": "2026-12-22T07:31:20+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "nvidia": {
-    "consecutive_failures": 2,
+  "intel": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "nvidia": {
+    "broken_since": "2026-12-22T08:21:30+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "paloalto": {
     "broken_since": "2026-12-22T07:31:57+00:00",
@@ -37,14 +55,20 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "redhat": {
-    "broken_since": "2026-12-22T08:12:03+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
+  "paypal": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
+  "pinterest": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
+  "reddit": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
   },
   "samsung": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "spotify": {
@@ -53,8 +77,18 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
+  "stripe": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
+  },
   "yahoo": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "broken_since": "2026-12-22T08:21:52+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
+  },
+  "zscaler": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Greenhouse API request failed with status 429"
   }
 }
