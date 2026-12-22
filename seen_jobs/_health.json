@@ -24,7 +24,7 @@
     "status": "broken"
   },
   "cvs_wd": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "disney": {
@@ -34,7 +34,7 @@
     "status": "broken"
   },
   "hp": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "intel": {
@@ -48,6 +48,10 @@
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
+  },
+  "paramount": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: APIRequestContext.get: getaddrinfo ENOTFOUND careers.paramount.com\nCall log:\n  - \u2192 GET https://careers.paramount.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0\n    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Ge"
   },
   "paypal": {
     "broken_since": "2026-12-22T13:31:45+00:00",
@@ -71,12 +75,6 @@
     "broken_since": "2026-12-09T06:02:05+00:00",
     "consecutive_failures": 3,
     "last_error": "No jobs extracted. The page structure may have changed.",
-    "status": "broken"
-  },
-  "yahoo": {
-    "broken_since": "2026-12-22T11:51:46+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   }
 }
