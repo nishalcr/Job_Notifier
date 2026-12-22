@@ -1925,6 +1925,22 @@
         "years": "8+ yrs"
       },
       "slug": "salesforce"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634063",
+        "key": "10634063",
+        "location": "Austin, Texas",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-22"
