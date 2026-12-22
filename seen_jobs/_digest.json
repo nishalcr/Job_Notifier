@@ -434,6 +434,21 @@
       "at": "Dec 22 01:52 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 02:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 02:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 02:02 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1431,6 +1446,55 @@
         "years": ""
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635999",
+        "key": "10635999",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Software Development Engineer II, Amazon Compensation Technology",
+        "url": "https://www.amazon.jobs/en/jobs/10635999/software-development-engineer-ii-amazon-compensation-technology",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818432",
+        "key": "210818432",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-22",
+        "title": "Lead Software Engineer - Data Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818432",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071528",
+        "key": "1970393557139365",
+        "location": "Multiple Locations",
+        "posted": "2026-12-22",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-22",
+        "team": "Service Engineering",
+        "title": "Service Engineering II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139365",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-22"
