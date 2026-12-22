@@ -459,6 +459,16 @@
       "at": "Dec 22 02:11 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 02:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 02:22 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1523,6 +1533,39 @@
         "years": "6+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818373",
+        "key": "210818373",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-22",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-22",
+        "title": "Sr Lead Software Engineer - Java/ AI",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818373",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072006",
+        "key": "1970393557140873",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-22",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-22",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557140873",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-22"
