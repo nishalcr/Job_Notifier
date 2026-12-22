@@ -549,6 +549,21 @@
       "at": "Dec 22 03:21 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 03:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 03:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 03:32 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1845,6 +1860,71 @@
         "years": "15+ yrs"
       },
       "slug": "netflix"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702578-0836",
+        "key": "200702578-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Software Development Engineer in Test",
+        "url": "https://jobs.apple.com/en-us/details/200702578-0836/software-development-engineer-in-test?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636048",
+        "key": "10636048",
+        "location": "New York, New York",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Applied Scientist II, Sponsored Products and Brands",
+        "url": "https://www.amazon.jobs/en/jobs/10636048/applied-scientist-ii-sponsored-products-and-brands",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634060",
+        "key": "10634060",
+        "location": "Austin, Texas",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Sr. Network Development Engineer, AI/ML Systems, Trainium Systems",
+        "url": "https://www.amazon.jobs/en/jobs/10634060/sr-network-development-engineer-ai-ml-systems-trainium-systems",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR372718",
+        "key": "JR372718",
+        "location": "2 Locations",
+        "posted": "2026-12-22",
+        "salary": "$197K\u2013$345K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering PMTS",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-22"
