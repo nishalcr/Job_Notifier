@@ -1253,6 +1253,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355173",
+        "key": "355173",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-22",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355173",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-22"
