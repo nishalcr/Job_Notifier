@@ -299,6 +299,16 @@
       "at": "Dec 22 11:32 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 11:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -960,6 +970,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139930",
+        "key": "R0139930",
+        "location": "4 Locations",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Data-Scientist_R0139930",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-22"
