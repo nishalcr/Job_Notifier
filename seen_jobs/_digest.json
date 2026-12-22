@@ -404,6 +404,11 @@
       "at": "Dec 22 01:02 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 01:14 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1200,6 +1205,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032376",
+        "key": "JR2032376",
+        "location": "2 Locations",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Engineer, Local AI - Agents and Systems",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Engineer--Local-AI---Agents-and-Systems_JR2032376",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355161",
+        "key": "355161",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "$83K\u2013$166K",
+        "source_posted": "2026-12-22",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355161",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355168",
+        "key": "355168",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-22",
+        "salary": "$102K\u2013$210K",
+        "source_posted": "2026-12-22",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355168",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-22"
