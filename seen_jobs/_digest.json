@@ -274,6 +274,16 @@
       "at": "Dec 22 11:12 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:21 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:21 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -838,6 +848,39 @@
         "years": "12+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702418-3337",
+        "key": "200702418-3337",
+        "location": "Seattle",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "2026-12-22",
+        "team": "Software and Services",
+        "title": "Compute Runtime Software Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Ford",
+      "job": {
+        "job_id": "73971",
+        "key": "73971",
+        "location": "Redford, MI, United States",
+        "posted": "2026-12-22",
+        "salary": "$85K\u2013$193K",
+        "source_posted": "2026-12-22",
+        "title": "Site Reliability Engineer, CoreOS",
+        "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73971",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ford"
     }
   ],
   "last_sent": "2026-12-22"
