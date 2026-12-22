@@ -539,6 +539,16 @@
       "at": "Dec 22 03:12 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 03:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 03:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1802,6 +1812,39 @@
         "years": "5+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10630853",
+        "key": "10630853",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "System Development Engineer, Amazon Leo - SPORT Team",
+        "url": "https://www.amazon.jobs/en/jobs/10630853/system-development-engineer-amazon-leo-sport-team",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Netflix",
+      "job": {
+        "job_id": "JR44237",
+        "key": "790320309926",
+        "location": "Los Gatos,California,United States of America",
+        "posted": "2026-12-22",
+        "salary": "$499K\u2013$930K",
+        "source_posted": "",
+        "team": "Engineering",
+        "title": "Distributed Systems Engineer 6",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320309926",
+        "work_type": "Onsite",
+        "years": "15+ yrs"
+      },
+      "slug": "netflix"
     }
   ],
   "last_sent": "2026-12-22"
