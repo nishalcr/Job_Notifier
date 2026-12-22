@@ -364,6 +364,11 @@
       "at": "Dec 22 12:21 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 12:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1059,6 +1064,41 @@
         "years": ""
       },
       "slug": "meta"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1129588",
+        "key": "R1129588",
+        "location": "8000 Frankford Road, Dallas, Texas,United States",
+        "posted": "2026-12-22",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Senior Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1129588/Senior-Software-Development-Engineer",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025672",
+        "key": "JR-025672",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-22",
+        "salary": "$129K\u2013$209K",
+        "source_posted": "Posted Today",
+        "title": "Senior AI Engineer \u2013 Enterprise AI",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Senior-AI-Engineer---Enterprise-AI_JR-025672-1",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-22"
