@@ -239,6 +239,31 @@
       "at": "Dec 22 10:51 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 11:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:01 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 11:02 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:02 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 11:02 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -738,6 +763,39 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148575",
+        "key": "148575",
+        "location": "Multiple Cities",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Confluent - Senior Business Analyst, NetSuite & SAP Migration",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148575",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139931",
+        "key": "R0139931",
+        "location": "2 Locations",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139931",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
     }
   ],
   "last_sent": "2026-12-22"
