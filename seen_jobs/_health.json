@@ -1,4 +1,8 @@
 {
+  "adobe": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "amd": {
     "broken_since": "2026-12-17T16:42:03+00:00",
     "consecutive_failures": 3,
@@ -11,18 +15,8 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
-  "cisco": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "cvs_wd": {
     "broken_since": "2026-12-22T08:01:25+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "disney": {
-    "broken_since": "2026-12-22T07:11:26+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
@@ -34,7 +28,7 @@
     "status": "broken"
   },
   "nvidia": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "paloalto": {
@@ -44,7 +38,13 @@
     "status": "broken"
   },
   "redhat": {
-    "consecutive_failures": 2,
+    "broken_since": "2026-12-22T08:12:03+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
+  },
+  "samsung": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "spotify": {
@@ -54,7 +54,7 @@
     "status": "broken"
   },
   "yahoo": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   }
 }
