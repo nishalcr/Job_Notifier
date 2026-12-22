@@ -409,6 +409,11 @@
       "at": "Dec 22 01:14 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 01:32 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1266,6 +1271,75 @@
         "title": "Software Developer 3",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355173",
         "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1129472",
+        "key": "R1129472",
+        "location": "Work at Home, Texas, United States",
+        "posted": "2026-12-22",
+        "salary": "$93K\u2013$185K",
+        "source_posted": "",
+        "team": "Digital Engineering & Architecture",
+        "title": "Senior Software Development Engineer",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1129472/Senior-Software-Development-Engineer",
+        "work_type": "Hybrid",
+        "years": "7\u201310 yrs"
+      },
+      "slug": "cvs"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1609465697215996",
+        "key": "1609465697215996",
+        "location": "Ashburn, VA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Austin, TX",
+        "title": "Network Engineer, Engineering R&D Environments",
+        "url": "https://www.metacareers.com/profile/job_details/1609465697215996",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139684",
+        "key": "R0139684",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-22",
+        "salary": "$144K\u2013$213K",
+        "source_posted": "Posted Today",
+        "title": "Sr Software Engineer, Venmo Risk",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Software-Engineer--Venmo-Risk_R0139684",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355154",
+        "key": "355154",
+        "location": "United States; +1 more",
+        "posted": "2026-12-22",
+        "salary": "$123K\u2013$306K",
+        "source_posted": "2026-12-22",
+        "title": "Lead Principal Data Systems Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355154",
+        "work_type": "Hybrid",
         "years": ""
       },
       "slug": "oracle"
