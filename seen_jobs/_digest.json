@@ -54,6 +54,16 @@
       "at": "Dec 22 08:31 AM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:50 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 08:50 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -120,6 +130,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R123138",
+        "key": "R123138",
+        "location": "12100 Samsung Blvd, Austin, TX, USA",
+        "posted": "2026-12-22",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "GCS Quality Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/GCS-Quality-Engineer_R123138",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210818865",
+        "key": "210818865",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-22",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-22",
+        "title": "Full-Stack Java React Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008056",
+        "key": "R1008056",
+        "location": "4 Locations",
+        "posted": "2026-12-22",
+        "salary": "$179K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Security Engineer 4",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Security-Engineer-4_R1008056-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-22"
