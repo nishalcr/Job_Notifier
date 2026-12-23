@@ -284,6 +284,21 @@
       "at": "Dec 23 11:51 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 12:01 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 12:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 12:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -792,6 +807,70 @@
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
       },
       "slug": "databricks"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817106",
+        "key": "210817106",
+        "location": "Tampa, FL, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Lead Software Engineer - Java/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817106",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139877",
+        "key": "R0139877",
+        "location": "2 Locations",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Sr Data Scientist",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Data-Scientist_R0139877",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290324",
+        "key": "JR0290324",
+        "location": "US, California, Folsom",
+        "posted": "2026-12-23",
+        "salary": "$96K\u2013$135K",
+        "source_posted": "Posted Today",
+        "title": "GPU Software Development Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "322167",
+        "key": "322167",
+        "location": "United States",
+        "posted": "2026-12-23",
+        "salary": "$137K\u2013$338K",
+        "source_posted": "2026-12-23",
+        "title": "AI Performance Architect",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/322167",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-23"
