@@ -469,6 +469,16 @@
       "at": "Dec 23 02:11 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 02:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 02:21 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1352,6 +1362,54 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637039",
+        "key": "10637039",
+        "location": "New York, New York",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Sr. Robotics Software Engineer, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10637039/sr-robotics-software-engineer-fauna",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210812298",
+        "key": "210812298",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-23",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-23",
+        "title": "Software Engineer III- Mainframe",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812298",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R247837",
+        "key": "R247837",
+        "location": "2 Locations",
+        "posted": "2026-12-23",
+        "salary": "$101K\u2013$115K",
+        "source_posted": "Posted Today",
+        "title": "Senior Business Analyst - Global Payment Network",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Senior-Business-Analyst---Global-Payment-Network_R247837-2",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-23"
