@@ -369,6 +369,16 @@
       "at": "Dec 23 01:01 PM",
       "company": "HP",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:11 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 01:11 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -989,6 +999,24 @@
         "years": "1+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "130116589679715014",
+        "key": "130116589679715014",
+        "location": "Seattle, WA, USA; +1 more",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Trust and Safety Intel Security Engineering",
+        "title": "Staff Security Engineer, Trust and Safety Intel Security Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/130116589679715014",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-23"
