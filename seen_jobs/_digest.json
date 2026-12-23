@@ -1204,6 +1204,26 @@
       "at": "Dec 23 12:31 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 12:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 12:41 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 12:42 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 12:42 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3034,6 +3054,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/109802287722832582",
         "work_type": "Remote",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "135368132091880134",
+        "key": "135368132091880134",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure",
+        "title": "Software Engineer III, Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/135368132091880134",
+        "work_type": "Remote",
+        "years": "2+ yrs"
       },
       "slug": "google"
     }
