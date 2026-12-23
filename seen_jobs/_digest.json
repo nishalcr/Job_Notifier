@@ -594,6 +594,36 @@
       "at": "Dec 23 04:21 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 04:31 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 04:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 04:31 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 04:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 04:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 04:31 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1784,6 +1814,54 @@
         "years": "3+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "PayPal",
+      "job": {
+        "job_id": "R0139107",
+        "key": "R0139107",
+        "location": "San Jose, California, United States of America",
+        "posted": "2026-12-23",
+        "salary": "$176K\u2013$262K",
+        "source_posted": "Posted Today",
+        "title": "Staff Database Engineer",
+        "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Database-Engineer_R0139107",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "paypal"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355385",
+        "key": "355385",
+        "location": "Seattle, WA, United States; +1 more",
+        "posted": "2026-12-23",
+        "salary": "$114K\u2013$306K",
+        "source_posted": "2026-12-23",
+        "title": "Lead Principal Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355385",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354462",
+        "key": "354462",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-23",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-17",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354462",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-23"
