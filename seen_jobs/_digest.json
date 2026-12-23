@@ -1239,6 +1239,16 @@
       "at": "Dec 23 01:02 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:11 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3087,6 +3097,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/135368132091880134",
         "work_type": "Remote",
         "years": "2+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "96069387491910342",
+        "key": "96069387491910342",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "ML Compilers / TPU",
+        "title": "Staff Software Engineer, ML Compilers, TPU",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/96069387491910342",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
