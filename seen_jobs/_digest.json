@@ -1739,6 +1739,11 @@
       "at": "Dec 23 07:21 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 07:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3749,6 +3754,41 @@
         "years": "2+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "141327485114426054",
+        "key": "141327485114426054",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Ads and Commerce Advisor Platform",
+        "title": "Staff Software Engineer, Ads and Commerce Advisor Platform",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/141327485114426054",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150789",
+        "key": "150789",
+        "location": "Multiple Cities",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Forward Deployed Architect",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150789",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-22"
