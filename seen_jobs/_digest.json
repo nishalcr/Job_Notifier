@@ -189,6 +189,26 @@
       "at": "Dec 23 10:32 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 10:41 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 10:41 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 10:41 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 10:41 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -490,6 +510,55 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635011",
+        "key": "10635011",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Senior Linux Kernel Developer, Amazon Linux",
+        "url": "https://www.amazon.jobs/en/jobs/10635011/senior-linux-kernel-developer-amazon-linux",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815992",
+        "key": "210815992",
+        "location": "Tampa, FL, United States; +1 more",
+        "posted": "2026-12-23",
+        "salary": "$100K\u2013$125K",
+        "source_posted": "2026-12-23",
+        "title": "Software Engineer II - Observability Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815992",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149520",
+        "key": "149520",
+        "location": "Multiple Cities",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent - Staff Software Developer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149520",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-23"
