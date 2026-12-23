@@ -1,5 +1,90 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 23 08:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 08:12 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 08:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Google Cloud Consulting Professional Services team guides customers through the moments that matter most in their cloud journey to help businesses thrive. We help customers transform and evolve their business through the use of Google\u2019s global network, web-scale data centers,",
+        "job_id": "114576367210635974",
+        "key": "114576367210635974",
+        "location": "Atlanta, GA, USA; +5 more",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "PSO NorthAm",
+        "title": "Cloud Platforms and Infrastructure Engineer, PSO NorthAm",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/114576367210635974",
+        "work_type": "Remote",
+        "years": "3+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1157623203700639",
+        "key": "1157623203700639",
+        "location": "Rayville, LA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data Center / Infrastructure / Network Engineering",
+        "title": "Network Engineer, Foundation & Support",
+        "url": "https://www.metacareers.com/profile/job_details/1157623203700639",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290393",
+        "key": "JR0290393",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-23",
+        "salary": "$52K\u2013$200K",
+        "source_posted": "Posted Today",
+        "title": "Intel Contract Employee \u2013Intel Foundry Module Engineer - Fab 25",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Intel-Contract-Employee--Intel-Foundry-Module-Engineer---Fab-25_JR0290393",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "intel"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008138",
+        "key": "R1008138",
+        "location": "2 Locations",
+        "posted": "2026-12-23",
+        "salary": "$197K\u2013$246K",
+        "source_posted": "Posted Today",
+        "title": "Mobile Engineer 4 (iOS Engineer)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    }
+  ],
   "last_sent": "2026-12-23"
 }
