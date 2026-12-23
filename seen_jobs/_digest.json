@@ -3326,6 +3326,42 @@
         "years": "6+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "We are looking for a Staff Software Engineer to lead major architectural evolutions in our core distributed storage engine and help shape our block storage strategy for AI and agentic workloads. A central focus of this role is modernizing our background storage management layer.",
+        "job_id": "102508127584166598",
+        "key": "102508127584166598",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Persistent Disk / AI and Infrastructure",
+        "title": "Staff Software Engineer, Persistent Disk, AI and Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/102508127584166598",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "73147318831850182",
+        "key": "73147318831850182",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "BigQuery Workload Management",
+        "title": "Software Engineer, BigQuery Workload Management",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/73147318831850182",
+        "work_type": "Remote",
+        "years": "2+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-22"
