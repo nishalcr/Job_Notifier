@@ -269,6 +269,21 @@
       "at": "Dec 23 11:41 AM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 11:51 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 11:51 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 11:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -748,6 +763,35 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819622",
+        "key": "210819622",
+        "location": "Tampa, FL, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Engineer III - Java/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819622",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Databricks",
+      "job": {
+        "job_id": "8975456002",
+        "key": "8975456002",
+        "location": "New York City, New York; +1 more",
+        "posted": "2026-12-23",
+        "source_posted": "2026-12-23",
+        "title": "AI FDE (Forward Deployed Engineer), Master\u2019s/PhD New Grad (2027)",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
+      },
+      "slug": "databricks"
     }
   ],
   "last_sent": "2026-12-23"
