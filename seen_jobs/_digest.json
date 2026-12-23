@@ -534,6 +534,31 @@
       "at": "Dec 23 03:32 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:41 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 03:41 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:41 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:41 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1657,6 +1682,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10637077/sr-supplier-quality-engineer-amazon-leo-supplier-quality-assurance",
         "work_type": "",
         "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623415",
+        "key": "10623415",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Senior SDE, OpenSearch, AWS OpenSearch",
+        "url": "https://www.amazon.jobs/en/jobs/10623415/senior-sde-opensearch-aws-opensearch",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "amazon"
     }
