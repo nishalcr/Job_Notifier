@@ -209,6 +209,21 @@
       "at": "Dec 23 10:41 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 10:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 10:51 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 10:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -559,6 +574,38 @@
         "years": "2+ yrs"
       },
       "slug": "ibm"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210773684",
+        "key": "210773684",
+        "location": "Tampa, FL, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Lead Software Engineer - Java/AWS",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773684",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "Dell",
+      "job": {
+        "job_id": "298395",
+        "key": "298395",
+        "location": "Hopkinton, MA, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Senior Principal Systems Development Engineer",
+        "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/298395",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "dell"
     }
   ],
   "last_sent": "2026-12-23"
