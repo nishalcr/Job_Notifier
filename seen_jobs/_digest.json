@@ -1309,6 +1309,26 @@
       "at": "Dec 23 02:02 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 02:12 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 02:12 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 02:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 02:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3175,6 +3195,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/96069387491910342",
         "work_type": "Remote",
         "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Our Security team works to create and maintain the safest operating environment for Google's users and developers. Security Engineers work with network equipment and actively monitor our systems for attacks and intrusions. In this role, you will also work with software engineers",
+        "job_id": "75873557912920774",
+        "key": "75873557912920774",
+        "location": "San Jose, CA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Red Team",
+        "title": "Senior Security Engineer, Red Team",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/75873557912920774",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "88012166283567814",
+        "key": "88012166283567814",
+        "location": "Kirkland, WA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure",
+        "title": "Senior Software Engineer, Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/88012166283567814",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
