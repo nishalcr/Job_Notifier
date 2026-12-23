@@ -434,6 +434,26 @@
       "at": "Dec 23 01:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 02:05 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 02:05 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 02:05 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 02:05 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1252,6 +1272,71 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702834-0836",
+        "key": "200702834-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Software Development Engineer - Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200702834-0836/software-development-engineer-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637004",
+        "key": "10637004",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Dev Engineer II - AMZ10563863",
+        "url": "https://www.amazon.jobs/en/jobs/10637004/software-dev-engineer-ii-amz10563863",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637005",
+        "key": "10637005",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Data Engineer II - AMZ10573429",
+        "url": "https://www.amazon.jobs/en/jobs/10637005/data-engineer-ii-amz10573429",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355380",
+        "key": "355380",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Software Developer 3",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355380",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-23"
