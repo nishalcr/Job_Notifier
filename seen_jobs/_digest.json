@@ -679,6 +679,26 @@
       "at": "Dec 22 04:55 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 05:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 05:11 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 05:12 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 05:12 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2235,6 +2255,23 @@
         "years": "1+ yrs"
       },
       "slug": "intel"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200684819-0836",
+        "key": "200684819-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Senior Data Engineer - Services Special Project",
+        "url": "https://jobs.apple.com/en-us/details/200684819-0836/senior-data-engineer-services-special-project?team=SFTWR",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-22"
