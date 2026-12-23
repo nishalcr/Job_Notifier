@@ -574,6 +574,21 @@
       "at": "Dec 23 03:52 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 04:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 04:01 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 04:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1715,6 +1730,55 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702527-3956",
+        "key": "200702527-3956",
+        "location": "Sunnyvale",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "RealityKit Framework Engineer, Vision Products Software",
+        "url": "https://jobs.apple.com/en-us/details/200702527-3956/realitykit-framework-engineer-vision-products-software?team=SFTWR",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1133978",
+        "key": "R1133978",
+        "location": "IL - Work from home",
+        "posted": "2026-12-23",
+        "salary": "$102K\u2013$204K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Senior-Software-Development-Engineer_R1133978",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1133985",
+        "key": "R1133985",
+        "location": "IL - Work from home",
+        "posted": "2026-12-23",
+        "salary": "$65K\u2013$173K",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Software-Development-Engineer_R1133985",
+        "work_type": "Remote",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-23"
