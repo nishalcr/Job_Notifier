@@ -839,6 +839,21 @@
       "at": "Dec 22 07:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 07:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 07:21 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 22 07:21 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2557,6 +2572,38 @@
         "years": "5+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636283",
+        "key": "10636283",
+        "location": "San Francisco, California",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",
+        "url": "https://www.amazon.jobs/en/jobs/10636283/member-of-technical-staff-science-frontier-ai-robotics-far",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636282",
+        "key": "10636282",
+        "location": "San Francisco, California",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",
+        "url": "https://www.amazon.jobs/en/jobs/10636282/member-of-technical-staff-science-frontier-ai-robotics-far",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-22"
