@@ -409,6 +409,11 @@
       "at": "Dec 23 01:31 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 01:41 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1176,6 +1181,23 @@
         "years": "6\u201310 yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150969",
+        "key": "150969",
+        "location": "New York, US",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Oracle Cloud Architect  - OCI Database & Infrastructure",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150969",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-23"
