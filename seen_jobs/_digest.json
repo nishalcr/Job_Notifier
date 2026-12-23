@@ -129,6 +129,16 @@
       "at": "Dec 23 09:32 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 09:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 09:51 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -301,6 +311,39 @@
         "years": "5+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Stripe",
+      "job": {
+        "job_id": "8470904",
+        "key": "8470904",
+        "location": "New York; +1 more",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "title": "Staff Engineer, Network Primitives",
+        "url": "https://stripe.com/jobs/search?gh_jid=8470904",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "stripe"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071853",
+        "key": "1970393557140417",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-23",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-23",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557140417",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-23"
