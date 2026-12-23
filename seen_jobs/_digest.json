@@ -2747,6 +2747,22 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636307",
+        "key": "10636307",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Data Engineer II, Veritas, Security Tools Foundation",
+        "url": "https://www.amazon.jobs/en/jobs/10636307/data-engineer-ii-veritas-security-tools-foundation",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-22"
