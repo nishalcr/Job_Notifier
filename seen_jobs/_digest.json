@@ -524,6 +524,16 @@
       "at": "Dec 23 03:11 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 03:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1633,6 +1643,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637077",
+        "key": "10637077",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Sr. Supplier Quality Engineer, Amazon Leo Supplier Quality Assurance",
+        "url": "https://www.amazon.jobs/en/jobs/10637077/sr-supplier-quality-engineer-amazon-leo-supplier-quality-assurance",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-23"
