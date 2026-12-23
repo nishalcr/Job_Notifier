@@ -414,6 +414,26 @@
       "at": "Dec 23 01:41 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:51 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:51 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1194,6 +1214,40 @@
         "team": "Software Engineering",
         "title": "Oracle Cloud Architect  - OCI Database & Infrastructure",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=150969",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150628",
+        "key": "150628",
+        "location": "Multiple Cities",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150628",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150971",
+        "key": "150971",
+        "location": "San Francisco, US",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Data & Analytics",
+        "title": "Agentic AI Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150971",
         "work_type": "Hybrid",
         "years": ""
       },
