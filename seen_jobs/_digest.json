@@ -1559,6 +1559,16 @@
       "at": "Dec 23 05:02 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 05:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 05:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3533,6 +3543,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/104091424328164038",
         "work_type": "Remote",
         "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "The Merchant Data Science team is a global group of data scientists and engineers across the US, London, and Zurich within Google's Merchant Shopping organization. Our mission is to understand how merchants grow and succeed on Google, and to give product and engineering teams the",
+        "job_id": "106950154560381638",
+        "key": "106950154560381638",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "",
+        "team": "Merchant Shopping",
+        "title": "Senior Data Engineer, Merchant Shopping",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/106950154560381638",
+        "work_type": "Remote",
+        "years": "5+ yrs"
       },
       "slug": "google"
     }
