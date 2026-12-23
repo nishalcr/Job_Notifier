@@ -509,6 +509,21 @@
       "at": "Dec 23 03:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 03:11 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 03:11 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1488,6 +1503,88 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702844-0836",
+        "key": "200702844-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Wireless Software Development Engineer, Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200702844-0836/wireless-software-development-engineer-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702839-0836",
+        "key": "200702839-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "2026-12-23",
+        "team": "Software and Services",
+        "title": "Senior Wireless Standard Engineer - Wireless Technologies & Ecosystems",
+        "url": "https://jobs.apple.com/en-us/details/200702839-0836/senior-wireless-standard-engineer-wireless-technologies-ecosystems?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637066",
+        "key": "10637066",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Front-End Engineer II, AWS Agentic WorkSpaces -  WorkSpaces Admin and Builder CX",
+        "url": "https://www.amazon.jobs/en/jobs/10637066/front-end-engineer-ii-aws-agentic-workspaces-workspaces-admin-and-builder-cx",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1133951",
+        "key": "R1133951",
+        "location": "IL - Work from home",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Staff-Software-Development-Engineer_R1133951",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1133982",
+        "key": "R1133982",
+        "location": "Work At Home-Illinois",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Development Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Illinois/Senior-Software-Development-Engineer_R1133982",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-23"
