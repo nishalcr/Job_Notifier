@@ -784,6 +784,16 @@
       "at": "Dec 22 06:22 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 06:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 22 06:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2438,6 +2448,38 @@
         "years": "8+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636270",
+        "key": "10636270",
+        "location": "Pasadena, California",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Senior Instrument Control Engineer, Center for Quantum Computing",
+        "url": "https://www.amazon.jobs/en/jobs/10636270/senior-instrument-control-engineer-center-for-quantum-computing",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634487",
+        "key": "10634487",
+        "location": "Boston, Massachusetts",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Development Engineer, AFX RAI",
+        "url": "https://www.amazon.jobs/en/jobs/10634487/software-development-engineer-afx-rai",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-22"
