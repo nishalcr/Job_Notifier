@@ -2328,6 +2328,54 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032305",
+        "key": "JR2032305",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Product Engineer - Datacenter",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Engineer---Datacenter_JR2032305",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104946702560",
+        "key": "104946702560",
+        "location": "Mountain View, California",
+        "posted": "2026-12-23",
+        "salary": "$220K\u2013$298K",
+        "source_posted": "",
+        "title": "Sr. Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/sr-staff-software-engineer/27595/104946702560",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "intuit"
+    },
+    {
+      "company": "Intuit",
+      "job": {
+        "job_id": "104946699440",
+        "key": "104946699440",
+        "location": "Mountain View, California",
+        "posted": "2026-12-23",
+        "salary": "$202K\u2013$274K",
+        "source_posted": "",
+        "title": "AppFabric Frontend Staff Software Engineer",
+        "url": "https://jobs.intuit.com/job/mountain-view/appfabric-frontend-staff-software-engineer/27595/104946699440",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intuit"
     }
   ],
   "last_sent": "2026-12-22"
