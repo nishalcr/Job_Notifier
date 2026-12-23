@@ -1585,6 +1585,54 @@
         "years": ""
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10636015",
+        "key": "10636015",
+        "location": "Austin, Texas",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 22, 2026",
+        "title": "Principal Software Dev Eng - AMZ10515013",
+        "url": "https://www.amazon.jobs/en/jobs/10636015/principal-software-dev-eng-amz10515013",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815530",
+        "key": "210815530",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-23",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-23",
+        "title": "Java / AWS Senior Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815530",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815558",
+        "key": "210815558",
+        "location": "Jersey City, NJ, United States; +1 more",
+        "posted": "2026-12-23",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-23",
+        "title": "Java / AWS Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815558",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-23"
