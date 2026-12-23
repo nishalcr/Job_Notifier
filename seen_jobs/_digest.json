@@ -379,6 +379,31 @@
       "at": "Dec 23 01:11 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 01:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 01:21 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 01:21 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 01:22 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 01:22 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1017,6 +1042,87 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637002",
+        "key": "10637002",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Dev Engineer II - AMZ10564033",
+        "url": "https://www.amazon.jobs/en/jobs/10637002/software-dev-engineer-ii-amz10564033",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637003",
+        "key": "10637003",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-23",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Dev Engineer II - AMZ9956913",
+        "url": "https://www.amazon.jobs/en/jobs/10637003/software-dev-engineer-ii-amz9956913",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1132098",
+        "key": "R1132098",
+        "location": "Work At Home-Connecticut",
+        "posted": "2026-12-23",
+        "salary": "$72K\u2013$159K",
+        "source_posted": "Posted Today",
+        "title": "Software Development Engineer (SDET)",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Connecticut/Software-Development-Engineer--SDET-_R1132098",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1133446",
+        "key": "R1133446",
+        "location": "49 Locations",
+        "posted": "2026-12-23",
+        "salary": "$107K\u2013$284K",
+        "source_posted": "Posted Today",
+        "title": "Staff Security Engineer",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-California/Staff-Security-Engineer_R1133446",
+        "work_type": "",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs_wd"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072174",
+        "key": "1970393557151067",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-23",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-23",
+        "team": "Penetration Testing",
+        "title": "Senior Security Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557151067",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-23"
