@@ -1109,6 +1109,16 @@
       "at": "Dec 23 11:11 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 11:21 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 11:21 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2654,6 +2664,54 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018509",
+        "key": "26018509",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "$157K\u2013$175K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018509",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018518",
+        "key": "26018518",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-24",
+        "title": "Senior Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018518",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018523",
+        "key": "26018523",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-24",
+        "salary": "$138K\u2013$175K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018523",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-23"
