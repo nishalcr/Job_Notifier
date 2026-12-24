@@ -734,6 +734,16 @@
       "at": "Dec 23 06:12 PM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 06:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 23 06:21 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2052,6 +2062,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10632593/software-dev-engineer-iii-sagemaker-training",
         "work_type": "",
         "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637137",
+        "key": "10637137",
+        "location": "San Francisco, California",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Member of Technical Staff-Science, Frontier AI & Robotics (FAR)",
+        "url": "https://www.amazon.jobs/en/jobs/10637137/member-of-technical-staff-science-frontier-ai-robotics-far",
+        "work_type": "",
+        "years": "4+ yrs"
       },
       "slug": "amazon"
     }
