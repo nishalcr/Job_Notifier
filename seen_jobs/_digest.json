@@ -244,6 +244,26 @@
       "at": "Dec 24 11:41 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 11:51 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 11:51 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 11:51 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 11:51 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -458,6 +478,38 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637544",
+        "key": "10637544",
+        "location": "New York, New York",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models)",
+        "url": "https://www.amazon.jobs/en/jobs/10637544/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290479",
+        "key": "JR0290479",
+        "location": "US, Arizona, Phoenix",
+        "posted": "2026-12-24",
+        "salary": "$85K\u2013$162K",
+        "source_posted": "Posted Today",
+        "title": "Test Collateral Module - Module Engineer",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Test-Collateral-Module---Module-Engineer_JR0290479",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-24"
