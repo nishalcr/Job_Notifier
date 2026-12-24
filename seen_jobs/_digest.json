@@ -404,6 +404,11 @@
       "at": "Dec 24 01:21 PM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 01:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -664,6 +669,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
         "work_type": "",
         "years": "18+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637587",
+        "key": "10637587",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Senior Software Development Engineer, Software Defined Network Agent",
+        "url": "https://www.amazon.jobs/en/jobs/10637587/senior-software-development-engineer-software-defined-network-agent",
+        "work_type": "",
+        "years": "5+ yrs"
       },
       "slug": "amazon"
     }
