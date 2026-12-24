@@ -1744,6 +1744,16 @@
       "at": "Dec 24 07:41 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 07:51 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 07:51 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -3451,6 +3461,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "151008",
+        "key": "151008",
+        "location": "Washington, US",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Salesforce Developer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=151008",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-23"
