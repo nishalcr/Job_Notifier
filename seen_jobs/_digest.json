@@ -1069,6 +1069,16 @@
       "at": "Dec 23 10:31 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 10:41 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 10:41 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2598,6 +2608,22 @@
         "years": "2+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355239",
+        "key": "355239",
+        "location": "Santa Clara, CA, United States; +1 more",
+        "posted": "2026-12-24",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-22",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355239",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-23"
