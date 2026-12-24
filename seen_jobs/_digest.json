@@ -1034,6 +1034,11 @@
       "at": "Dec 23 10:12 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 10:21 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2499,6 +2504,70 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018500",
+        "key": "26018500",
+        "location": "Charlotte, NC, United States",
+        "posted": "2026-12-24",
+        "salary": "$159K\u2013$215K",
+        "source_posted": "2026-12-24",
+        "title": "Senior Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018500",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018502",
+        "key": "26018502",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "$114K\u2013$150K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018502",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018503",
+        "key": "26018503",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "$120K\u2013$175K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018503",
+        "work_type": "Hybrid",
+        "years": "1+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018508",
+        "key": "26018508",
+        "location": "Sunrise, FL, United States",
+        "posted": "2026-12-24",
+        "salary": "$117K\u2013$150K",
+        "source_posted": "2026-12-24",
+        "title": "Software Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018508",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-23"
