@@ -114,6 +114,16 @@
       "at": "Dec 24 09:31 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 09:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 09:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -228,6 +238,40 @@
         "years": ""
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637392",
+        "key": "10637392",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Senior Data Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10637392/senior-data-engineer-leo-telemetry-platform",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "130133821088506566",
+        "key": "130133821088506566",
+        "location": "Kirkland, WA, USA; +1 more",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Google Cloud",
+        "title": "Staff Software Engineer, Infrastructure, Google Cloud",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/130133821088506566",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-24"
