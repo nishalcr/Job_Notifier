@@ -144,6 +144,16 @@
       "at": "Dec 24 10:01 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 10:11 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 10:11 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -292,6 +302,22 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637086",
+        "key": "10637086",
+        "location": "Dallas, Texas",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 23, 2026",
+        "title": "Software Dev Engineer II - AMZ10646202",
+        "url": "https://www.amazon.jobs/en/jobs/10637086/software-dev-engineer-ii-amz10646202",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-24"
