@@ -44,6 +44,21 @@
       "at": "Dec 24 08:42 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 08:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 08:51 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 08:51 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -94,6 +109,38 @@
         "years": "6+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637371",
+        "key": "10637371",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Software Dev Engineer - II, AtoZ Nexus Team",
+        "url": "https://www.amazon.jobs/en/jobs/10637371/software-dev-engineer-ii-atoz-nexus-team",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637370",
+        "key": "10637370",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Senior Software Development Engineer, AZA",
+        "url": "https://www.amazon.jobs/en/jobs/10637370/senior-software-development-engineer-aza",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-24"
