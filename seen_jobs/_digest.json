@@ -904,6 +904,21 @@
       "at": "Dec 23 08:11 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 08:21 PM",
+      "company": "JPMorgan Chase",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
+    },
+    {
+      "at": "Dec 23 08:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 08:21 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
