@@ -89,6 +89,11 @@
       "at": "Dec 24 09:12 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 09:21 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -171,6 +176,38 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017841",
+        "key": "26017841",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "2026-12-24",
+        "title": "Senior AI Engineer I",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017841",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26017842",
+        "key": "26017842",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "2026-12-24",
+        "title": "AI Engineer II",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017842",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-24"
