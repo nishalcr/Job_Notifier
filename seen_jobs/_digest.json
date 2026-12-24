@@ -859,6 +859,11 @@
       "at": "Dec 23 07:32 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 23 07:41 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2276,6 +2281,54 @@
         "years": ""
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637152",
+        "key": "10637152",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10637152/software-development-engineer-leo-telemetry-platform",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637153",
+        "key": "10637153",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10637153/software-development-engineer-leo-telemetry-platform",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637136",
+        "key": "10637136",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Software Development Engineer, Leo Telemetry Platform",
+        "url": "https://www.amazon.jobs/en/jobs/10637136/software-development-engineer-leo-telemetry-platform",
+        "work_type": "Hybrid",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-23"
