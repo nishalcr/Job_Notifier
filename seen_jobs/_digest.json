@@ -1204,6 +1204,16 @@
       "at": "Dec 24 12:31 AM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 12:41 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 12:41 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2797,6 +2807,24 @@
         "years": "2+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you\u2019ll work to shape the future of AI/ML hardware acceleration. You will have an opportunity to drive cutting-edge TPU (Tensor Processing Unit) technology that powers Google's most demanding AI/ML applications. You\u2019ll be part of a team that pushes boundaries, develo",
+        "job_id": "94324325099676358",
+        "key": "94324325099676358",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI Infrastructure",
+        "title": "Staff ATE Test Engineer, AI Infrastructure",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/94324325099676358",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-23"
