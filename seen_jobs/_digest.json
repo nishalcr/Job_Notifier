@@ -1394,6 +1394,11 @@
       "at": "Dec 24 03:22 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 03:31 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -3005,6 +3010,22 @@
         "years": "10+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354258",
+        "key": "354258",
+        "location": "United States; +1 more",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "2026-12-24",
+        "title": "Security Architect, Core Infra Engineering",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354258",
+        "work_type": "",
+        "years": "18+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-23"
