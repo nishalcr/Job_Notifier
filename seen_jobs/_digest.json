@@ -24,8 +24,56 @@
       "at": "Dec 24 08:22 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 24 08:32 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 08:32 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 08:33 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637359",
+        "key": "10637359",
+        "location": "Arlington, Virginia",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "December 24, 2026",
+        "title": "Network Dev Engineer II - AMZ10593792",
+        "url": "https://www.amazon.jobs/en/jobs/10637359/network-dev-engineer-ii-amz10593792",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355411",
+        "key": "355411",
+        "location": "Austin, TX, United States",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "2026-12-24",
+        "title": "Software Developer 2",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355411",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "oracle"
+    }
+  ],
   "last_sent": "2026-12-24"
 }
