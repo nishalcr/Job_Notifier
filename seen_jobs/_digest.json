@@ -184,6 +184,16 @@
       "at": "Dec 24 10:32 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 10:42 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 24 10:42 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -348,6 +358,40 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2380577842470820",
+        "key": "2380577842470820",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / Menlo Park, CA",
+        "title": "Senior Staff Software Engineer, MTIA AI Accelerator Accuracy & Numerics",
+        "url": "https://www.metacareers.com/profile/job_details/2380577842470820",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Intel",
+      "job": {
+        "job_id": "JR0290075",
+        "key": "JR0290075",
+        "location": "US, Oregon, Hillsboro",
+        "posted": "2026-12-24",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Module Development Engineer MS - Intel Foundry",
+        "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Module-Development-Engineer-MS---Intel-Foundry_JR0290075",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "intel"
     }
   ],
   "last_sent": "2026-12-24"
