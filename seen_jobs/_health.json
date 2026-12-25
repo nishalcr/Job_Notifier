@@ -23,6 +23,10 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
+  "hp": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
+  },
   "intel": {
     "broken_since": "2026-12-25T05:41:41+00:00",
     "consecutive_failures": 3,
@@ -36,7 +40,7 @@
     "status": "broken"
   },
   "nvidia": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "paloalto": {
@@ -45,7 +49,7 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "paypal": {
+  "redhat": {
     "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
