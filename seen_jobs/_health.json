@@ -1,8 +1,4 @@
 {
-  "adobe": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "amd": {
     "broken_since": "2026-12-17T16:42:03+00:00",
     "consecutive_failures": 3,
@@ -33,34 +29,30 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "hp": {
-    "broken_since": "2026-12-25T18:21:12+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
   "jpmc": {
     "broken_since": "2026-12-24T03:21:31+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Oracle API request failed with status 302",
     "status": "broken"
   },
-  "nvidia": {
-    "broken_since": "2026-12-25T18:21:11+00:00",
+  "paloalto": {
+    "broken_since": "2026-12-25T19:02:09+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "paloalto": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "paypal": {
-    "consecutive_failures": 2,
+    "broken_since": "2026-12-25T19:01:48+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
+  },
+  "redhat": {
+    "consecutive_failures": 1,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "samsung": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
   "spotify": {
@@ -68,5 +60,9 @@
     "consecutive_failures": 3,
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
+  },
+  "yahoo": {
+    "consecutive_failures": 1,
+    "last_error": "Error on page 1: Workday API request failed with status 429"
   }
 }
