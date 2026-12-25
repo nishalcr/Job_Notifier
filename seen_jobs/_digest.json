@@ -1719,6 +1719,16 @@
       "at": "Dec 25 07:21 AM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 07:31 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 25 07:31 AM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2061,6 +2071,38 @@
         "years": "7+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354809",
+        "key": "354809",
+        "location": "Redwood City, CA, United States",
+        "posted": "2026-12-25",
+        "salary": "$105K\u2013$264K",
+        "source_posted": "2026-12-18",
+        "title": "Lead Principal Application Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354809",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353980",
+        "key": "353980",
+        "location": "Nashville, TN, United States; +2 more",
+        "posted": "2026-12-25",
+        "salary": "$115K\u2013$235K",
+        "source_posted": "2026-12-15",
+        "title": "Principal Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353980",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-24"
