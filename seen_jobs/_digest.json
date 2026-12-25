@@ -1409,6 +1409,21 @@
       "at": "Dec 25 03:52 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 04:01 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 25 04:01 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 04:01 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1735,6 +1750,22 @@
         "years": "3+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032698",
+        "key": "2032698",
+        "location": "2 Locations",
+        "posted": "2026-12-25",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Data Engineer- Supply Chain (Remote)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Portland-Oregon-US/Data-Engineer--Supply-Chain--Remote-_2032698",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-24"
