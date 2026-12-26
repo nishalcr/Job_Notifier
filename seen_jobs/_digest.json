@@ -1434,8 +1434,40 @@
       "at": "Dec 26 04:41 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 26 04:51 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 26 04:51 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 26 04:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2033267",
+        "key": "2033267",
+        "location": "2 Locations",
+        "posted": "2026-12-26",
+        "salary": "$234K\u2013$384K",
+        "source_posted": "Posted Today",
+        "title": "Sr Staff Applied AI Research Engineer",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Francisco-California-US/Sr-Staff-Applied-AI-Research-Engineer_2033267",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "cisco"
+    }
+  ],
   "last_sent": "2026-12-25"
 }
