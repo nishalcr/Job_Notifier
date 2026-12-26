@@ -889,6 +889,26 @@
       "at": "Dec 25 08:32 PM",
       "company": "Oracle",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 503"
+    },
+    {
+      "at": "Dec 25 08:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 08:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 08:42 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 08:42 PM",
+      "company": "Oracle",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [],
