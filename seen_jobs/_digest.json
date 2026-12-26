@@ -874,6 +874,21 @@
       "at": "Dec 25 08:22 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 25 08:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 25 08:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 25 08:32 PM",
+      "company": "Oracle",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 503"
     }
   ],
   "jobs": [],
