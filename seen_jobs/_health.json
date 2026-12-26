@@ -23,18 +23,8 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "cvs_wd": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "disney": {
     "broken_since": "2026-12-25T23:01:29+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "hp": {
-    "broken_since": "2026-12-26T00:11:45+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
@@ -49,16 +39,6 @@
     "broken_since": "2026-12-24T03:21:31+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Oracle API request failed with status 302",
-    "status": "broken"
-  },
-  "nvidia": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
-  "paloalto": {
-    "broken_since": "2026-12-25T23:51:53+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
   "paypal": {
