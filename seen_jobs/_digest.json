@@ -869,8 +869,97 @@
       "at": "Dec 26 08:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 26 08:31 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 26 08:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 26 08:31 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 26 08:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 26 08:31 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 26 08:32 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 26 08:32 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 26 08:33 PM",
+      "company": "JPMorgan Chase",
+      "message": "Recovered \u2705"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817157",
+        "key": "210817157",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-27",
+        "salary": "$138K\u2013$185K",
+        "source_posted": "2026-12-25",
+        "title": "Full-Stack React Software Engineer III",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819919",
+        "key": "210819919",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-27",
+        "salary": "$157K\u2013$215K",
+        "source_posted": "2026-12-25",
+        "title": "DevOps Software Engineer III - CI/CD Release Automation",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815010",
+        "key": "210815010",
+        "location": "Plano, TX, United States",
+        "posted": "2026-12-27",
+        "salary": "$152K\u2013$225K",
+        "source_posted": "2026-12-24",
+        "title": "Senior Lead Cybersecurity Architect",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815010",
+        "work_type": "Onsite",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    }
+  ],
   "last_sent": "2026-12-26"
 }
