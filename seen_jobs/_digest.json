@@ -1644,6 +1644,26 @@
       "at": "Dec 27 07:32 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 27 07:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 27 07:41 AM",
+      "company": "JPMorgan Chase",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Oracle API request failed with status 302"
+    },
+    {
+      "at": "Dec 27 07:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 27 07:41 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
