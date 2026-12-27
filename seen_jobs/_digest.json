@@ -1244,6 +1244,16 @@
       "at": "Dec 27 01:41 AM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 27 01:51 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 27 01:52 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1326,6 +1336,23 @@
         "years": "5+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "149748",
+        "key": "149748",
+        "location": "Albany, US",
+        "posted": "2026-12-27",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure & Technology",
+        "title": "Photolithography Infrastructure Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149748",
+        "work_type": "Hybrid",
+        "years": "1\u20133 yrs"
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-26"
