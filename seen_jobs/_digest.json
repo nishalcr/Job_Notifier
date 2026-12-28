@@ -1664,6 +1664,11 @@
       "at": "Dec 28 06:51 AM",
       "company": "PayPal",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 07:11 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1814,6 +1819,38 @@
         "years": ""
       },
       "slug": "dell"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210815898",
+        "key": "210815898",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-28",
+        "salary": "$161K\u2013$185K",
+        "source_posted": "2026-12-28",
+        "title": "Software Engineer [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815898",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210817062",
+        "key": "210817062",
+        "location": "Palo Alto, CA, United States",
+        "posted": "2026-12-28",
+        "salary": "$195K\u2013$215K",
+        "source_posted": "2026-12-28",
+        "title": "Cybersecurity Architect [Multiple Positions Available]",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817062",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-27"
