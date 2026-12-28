@@ -449,6 +449,16 @@
       "at": "Dec 28 02:21 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 02:31 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 02:31 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -845,6 +855,22 @@
         "years": "3+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032518",
+        "key": "JR2032518",
+        "location": "6 Locations",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, JAX",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--JAX_JR2032518",
+        "work_type": "Hybrid",
+        "years": "6+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-28"
