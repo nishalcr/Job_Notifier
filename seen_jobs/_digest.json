@@ -1504,6 +1504,16 @@
       "at": "Dec 28 04:42 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:51 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1601,6 +1611,23 @@
         "team": "Software Engineering",
         "title": "Senior Software Engineer",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=150433",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150432",
+        "key": "150432",
+        "location": "San Jose, US",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150432",
         "work_type": "Hybrid",
         "years": ""
       },
