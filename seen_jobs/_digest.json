@@ -224,6 +224,22 @@
         "years": ""
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10622864",
+        "key": "10622864",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 8, 2026",
+        "title": "Software Development Engineer II, Amazon Fulfillment Technologies (AFT) - Workforce Optimization, Workforce Optimization, AFT Experience",
+        "url": "https://www.amazon.jobs/en/jobs/10622864/software-development-engineer-ii-amazon-fulfillment-technologies-aft-workforce-optimization-workforce-optimization-aft-experience",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-28"
