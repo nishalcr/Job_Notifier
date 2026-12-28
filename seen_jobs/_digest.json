@@ -274,6 +274,16 @@
       "at": "Dec 28 12:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 12:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 12:21 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -537,6 +547,38 @@
         "url": "https://www.amazon.jobs/en/jobs/10638061/business-intel-engineer-ii-amz27163-1",
         "work_type": "",
         "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638100",
+        "key": "10638100",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Software Development Engineer II, Prime Air",
+        "url": "https://www.amazon.jobs/en/jobs/10638100/software-development-engineer-ii-prime-air",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638099",
+        "key": "10638099",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Business Intelligence Engineer II, Global Trade Services",
+        "url": "https://www.amazon.jobs/en/jobs/10638099/business-intelligence-engineer-ii-global-trade-services",
+        "work_type": "",
+        "years": "1+ yrs"
       },
       "slug": "amazon"
     }
