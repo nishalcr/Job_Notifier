@@ -164,6 +164,31 @@
       "at": "Dec 28 10:41 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 10:51 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 10:51 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 10:51 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 10:51 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 10:51 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -380,6 +405,22 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5324366007",
+        "key": "5324366007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-28",
+        "salary": "$212K\u2013$265K",
+        "source_posted": "2026-12-28",
+        "title": "Principal Software Engineer \u2013 Platform Intelligence",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324366007",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-28"
