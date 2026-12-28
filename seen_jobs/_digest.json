@@ -559,6 +559,11 @@
       "at": "Dec 28 03:22 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 03:41 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1035,6 +1040,78 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you\u2019ll work to shape the future of AI/ML hardware acceleration. You will have an opportunity to drive cutting-edge TPU (Tensor Processing Unit) technology that powers Google's most demanding AI/ML applications. You\u2019ll be part of a team that pushes boundaries, develo",
+        "job_id": "132501103982846662",
+        "key": "132501103982846662",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "Inference",
+        "title": "Staff Hardware/Software Co-Design Engineer, Inference",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/132501103982846662",
+        "work_type": "Remote",
+        "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "96472306963882694",
+        "key": "96472306963882694",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "Next Gen Data Platform",
+        "title": "Staff Software Engineer, Next Gen Data Platform",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/96472306963882694",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "gTech Ads is responsible for all support and media and technical services for customers big and small across our entire Ad products stack. We help our customers get the most out of our Ad and Publisher products and guide them when they need help. We provide a range of services fr",
+        "job_id": "139398065545978566",
+        "key": "139398065545978566",
+        "location": "New York, NY, USA; +3 more",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "gTech Ads LCS",
+        "title": "Product Deployment Engineer, gTech Ads LCS",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139398065545978566",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "In this role, you\u2019ll work to shape the future of AI/ML hardware acceleration. You will have an opportunity to drive cutting-edge TPU (Tensor Processing Unit) technology that powers Google's most demanding AI/ML applications. You\u2019ll be part of a team that pushes boundaries, develo",
+        "job_id": "92520662173655750",
+        "key": "92520662173655750",
+        "location": "Sunnyvale, CA, USA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "Codesign and Performance",
+        "title": "Senior Staff Software Engineer, Codesign and Performance",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/92520662173655750",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-28"
