@@ -1707,6 +1707,22 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819573",
+        "key": "210819573",
+        "location": "Jersey City, NJ, United States",
+        "posted": "2026-12-28",
+        "salary": "$138K\u2013$195K",
+        "source_posted": "2026-12-28",
+        "title": "AI/ML Engineer - Senior Associate",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-27"
