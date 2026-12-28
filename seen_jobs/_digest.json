@@ -54,6 +54,16 @@
       "at": "Dec 28 09:02 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 09:11 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 09:11 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -88,6 +98,40 @@
         "years": "3+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's custom-designed machines make up one of the largest and most powerful computing infrastructures in the world. The Hardware Testing Engineering team ensures that this cutting-edge equipment is reliable. In the R&D lab, you design test equipment for prototypes of our machi",
+        "job_id": "135157146118431430",
+        "key": "135157146118431430",
+        "location": "Fremont, CA, USA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "CMOS Backplane / Raxium",
+        "title": "Senior Test Engineer, CMOS Backplane, Raxium",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/135157146118431430",
+        "work_type": "Remote",
+        "years": "4+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR372278",
+        "key": "JR372278",
+        "location": "3 Locations",
+        "posted": "2026-12-28",
+        "salary": "$218K\u2013$401K",
+        "source_posted": "Posted Today",
+        "title": "Sr. Staff Software Engineer, Client Backend - Slack",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Sr-Staff-Software-Engineer--Client-Backend---Slack_JR372278-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "salesforce"
     }
   ],
   "last_sent": "2026-12-28"
