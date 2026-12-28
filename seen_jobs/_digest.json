@@ -9,8 +9,40 @@
       "at": "Dec 28 08:12 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 08:21 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 08:21 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 08:21 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "354658",
+        "key": "354658",
+        "location": "Nashville, TN, United States; +1 more",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-28",
+        "title": "Senior Platform Software Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354658",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "oracle"
+    }
+  ],
   "last_sent": "2026-12-28"
 }
