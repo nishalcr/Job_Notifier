@@ -634,6 +634,21 @@
       "at": "Dec 28 04:42 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:51 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:51 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1215,6 +1230,55 @@
         "years": "2+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032382",
+        "key": "JR2032382",
+        "location": "US, CA, Remote",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior System Software Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-System-Software-Engineer_JR2032382",
+        "work_type": "Remote",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032388",
+        "key": "JR2032388",
+        "location": "US, CA, Remote",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "System Software Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388",
+        "work_type": "Remote",
+        "years": "3+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "148755",
+        "key": "148755",
+        "location": "No City, US",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "Consulting",
+        "title": "Senior Managing SAP Technical Architect",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148755",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-28"
