@@ -1003,6 +1003,38 @@
         "years": "1+ yrs"
       },
       "slug": "paypal"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638236",
+        "key": "10638236",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Principal Applied Scientist, Amazon Customer Service",
+        "url": "https://www.amazon.jobs/en/jobs/10638236/principal-applied-scientist-amazon-customer-service",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638244",
+        "key": "10638244",
+        "location": "Cupertino, California",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "System Dev Engineer, Nitro SSD",
+        "url": "https://www.amazon.jobs/en/jobs/10638244/system-dev-engineer-nitro-ssd",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-28"
