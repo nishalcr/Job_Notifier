@@ -359,6 +359,16 @@
       "at": "Dec 28 01:21 PM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 01:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 01:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -722,6 +732,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "353892",
+        "key": "353892",
+        "location": "Austin, TX, United States; +2 more",
+        "posted": "2026-12-28",
+        "salary": "$85K\u2013$210K",
+        "source_posted": "2026-12-14",
+        "title": "Principal Site Reliability Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353892",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-28"
