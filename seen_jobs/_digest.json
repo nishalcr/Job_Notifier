@@ -1489,6 +1489,21 @@
       "at": "Dec 28 04:35 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 04:41 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 04:42 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1573,6 +1588,23 @@
         "years": "7+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "IBM",
+      "job": {
+        "job_id": "150433",
+        "key": "150433",
+        "location": "San Jose, US",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=150433",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "ibm"
     }
   ],
   "last_sent": "2026-12-27"
