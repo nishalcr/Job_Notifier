@@ -1454,6 +1454,16 @@
       "at": "Dec 28 04:02 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:11 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 04:12 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1505,6 +1515,23 @@
         "years": "3+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072105",
+        "key": "1970393557145984",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-28",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557145984",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-27"
