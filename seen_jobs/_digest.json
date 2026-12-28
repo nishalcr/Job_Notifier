@@ -294,6 +294,26 @@
       "at": "Dec 28 12:41 PM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 12:51 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 12:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 12:51 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 12:52 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -591,6 +611,40 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071054",
+        "key": "1970393557138088",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-28",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Software Engineer II",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138088",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072249",
+        "key": "1970393557159027",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-28",
+        "salary": "$85K\u2013$184K",
+        "source_posted": "2026-12-28",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-28"
