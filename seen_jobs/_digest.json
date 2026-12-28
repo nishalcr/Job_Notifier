@@ -1004,6 +1004,16 @@
       "at": "Dec 27 09:51 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 27 10:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 27 10:02 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1039,6 +1049,22 @@
         "years": "8+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210819558",
+        "key": "210819558",
+        "location": "Mc Lean, VA, United States; +1 more",
+        "posted": "2026-12-28",
+        "salary": "$176K\u2013$260K",
+        "source_posted": "2026-12-28",
+        "title": "Cybersecurity AI/ML Lead - Data Scientist",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819558",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-27"
