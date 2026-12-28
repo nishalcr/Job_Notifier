@@ -439,6 +439,16 @@
       "at": "Dec 28 02:11 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 02:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 02:21 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -818,6 +828,23 @@
         "years": "2+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071034",
+        "key": "1970393557137421",
+        "location": "Redmond, Washington; +2 more",
+        "posted": "2026-12-28",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-28",
+        "team": "Security Research",
+        "title": "Senior Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557137421",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-28"
