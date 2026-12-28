@@ -124,6 +124,11 @@
       "at": "Dec 28 10:02 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 10:26 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -240,6 +245,106 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637975",
+        "key": "10637975",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Sr Drone Navigation Applied Scientist, Prime Air, Drone Guidance Navigation and Controls",
+        "url": "https://www.amazon.jobs/en/jobs/10637975/sr-drone-navigation-applied-scientist-prime-air-drone-guidance-navigation-and-controls",
+        "work_type": "",
+        "years": "6+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637972",
+        "key": "10637972",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Research Scientist, Battery Cell, Prime Air",
+        "url": "https://www.amazon.jobs/en/jobs/10637972/research-scientist-battery-cell-prime-air",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "180216",
+        "key": "180216",
+        "location": "New York, United States",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "The Core Engineering, New York, Associate, Quantitative Engineering",
+        "title": "The Core Engineering, New York, Associate, Quantitative Engineering",
+        "url": "https://higher.gs.com/roles/180216",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1016147127616653",
+        "key": "1016147127616653",
+        "location": "Menlo Park, CA",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "",
+        "team": "\u22c5 / New York, NY / Research",
+        "title": "Research Scientist, Demography and Survey Sciences",
+        "url": "https://www.metacareers.com/profile/job_details/1016147127616653",
+        "work_type": "",
+        "years": "15+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008135",
+        "key": "R1008135",
+        "location": "2 Locations",
+        "posted": "2026-12-28",
+        "salary": "$179K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Go, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008135-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
+    },
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1008134",
+        "key": "R1008134",
+        "location": "McLean, VA",
+        "posted": "2026-12-28",
+        "salary": "$197K\u2013$225K",
+        "source_posted": "Posted Today",
+        "title": "Full-stack Engineer 4 (Go, AWS)",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Go--AWS-_R1008134-1",
+        "work_type": "Hybrid",
+        "years": "4+ yrs"
+      },
+      "slug": "capitalone"
     }
   ],
   "last_sent": "2026-12-28"
