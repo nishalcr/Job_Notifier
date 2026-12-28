@@ -344,6 +344,21 @@
       "at": "Dec 28 01:11 PM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 01:21 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 01:21 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 01:21 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -688,6 +703,22 @@
         "title": "Lead Software Engineer",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820170",
         "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "jpmc"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210820179",
+        "key": "210820179",
+        "location": "Columbus, OH, United States; +1 more",
+        "posted": "2026-12-28",
+        "salary": "",
+        "source_posted": "2026-12-28",
+        "title": "DevOps - Lead Software Engineer",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820179",
+        "work_type": "Onsite",
         "years": "5+ yrs"
       },
       "slug": "jpmc"
