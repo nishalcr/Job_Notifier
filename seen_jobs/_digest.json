@@ -249,6 +249,11 @@
       "at": "Dec 29 11:22 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 11:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -433,6 +438,22 @@
         "years": "15+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-026006",
+        "key": "JR-026006",
+        "location": "Office - USA - TX",
+        "posted": "2026-12-29",
+        "salary": "$142K\u2013$230K",
+        "source_posted": "Posted Today",
+        "title": "Staff Customer Success Engineer - NGFW (Evergreen)",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---TX/Staff-Customer-Success-Engineer---NGFW--Evergreen-_JR-026006",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "paloalto"
     }
   ],
   "last_sent": "2026-12-29"
