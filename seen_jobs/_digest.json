@@ -594,6 +594,21 @@
       "at": "Dec 29 04:02 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 04:11 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 04:12 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 04:12 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1053,6 +1068,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10638944/drone-controls-research-scientist-prime-air-drone-guidance-navigation-and-controls",
         "work_type": "",
         "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638953",
+        "key": "10638953",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Business Intelligence Engineer, Amazon Leo ProdOps",
+        "url": "https://www.amazon.jobs/en/jobs/10638953/business-intelligence-engineer-amazon-leo-prodops",
+        "work_type": "",
+        "years": "3+ yrs"
       },
       "slug": "amazon"
     }
