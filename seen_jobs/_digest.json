@@ -484,6 +484,26 @@
       "at": "Dec 29 02:42 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 02:51 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 02:51 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 02:51 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -897,6 +917,22 @@
         "years": "10+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638922",
+        "key": "10638922",
+        "location": "Herndon, Virginia",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Senior Systems Development Engineer, RSCI Collaborative Services",
+        "url": "https://www.amazon.jobs/en/jobs/10638922/senior-systems-development-engineer-rsci-collaborative-services",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-29"
