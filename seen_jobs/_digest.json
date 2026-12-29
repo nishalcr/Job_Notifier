@@ -149,6 +149,21 @@
       "at": "Dec 29 10:22 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 10:31 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 10:31 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 10:32 AM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -285,6 +300,22 @@
         "years": "12+ yrs"
       },
       "slug": "meta"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638620",
+        "key": "10638620",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Software Development Engineer II,  Project Dawn",
+        "url": "https://www.amazon.jobs/en/jobs/10638620/software-development-engineer-ii-project-dawn",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-29"
