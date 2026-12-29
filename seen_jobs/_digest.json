@@ -419,6 +419,16 @@
       "at": "Dec 29 01:51 PM",
       "company": "Samsung",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:01 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:01 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -765,6 +775,24 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "192320",
+        "key": "192320",
+        "location": "Richardson, United States",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Platform Solutions - Richardson - Associate, Data Analytics & Reporting - 10256392",
+        "title": "Platform Solutions - Richardson - Associate, Data Analytics & Reporting - 10256392",
+        "url": "https://higher.gs.com/roles/192320",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "goldman-sachs"
     }
   ],
   "last_sent": "2026-12-29"
