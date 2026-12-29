@@ -689,6 +689,21 @@
       "at": "Dec 28 05:21 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 05:31 PM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 05:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 05:31 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1319,6 +1334,54 @@
         "years": ""
       },
       "slug": "ibm"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032413",
+        "key": "JR2032413",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Applied Quantum Research Scientist, Quantum Systems Performance and Architecture",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Applied-Quantum-Research-Scientist--Quantum-Systems-Performance-and-Architecture_JR2032413",
+        "work_type": "",
+        "years": "8+ yrs"
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032405",
+        "key": "JR2032405",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "AI Research Scientist - New College Grad 2027",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2031667",
+        "key": "JR2031667",
+        "location": "US, CA, Santa Clara",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior System Speed and Reliability Methodology Engineer",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Speed-and-Reliability-Methodology-Engineer_JR2031667",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-28"
