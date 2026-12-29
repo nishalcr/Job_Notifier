@@ -1294,6 +1294,21 @@
       "at": "Dec 29 01:32 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 01:41 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 01:41 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 01:41 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2072,6 +2087,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/100530673101480646",
         "work_type": "Remote",
         "years": "10+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "74757914387980998",
+        "key": "74757914387980998",
+        "location": "Boulder, CO, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Users and Products Engineering",
+        "title": "Data Engineer, Users and Products Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998",
+        "work_type": "Remote",
+        "years": "1+ yrs"
       },
       "slug": "google"
     }
