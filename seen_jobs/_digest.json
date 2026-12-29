@@ -354,6 +354,26 @@
       "at": "Dec 29 12:41 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 01:01 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 01:02 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 01:02 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 01:02 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -650,6 +670,38 @@
         "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Scanner-Engineer_R121700",
         "work_type": "Onsite",
         "years": "2+ yrs"
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Salesforce",
+      "job": {
+        "job_id": "JR373887",
+        "key": "JR373887",
+        "location": "California - San Francisco",
+        "posted": "2026-12-29",
+        "salary": "$148K\u2013$224K",
+        "source_posted": "Posted Today",
+        "title": "Senior Forward Deployed Engineer",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Senior-Forward-Deployed-Engineer_JR373887",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "salesforce"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R123291",
+        "key": "R123291",
+        "location": "6625 Excellence Way, Plano, TX, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Engineer II, Data Analysis",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Engineer-II--Data-Analysis_R123291",
+        "work_type": "",
+        "years": ""
       },
       "slug": "samsung"
     }
