@@ -114,6 +114,16 @@
       "at": "Dec 29 09:52 AM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 10:01 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 10:01 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -214,6 +224,42 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "2476525999792397",
+        "key": "2476525999792397",
+        "location": "Sunnyvale, CA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Advertising Technology / Engineering",
+        "title": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/2476525999792397",
+        "work_type": "Hybrid",
+        "years": "8+ yrs"
+      },
+      "slug": "meta"
+    },
+    {
+      "company": "Meta",
+      "job": {
+        "description": "",
+        "job_id": "1884947805883133",
+        "key": "1884947805883133",
+        "location": "Bellevue, WA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Advertising Technology / Engineering",
+        "title": "Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking",
+        "url": "https://www.metacareers.com/profile/job_details/1884947805883133",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "meta"
     }
   ],
   "last_sent": "2026-12-29"
