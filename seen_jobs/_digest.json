@@ -1,5 +1,33 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 29 08:21 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 08:22 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Palo Alto Networks",
+      "job": {
+        "job_id": "JR-025809",
+        "key": "JR-025809",
+        "location": "Office - USA - CA - Headquarters",
+        "posted": "2026-12-29",
+        "salary": "$151K\u2013$244K",
+        "source_posted": "Posted Today",
+        "title": "Principal DevOps Engineer",
+        "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Principal-DevOps-Engineer_JR-025809",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "paloalto"
+    }
+  ],
   "last_sent": "2026-12-29"
 }
