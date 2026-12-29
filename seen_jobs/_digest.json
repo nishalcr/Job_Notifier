@@ -299,6 +299,16 @@
       "at": "Dec 29 12:02 PM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 12:11 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 12:11 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -547,6 +557,56 @@
         "years": "4+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "Goldman Sachs",
+      "job": {
+        "description": "",
+        "job_id": "191635",
+        "key": "191635",
+        "location": "Seattle, United States",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate - Seattle",
+        "title": "Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate - Seattle",
+        "url": "https://higher.gs.com/roles/191635",
+        "work_type": "Onsite",
+        "years": "2\u20134 yrs"
+      },
+      "slug": "goldman-sachs"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R121701",
+        "key": "R121701",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Photo Scanner Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Scanner-Engineer_R121701",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R121700",
+        "key": "R121700",
+        "location": "1530 FM 973 Taylor, TX, USA",
+        "posted": "2026-12-29",
+        "salary": "$76K\u2013$120K",
+        "source_posted": "Posted Today",
+        "title": "Photo Scanner Engineer",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Scanner-Engineer_R121700",
+        "work_type": "Onsite",
+        "years": "2+ yrs"
+      },
+      "slug": "samsung"
     }
   ],
   "last_sent": "2026-12-29"
