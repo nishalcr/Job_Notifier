@@ -1349,6 +1349,21 @@
       "at": "Dec 29 02:02 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:11 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 02:12 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:12 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2145,6 +2160,24 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/74757914387980998",
         "work_type": "Remote",
         "years": "1+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "",
+        "job_id": "140587874566185670",
+        "key": "140587874566185670",
+        "location": "Boulder, CO, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Users and Products Engineering",
+        "title": "Data Engineer, Users and Products Engineering",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/140587874566185670",
+        "work_type": "Remote",
+        "years": "3+ yrs"
       },
       "slug": "google"
     }
