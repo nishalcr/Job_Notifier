@@ -99,6 +99,11 @@
       "at": "Dec 29 09:32 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 09:47 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -183,6 +188,22 @@
         "years": "4+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633493",
+        "key": "10633493",
+        "location": "Denver, Colorado",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Software Development Engineer, Global Connectivity and Infrastructure Delivery (GCID), DevLabs",
+        "url": "https://www.amazon.jobs/en/jobs/10633493/software-development-engineer-global-connectivity-and-infrastructure-delivery-gcid-devlabs",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-29"
