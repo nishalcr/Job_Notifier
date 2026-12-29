@@ -574,6 +574,11 @@
       "at": "Dec 29 03:41 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 03:51 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1017,6 +1022,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638944",
+        "key": "10638944",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Drone Controls Research Scientist, Prime Air, Drone Guidance Navigation and Controls",
+        "url": "https://www.amazon.jobs/en/jobs/10638944/drone-controls-research-scientist-prime-air-drone-guidance-navigation-and-controls",
+        "work_type": "",
+        "years": ""
       },
       "slug": "amazon"
     }
