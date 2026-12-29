@@ -1194,6 +1194,11 @@
       "at": "Dec 29 12:01 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 12:11 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1938,6 +1943,24 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "125251886381966022",
+        "key": "125251886381966022",
+        "location": "New York, NY, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "",
+        "team": "Infrastructure / Cloud Bigtable",
+        "title": "Senior Software Engineer, Infrastructure, Cloud Bigtable",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/125251886381966022",
+        "work_type": "Remote",
+        "years": "5+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-28"
