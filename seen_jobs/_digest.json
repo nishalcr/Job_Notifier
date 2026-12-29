@@ -1034,6 +1034,36 @@
       "at": "Dec 28 10:01 PM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 10:11 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 10:11 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 10:11 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 10:11 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 10:12 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 10:12 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1760,6 +1790,22 @@
         "url": "https://www.amazon.jobs/en/jobs/10638302/data-engineer-ii-prime-air",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638334",
+        "key": "10638334",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Data Engineer I, Workplace Health and Safety (WHS)",
+        "url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
+        "work_type": "",
+        "years": "1+ yrs"
       },
       "slug": "amazon"
     }
