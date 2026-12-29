@@ -709,6 +709,26 @@
       "at": "Dec 28 05:41 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 05:51 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 05:51 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 05:51 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 05:51 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1387,6 +1407,23 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071823",
+        "key": "1970393557140343",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-29",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-29",
+        "team": "Security Research",
+        "title": "Security Researcher",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557140343",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-28"
