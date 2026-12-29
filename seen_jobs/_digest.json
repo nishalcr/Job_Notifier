@@ -164,6 +164,16 @@
       "at": "Dec 29 10:32 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 10:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 10:42 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -312,6 +322,22 @@
         "source_posted": "December 29, 2026",
         "title": "Software Development Engineer II,  Project Dawn",
         "url": "https://www.amazon.jobs/en/jobs/10638620/software-development-engineer-ii-project-dawn",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10623535",
+        "key": "10623535",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Software Development Engineer II",
+        "url": "https://www.amazon.jobs/en/jobs/10623535/software-development-engineer-ii",
         "work_type": "",
         "years": "3+ yrs"
       },
