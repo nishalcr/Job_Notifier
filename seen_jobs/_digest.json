@@ -1414,6 +1414,21 @@
       "at": "Dec 29 03:01 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 03:11 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 03:11 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 03:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
