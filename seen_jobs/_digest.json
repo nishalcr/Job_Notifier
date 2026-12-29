@@ -459,6 +459,11 @@
       "at": "Dec 29 02:21 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:31 PM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -823,6 +828,39 @@
         "years": ""
       },
       "slug": "goldman-sachs"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072099",
+        "key": "1970393557145090",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-29",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-29",
+        "team": "Software Engineering",
+        "title": "Senior Software Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557145090",
+        "work_type": "Onsite",
+        "years": "4+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5339180007",
+        "key": "5339180007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-29",
+        "salary": "$158K\u2013$225K",
+        "source_posted": "2026-12-29",
+        "title": "Sr. Staff Software Development Engineer",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339180007",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-29"
