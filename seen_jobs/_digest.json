@@ -39,6 +39,31 @@
       "at": "Dec 29 08:52 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 09:01 AM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 09:01 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 09:01 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 09:01 AM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 09:01 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -57,6 +82,22 @@
         "years": ""
       },
       "slug": "paloalto"
+    },
+    {
+      "company": "Samsung",
+      "job": {
+        "job_id": "R123280",
+        "key": "R123280",
+        "location": "6625 Excellence Way, Plano, TX, USA",
+        "posted": "2026-12-29",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Staff Engineer, RAN Virtualization & EMS OSS",
+        "url": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Staff-Engineer--RAN-Virtualization---EMS-OSS_R123280",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "samsung"
     }
   ],
   "last_sent": "2026-12-29"
