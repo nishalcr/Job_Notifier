@@ -464,6 +464,26 @@
       "at": "Dec 29 02:31 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 02:41 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:41 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 02:41 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 02:42 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -859,6 +879,22 @@
         "url": "https://job-boards.greenhouse.io/zscaler/jobs/5339180007",
         "work_type": "Hybrid",
         "years": ""
+      },
+      "slug": "zscaler"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5239544007",
+        "key": "5239544007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-29",
+        "salary": "$180K\u2013$225K",
+        "source_posted": "2026-12-29",
+        "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239544007",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
       },
       "slug": "zscaler"
     }
