@@ -744,6 +744,36 @@
       "at": "Dec 28 06:11 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 06:28 PM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 06:29 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 06:29 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 06:29 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 28 06:29 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 28 06:29 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1437,6 +1467,23 @@
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557140343",
         "work_type": "Onsite",
         "years": "1+ yrs"
+      },
+      "slug": "microsoft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071276",
+        "key": "1970393557138475",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-29",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-29",
+        "team": "Security Operations Engineering",
+        "title": "Principal Security Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138475",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
       },
       "slug": "microsoft"
     }
