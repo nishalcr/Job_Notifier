@@ -1164,6 +1164,16 @@
       "at": "Dec 30 12:31 AM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 12:41 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 12:41 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1863,6 +1873,42 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/131200038129803974",
         "work_type": "Remote",
         "years": "7+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "116809629945471686",
+        "key": "116809629945471686",
+        "location": "Mountain View, CA, USA",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "AI/ML / Retail Ads on Gemini",
+        "title": "Senior Staff Software Engineer, AI/ML, Retail Ads on Gemini",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/116809629945471686",
+        "work_type": "Remote",
+        "years": "8+ yrs"
+      },
+      "slug": "google"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for e",
+        "job_id": "101592389017051846",
+        "key": "101592389017051846",
+        "location": "Mountain View, CA, USA; +3 more",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Front End / Search Ads",
+        "title": "Staff Software Engineer, Front End, Search Ads",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/101592389017051846",
+        "work_type": "Remote",
+        "years": "8+ yrs"
       },
       "slug": "google"
     }
