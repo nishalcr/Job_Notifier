@@ -1114,6 +1114,11 @@
       "at": "Dec 30 12:02 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 12:11 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1797,6 +1802,24 @@
         "years": "10+ yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "Google",
+      "job": {
+        "description": "Trust & Safety team members are tasked with identifying and taking on the biggest problems that challenge the safety and integrity of our products. They use technical know-how, excellent problem-solving skills, user insights, and proactive communication to protect users and our p",
+        "job_id": "131200038129803974",
+        "key": "131200038129803974",
+        "location": "Austin, TX, USA; +3 more",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "",
+        "team": "Frontier Safety and Agentic Testing",
+        "title": "Staff Engineering Analyst, Frontier Safety and Agentic Testing",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/131200038129803974",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "google"
     }
   ],
   "last_sent": "2026-12-29"
