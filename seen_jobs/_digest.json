@@ -1166,6 +1166,24 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p><em>Job ID: 111447</em></p> <p><em>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</em></p> <h2><strong>Responsibilities:</strong></h2> <ul> <li class=\"li1\"",
+        "job_id": "9003091002",
+        "key": "9003091002",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-30",
+        "salary": "$194K\u2013$210K",
+        "source_posted": "2026-12-30T00:16:23.538Z",
+        "team": "Software Engineering",
+        "title": "Software Engineer",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9003091002",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "lyft"
     }
   ],
   "last_sent": "2026-12-29"
