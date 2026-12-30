@@ -539,6 +539,22 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639362",
+        "key": "10639362",
+        "location": "New York, New York",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Business Intel Engineer II - AMZ10667134",
+        "url": "https://www.amazon.jobs/en/jobs/10639362/business-intel-engineer-ii-amz10667134",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-30"
