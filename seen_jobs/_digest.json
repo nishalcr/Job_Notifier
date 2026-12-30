@@ -404,6 +404,21 @@
       "at": "Dec 30 01:41 PM",
       "company": "Samsung",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 02:01 PM",
+      "company": "Cisco",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 02:02 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 02:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -728,6 +743,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072159",
+        "key": "1970393557150354",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-30",
+        "salary": "$143K\u2013$304K",
+        "source_posted": "2026-12-30",
+        "team": "Software Engineering",
+        "title": "Principal Software Engineer, Frontend",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557150354",
+        "work_type": "Onsite",
+        "years": "6+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-30"
