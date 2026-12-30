@@ -34,6 +34,16 @@
       "at": "Dec 30 08:21 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 08:31 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 08:32 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -52,6 +62,22 @@
         "years": "2+ yrs"
       },
       "slug": "capitalone"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638063",
+        "key": "10638063",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Business Intel Engineer III - AMZ26523.1",
+        "url": "https://www.amazon.jobs/en/jobs/10638063/business-intel-engineer-iii-amz26523-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-30"
