@@ -229,6 +229,11 @@
       "at": "Dec 30 10:51 AM",
       "company": "Disney",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:01 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -405,6 +410,22 @@
         "source_posted": "December 30, 2026",
         "title": "Software Dev Engineer III - AMZ10455896",
         "url": "https://www.amazon.jobs/en/jobs/10639337/software-dev-engineer-iii-amz10455896",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639347",
+        "key": "10639347",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Dev Engineer II - AMZ10618425",
+        "url": "https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425",
         "work_type": "",
         "years": ""
       },
