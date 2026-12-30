@@ -1094,6 +1094,11 @@
       "at": "Dec 29 11:32 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 11:52 PM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1760,6 +1765,23 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200703294-0836",
+        "key": "200703294-0836",
+        "location": "Cupertino",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "2026-12-30",
+        "team": "Software and Services",
+        "title": "Sr. Data Engineer - Services Special Projects",
+        "url": "https://jobs.apple.com/en-us/details/200703294-0836/sr-data-engineer-services-special-projects?team=SFTWR",
+        "work_type": "",
+        "years": "10+ yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-29"
