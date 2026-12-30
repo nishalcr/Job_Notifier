@@ -689,6 +689,11 @@
       "at": "Dec 29 05:21 PM",
       "company": "CVS Health (Workday)",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 05:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1180,6 +1185,58 @@
         "team": "Software Engineering",
         "title": "Software Engineer",
         "url": "https://app.careerpuck.com/job-board/lyft/job/9003091002",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "lyft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638981",
+        "key": "10638981",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Security Engineer II, AppSec Stores, Stores Security",
+        "url": "https://www.amazon.jobs/en/jobs/10638981/security-engineer-ii-appsec-stores-stores-security",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p><em>Job ID: 111449</em></p> <p><em>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</em></p> <h2><strong>Responsibilities:</strong></h2> <ul> <li class=\"li1\"",
+        "job_id": "9003102002",
+        "key": "9003102002",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-30",
+        "salary": "$118K\u2013$149K",
+        "source_posted": "2026-12-30T00:31:15.862Z",
+        "team": "Data Analytics & Business Intelligence",
+        "title": "Analytics Lead",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9003102002",
+        "work_type": "Hybrid",
+        "years": ""
+      },
+      "slug": "lyft"
+    },
+    {
+      "company": "Lyft",
+      "job": {
+        "description": "<p><em>Job ID: 111448</em></p> <p><em>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</em></p> <h2><strong>Responsibilities:</strong></h2> <ul> <li class=\"li1\"",
+        "job_id": "9003096002",
+        "key": "9003096002",
+        "location": "San Francisco, CA",
+        "posted": "2026-12-30",
+        "salary": "$130K\u2013$172K",
+        "source_posted": "2026-12-30T00:25:40.331Z",
+        "team": "Data Science",
+        "title": "Data Scientist",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9003096002",
         "work_type": "Hybrid",
         "years": ""
       },
