@@ -139,6 +139,16 @@
       "at": "Dec 30 09:41 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 09:51 AM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 09:52 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -205,6 +215,23 @@
         "years": "12+ yrs"
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200071921",
+        "key": "1970393557140580",
+        "location": "Multiple Locations",
+        "posted": "2026-12-30",
+        "salary": "$102K\u2013$219K",
+        "source_posted": "2026-12-30",
+        "team": "Security Operations Engineering",
+        "title": "Security Operations Engineer - CTJ - TS/SCI",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557140580",
+        "work_type": "Onsite",
+        "years": "1+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-30"
