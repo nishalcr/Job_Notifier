@@ -234,6 +234,26 @@
       "at": "Dec 30 11:01 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 11:12 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:12 AM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:12 AM",
+      "company": "Adobe",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -428,6 +448,38 @@
         "url": "https://www.amazon.jobs/en/jobs/10639347/software-dev-engineer-ii-amz10618425",
         "work_type": "",
         "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639351",
+        "key": "10639351",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Business Intel Engineer III - AMZ10618388",
+        "url": "https://www.amazon.jobs/en/jobs/10639351/business-intel-engineer-iii-amz10618388",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639348",
+        "key": "10639348",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Data Engineer II, LEO GIS Geospatial Team",
+        "url": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team",
+        "work_type": "",
+        "years": "3+ yrs"
       },
       "slug": "amazon"
     }
