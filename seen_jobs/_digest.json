@@ -214,6 +214,21 @@
       "at": "Dec 30 10:42 AM",
       "company": "Adobe",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 10:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 10:51 AM",
+      "company": "HP",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 10:51 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -360,6 +375,38 @@
         "url": "https://www.amazon.jobs/en/jobs/10593525/software-development-engineer-selling-partner-trust",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639303",
+        "key": "10639303",
+        "location": "New York, New York",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Applied Scientist - Contextual Understanding, Fauna",
+        "url": "https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639337",
+        "key": "10639337",
+        "location": "Santa Clara, California",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Dev Engineer III - AMZ10455896",
+        "url": "https://www.amazon.jobs/en/jobs/10639337/software-dev-engineer-iii-amz10455896",
+        "work_type": "",
+        "years": ""
       },
       "slug": "amazon"
     }
