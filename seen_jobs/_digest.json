@@ -1,5 +1,38 @@
 {
-  "issues": [],
-  "jobs": [],
+  "issues": [
+    {
+      "at": "Dec 30 08:11 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 08:12 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 08:12 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
+    }
+  ],
+  "jobs": [
+    {
+      "company": "Capital One",
+      "job": {
+        "job_id": "R1007553",
+        "key": "R1007553",
+        "location": "McLean, VA",
+        "posted": "2026-12-30",
+        "salary": "$111K\u2013$127K",
+        "source_posted": "Posted Today",
+        "title": "Senior Data Analyst -Commercial Bank",
+        "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1",
+        "work_type": "",
+        "years": "2+ yrs"
+      },
+      "slug": "capitalone"
+    }
+  ],
   "last_sent": "2026-12-30"
 }
