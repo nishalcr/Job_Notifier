@@ -134,6 +134,11 @@
       "at": "Dec 30 09:31 AM",
       "company": "Cisco",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 09:41 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -184,6 +189,22 @@
         "years": "1+ yrs"
       },
       "slug": "oracle"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032392",
+        "key": "JR2032392",
+        "location": "2 Locations",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cybersecurity-AI-Product-Engineer--Software-Enterprise-Products_JR2032392",
+        "work_type": "",
+        "years": "12+ yrs"
+      },
+      "slug": "nvidia"
     }
   ],
   "last_sent": "2026-12-30"
