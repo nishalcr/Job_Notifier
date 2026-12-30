@@ -734,6 +734,21 @@
       "at": "Dec 29 06:31 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 29 06:41 PM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 06:41 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 29 06:41 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1333,6 +1348,23 @@
         "years": ""
       },
       "slug": "lyft"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072326",
+        "key": "1970393557168050",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-30",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-30",
+        "team": "Security Operations Engineering",
+        "title": "Senior Security Operations Engineer",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557168050",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-29"
