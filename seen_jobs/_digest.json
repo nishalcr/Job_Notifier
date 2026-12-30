@@ -189,6 +189,11 @@
       "at": "Dec 30 10:21 AM",
       "company": "PayPal",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 10:31 AM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -321,6 +326,22 @@
         "years": "4+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10593525",
+        "key": "10593525",
+        "location": "Tempe, Arizona",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Development Engineer, Selling Partner Trust",
+        "url": "https://www.amazon.jobs/en/jobs/10593525/software-development-engineer-selling-partner-trust",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-30"
