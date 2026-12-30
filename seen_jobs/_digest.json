@@ -1634,6 +1634,11 @@
       "at": "Dec 30 07:22 AM",
       "company": "Yahoo",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 07:31 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -2425,6 +2430,38 @@
         "years": "8+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638059",
+        "key": "10638059",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "System Development Engineer II - AMZ28217.1",
+        "url": "https://www.amazon.jobs/en/jobs/10638059/system-development-engineer-ii-amz28217-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10637987",
+        "key": "10637987",
+        "location": "Bellevue, Washington",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 28, 2026",
+        "title": "Quality Assurance Engineer II - AMZ27724.1",
+        "url": "https://www.amazon.jobs/en/jobs/10637987/quality-assurance-engineer-ii-amz27724-1",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-29"
