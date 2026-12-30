@@ -544,6 +544,11 @@
       "at": "Dec 30 03:41 PM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 03:52 PM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -897,6 +902,38 @@
         "source_posted": "December 30, 2026",
         "title": "Software Development Engineer II, AFX",
         "url": "https://www.amazon.jobs/en/jobs/10639341/software-development-engineer-ii-afx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639340",
+        "key": "10639340",
+        "location": "Dallas, Texas",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Development Engineer II, AFX",
+        "url": "https://www.amazon.jobs/en/jobs/10639340/software-development-engineer-ii-afx",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639342",
+        "key": "10639342",
+        "location": "Dallas, Texas",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Development Engineer II, AFX",
+        "url": "https://www.amazon.jobs/en/jobs/10639342/software-development-engineer-ii-afx",
         "work_type": "",
         "years": "3+ yrs"
       },
