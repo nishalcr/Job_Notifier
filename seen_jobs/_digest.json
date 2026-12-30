@@ -1026,6 +1026,38 @@
         "years": ""
       },
       "slug": "amazon"
+    },
+    {
+      "company": "NVIDIA",
+      "job": {
+        "job_id": "JR2032242",
+        "key": "JR2032242",
+        "location": "5 Locations",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "Posted Today",
+        "title": "Senior Performance Engineer - DGX Cloud",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Performance-Engineer---DGX-Cloud_JR2032242",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "nvidia"
+    },
+    {
+      "company": "Oracle",
+      "job": {
+        "job_id": "355234",
+        "key": "355234",
+        "location": "Austin, TX, United States; +1 more",
+        "posted": "2026-12-30",
+        "salary": "$79K\u2013$210K",
+        "source_posted": "2026-12-22",
+        "title": "Senior Core Infrastructure Engineer",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355234",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "oracle"
     }
   ],
   "last_sent": "2026-12-30"
