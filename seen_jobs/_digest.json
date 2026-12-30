@@ -254,6 +254,31 @@
       "at": "Dec 30 11:12 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:21 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 11:21 AM",
+      "company": "NVIDIA",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:21 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 11:21 AM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 11:21 AM",
+      "company": "Palo Alto Networks",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -480,6 +505,38 @@
         "url": "https://www.amazon.jobs/en/jobs/10639348/data-engineer-ii-leo-gis-geospatial-team",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639355",
+        "key": "10639355",
+        "location": "East Palo Alto, California",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Dev Engineer II - AMZ10593797",
+        "url": "https://www.amazon.jobs/en/jobs/10639355/software-dev-engineer-ii-amz10593797",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639354",
+        "key": "10639354",
+        "location": "Sunnyvale, California",
+        "posted": "2026-12-30",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "System Development Engineer II - AMZ10618379",
+        "url": "https://www.amazon.jobs/en/jobs/10639354/system-development-engineer-ii-amz10618379",
+        "work_type": "",
+        "years": ""
       },
       "slug": "amazon"
     }
