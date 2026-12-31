@@ -1009,6 +1009,21 @@
       "at": "Dec 30 10:11 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 10:21 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 10:21 PM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 10:21 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1609,6 +1624,22 @@
         "years": ""
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018597",
+        "key": "26018597",
+        "location": "Phoenix, AZ, United States",
+        "posted": "2026-12-31",
+        "salary": "$120K\u2013$175K",
+        "source_posted": "2026-12-31",
+        "title": "Software Engineer",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018597",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "amex"
     }
   ],
   "last_sent": "2026-12-30"
