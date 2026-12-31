@@ -209,6 +209,11 @@
       "at": "Dec 31 10:52 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 31 11:01 AM",
+      "company": "Samsung",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -261,6 +266,22 @@
         "years": "2+ yrs"
       },
       "slug": "google"
+    },
+    {
+      "company": "Zscaler",
+      "job": {
+        "job_id": "5324362007",
+        "key": "5324362007",
+        "location": "Santa Clara, California, USA",
+        "posted": "2026-12-31",
+        "salary": "$180K\u2013$225K",
+        "source_posted": "2026-12-31",
+        "title": "Sr. Staff Software Development Engineer - API & Cloud Platform",
+        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324362007",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "zscaler"
     }
   ],
   "last_sent": "2026-12-31"
