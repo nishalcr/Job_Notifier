@@ -274,6 +274,21 @@
       "at": "Dec 31 11:51 AM",
       "company": "Intel",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 12:01 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 12:01 PM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 12:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -356,6 +371,102 @@
         "url": "https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk",
         "work_type": "",
         "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10640249",
+        "key": "10640249",
+        "location": "Austin, Texas",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 31, 2026",
+        "title": "Data Engineer III - AMZ10587220",
+        "url": "https://www.amazon.jobs/en/jobs/10640249/data-engineer-iii-amz10587220",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10640248",
+        "key": "10640248",
+        "location": "Detroit, Michigan",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 31, 2026",
+        "title": "Security Engineer III - AMZ10437852",
+        "url": "https://www.amazon.jobs/en/jobs/10640248/security-engineer-iii-amz10437852",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639578",
+        "key": "10639578",
+        "location": "Austin, Texas",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Data Engineer III - AMZ10618413",
+        "url": "https://www.amazon.jobs/en/jobs/10639578/data-engineer-iii-amz10618413",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639570",
+        "key": "10639570",
+        "location": "Nashville, Tennessee",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "System Dev Engineer III - AMZ10587215",
+        "url": "https://www.amazon.jobs/en/jobs/10639570/system-dev-engineer-iii-amz10587215",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639359",
+        "key": "10639359",
+        "location": "Portland, Oregon",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Software Dev Engineer II - AMZ10593743",
+        "url": "https://www.amazon.jobs/en/jobs/10639359/software-dev-engineer-ii-amz10593743",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10639357",
+        "key": "10639357",
+        "location": "New York, New York",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 30, 2026",
+        "title": "Front-End Engineer II - AMZ10608668",
+        "url": "https://www.amazon.jobs/en/jobs/10639357/front-end-engineer-ii-amz10608668",
+        "work_type": "",
+        "years": ""
       },
       "slug": "amazon"
     }
