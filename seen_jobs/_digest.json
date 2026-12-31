@@ -679,6 +679,16 @@
       "at": "Dec 30 05:51 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 06:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 06:01 PM",
+      "company": "PayPal",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1149,6 +1159,39 @@
         "years": "1+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10638243",
+        "key": "10638243",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 31, 2026",
+        "title": "Data Engineer, AWS Product BI",
+        "url": "https://www.amazon.jobs/en/jobs/10638243/data-engineer-aws-product-bi",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Microsoft",
+      "job": {
+        "job_id": "200072185",
+        "key": "1970393557152452",
+        "location": "Multiple Locations",
+        "posted": "2026-12-31",
+        "salary": "$120K\u2013$261K",
+        "source_posted": "2026-12-31",
+        "team": "Penetration Testing",
+        "title": "Senior Security Engineer (Incident Response)",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557152452",
+        "work_type": "Onsite",
+        "years": "3+ yrs"
+      },
+      "slug": "microsoft"
     }
   ],
   "last_sent": "2026-12-30"
