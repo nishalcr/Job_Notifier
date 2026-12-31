@@ -999,6 +999,16 @@
       "at": "Dec 30 10:02 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 10:11 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 30 10:11 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1551,6 +1561,54 @@
         "years": "10+ yrs"
       },
       "slug": "microsoft"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2035072",
+        "key": "2035072",
+        "location": "RTP, North Carolina, US",
+        "posted": "2026-12-31",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer Hybrid",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer-Hybrid_2035072",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2035076",
+        "key": "2035076",
+        "location": "RTP, North Carolina, US",
+        "posted": "2026-12-31",
+        "salary": "$129K\u2013$256K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineer Hybrid",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer-Hybrid_2035076-1",
+        "work_type": "Hybrid",
+        "years": "5+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "job": {
+        "job_id": "210814694",
+        "key": "210814694",
+        "location": "Wilmington, DE, United States; +1 more",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "2026-12-31",
+        "title": "Digital Marketing Business Analyst",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814694",
+        "work_type": "Onsite",
+        "years": ""
+      },
+      "slug": "jpmc"
     }
   ],
   "last_sent": "2026-12-30"
