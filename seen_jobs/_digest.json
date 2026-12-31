@@ -1054,6 +1054,11 @@
       "at": "Dec 30 11:11 PM",
       "company": "Intel",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 30 11:21 PM",
+      "company": "Samsung",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1668,6 +1673,22 @@
         "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018597",
         "work_type": "Hybrid",
         "years": "5+ yrs"
+      },
+      "slug": "amex"
+    },
+    {
+      "company": "American Express",
+      "job": {
+        "job_id": "26018598",
+        "key": "26018598",
+        "location": "New York, NY, United States",
+        "posted": "2026-12-31",
+        "salary": "$196K\u2013$215K",
+        "source_posted": "2026-12-31",
+        "title": "Senior Engineers",
+        "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018598",
+        "work_type": "Hybrid",
+        "years": "2+ yrs"
       },
       "slug": "amex"
     }
