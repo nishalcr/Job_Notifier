@@ -1299,6 +1299,11 @@
       "at": "Dec 31 01:52 AM",
       "company": "Palo Alto Networks",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 31 02:01 AM",
+      "company": "Disney",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1931,6 +1936,22 @@
         "years": "2+ yrs"
       },
       "slug": "amex"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10617932",
+        "key": "10617932",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 31, 2026",
+        "title": "Front End Engineer II, Amazon Connect - Contact Control Panel",
+        "url": "https://www.amazon.jobs/en/jobs/10617932/front-end-engineer-ii-amazon-connect-contact-control-panel",
+        "work_type": "",
+        "years": "1+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-30"
