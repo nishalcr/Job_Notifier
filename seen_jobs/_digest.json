@@ -97,6 +97,22 @@
         "years": "6+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "GoDaddy",
+      "job": {
+        "job_id": "8008794003",
+        "key": "8008794003",
+        "location": "United States",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "2026-12-31",
+        "title": "Senior Software Engineer (Backend) - ML and Experimentation",
+        "url": "https://careers.godaddy/jobs?gh_jid=8008794003",
+        "work_type": "",
+        "years": ""
+      },
+      "slug": "godaddy"
     }
   ],
   "last_sent": "2026-12-31"
