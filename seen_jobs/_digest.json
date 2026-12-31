@@ -554,6 +554,16 @@
       "at": "Dec 31 03:41 PM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 03:51 PM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 03:51 PM",
+      "company": "Intel",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -832,6 +842,22 @@
         "years": ""
       },
       "slug": "nvidia"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10628345",
+        "key": "10628345",
+        "location": "Redmond, Washington",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 31, 2026",
+        "title": "Sr. Software Dev Engineer, Amazon Leo Networking Software",
+        "url": "https://www.amazon.jobs/en/jobs/10628345/sr-software-dev-engineer-amazon-leo-networking-software",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-31"
