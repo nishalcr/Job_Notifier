@@ -249,6 +249,31 @@
       "at": "Dec 31 11:42 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 31 11:51 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 31 11:51 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 11:51 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 11:51 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Dec 31 11:51 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -317,6 +342,22 @@
         "years": "10+ yrs"
       },
       "slug": "zscaler"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10640266",
+        "key": "10640266",
+        "location": "Seattle, Washington",
+        "posted": "2026-12-31",
+        "salary": "",
+        "source_posted": "December 31, 2026",
+        "title": "Software Development Engineer II - Amazon MSK, Managed Streaming Kafka (MSK)",
+        "url": "https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-31"
