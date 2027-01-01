@@ -119,6 +119,16 @@
       "at": "Jan 01 10:12 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Jan 01 10:21 AM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 10:22 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [],
