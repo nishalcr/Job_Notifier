@@ -1234,6 +1234,11 @@
       "at": "Jan 01 12:01 AM",
       "company": "Red Hat",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Jan 01 12:11 AM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
