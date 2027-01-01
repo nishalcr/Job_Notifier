@@ -629,6 +629,16 @@
       "at": "Dec 31 04:51 PM",
       "company": "Palo Alto Networks",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 05:01 PM",
+      "company": "Disney",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 05:02 PM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -923,6 +933,23 @@
         "years": "5+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "Apple",
+      "job": {
+        "job_id": "200702332-3956",
+        "key": "200702332-3956",
+        "location": "Sunnyvale",
+        "posted": "2027-01-01",
+        "salary": "",
+        "source_posted": "2027-01-01",
+        "team": "Software and Services",
+        "title": "Graphics Software Engineer - Personas, Vision Products Software",
+        "url": "https://jobs.apple.com/en-us/details/200702332-3956/graphics-software-engineer-personas-vision-products-software?team=SFTWR",
+        "work_type": "",
+        "years": "3\u20135 yrs"
+      },
+      "slug": "apple"
     }
   ],
   "last_sent": "2026-12-31"
