@@ -1669,6 +1669,21 @@
       "at": "Jan 01 05:51 AM",
       "company": "Disney",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 06:01 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 06:02 AM",
+      "company": "Yahoo",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 06:02 AM",
+      "company": "Adobe",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -2076,6 +2091,22 @@
         "years": "12+ yrs"
       },
       "slug": "cisco"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1118328",
+        "key": "R1118328",
+        "location": "49 Locations",
+        "posted": "2027-01-01",
+        "salary": "$83K\u2013$222K",
+        "source_posted": "Posted Today",
+        "title": "Senior Security Engineer - Threat Detection & Security Tools",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-New-York/Senior-Security-Engineer---Threat-Detection---Security-Tools_R1118328",
+        "work_type": "",
+        "years": "5+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-31"
