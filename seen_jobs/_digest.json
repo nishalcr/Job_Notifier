@@ -1314,6 +1314,16 @@
       "at": "Jan 01 01:21 AM",
       "company": "Red Hat",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 01:31 AM",
+      "company": "Cisco",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 01:31 AM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1689,6 +1699,38 @@
         "years": ""
       },
       "slug": "intel"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032826",
+        "key": "2032826",
+        "location": "Austin, Texas, US",
+        "posted": "2027-01-01",
+        "salary": "$139K\u2013$282K",
+        "source_posted": "Posted Today",
+        "title": "Senior Software Engineer, Alerts - ThousandEyes (Hybrid)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Senior-Software-Engineer--Alerts---ThousandEyes--Hybrid-_2032826",
+        "work_type": "Hybrid",
+        "years": "7+ yrs"
+      },
+      "slug": "cisco"
+    },
+    {
+      "company": "Cisco",
+      "job": {
+        "job_id": "2032824",
+        "key": "2032824",
+        "location": "Austin, Texas, US",
+        "posted": "2027-01-01",
+        "salary": "$152K\u2013$308K",
+        "source_posted": "Posted Today",
+        "title": "Software Engineering Technical Leader, Account Management - ThousandEyes (Hybrid)",
+        "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Austin-Texas-US/Software-Engineering-Technical-Leader--Account-Management---ThousandEyes--Hybrid-_2032824",
+        "work_type": "Hybrid",
+        "years": "12+ yrs"
+      },
+      "slug": "cisco"
     }
   ],
   "last_sent": "2026-12-31"
