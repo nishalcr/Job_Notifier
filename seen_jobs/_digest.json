@@ -784,6 +784,21 @@
       "at": "Dec 31 07:11 PM",
       "company": "NVIDIA",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 07:31 PM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 07:31 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 07:32 PM",
+      "company": "Yahoo",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -1095,6 +1110,22 @@
         "years": "3\u20135 yrs"
       },
       "slug": "apple"
+    },
+    {
+      "company": "CVS Health (Workday)",
+      "job": {
+        "job_id": "R1135615",
+        "key": "R1135615",
+        "location": "51 Locations",
+        "posted": "2027-01-01",
+        "salary": "$107K\u2013$284K",
+        "source_posted": "Posted Today",
+        "title": "Senior Learning Technology Architect - Cornerstone",
+        "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/AZ---Scottsdale/Senior-Learning-Technology-Architect---Cornerstone_R1135615-1",
+        "work_type": "Hybrid",
+        "years": "10+ yrs"
+      },
+      "slug": "cvs_wd"
     }
   ],
   "last_sent": "2026-12-31"
