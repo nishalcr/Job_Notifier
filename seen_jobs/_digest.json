@@ -269,6 +269,11 @@
       "at": "Jan 01 12:51 PM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Jan 01 01:01 PM",
+      "company": "PayPal",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
@@ -287,6 +292,22 @@
         "years": "5+ yrs"
       },
       "slug": "jpmc"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10635424",
+        "key": "10635424",
+        "location": "Bellevue, Washington",
+        "posted": "2027-01-01",
+        "salary": "",
+        "source_posted": "January 1, 2027",
+        "title": "Software Development Engineer, Textract Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2027-01-01"
