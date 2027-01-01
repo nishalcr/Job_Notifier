@@ -974,6 +974,16 @@
       "at": "Dec 31 09:12 PM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 09:21 PM",
+      "company": "HP",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Dec 31 09:21 PM",
+      "company": "Red Hat",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1301,6 +1311,38 @@
         "years": "10+ yrs"
       },
       "slug": "cvs_wd"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10634491",
+        "key": "10634491",
+        "location": "Seattle, Washington",
+        "posted": "2027-01-01",
+        "salary": "",
+        "source_posted": "December 21, 2026",
+        "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering",
+        "work_type": "",
+        "years": "4+ yrs"
+      },
+      "slug": "amazon"
+    },
+    {
+      "company": "Amazon",
+      "job": {
+        "job_id": "10633941",
+        "key": "10633941",
+        "location": "Arlington, Virginia",
+        "posted": "2027-01-01",
+        "salary": "",
+        "source_posted": "December 29, 2026",
+        "title": "Forward Deployed Engineer (L5), Forward Deployed Engineering",
+        "url": "https://www.amazon.jobs/en/jobs/10633941/forward-deployed-engineer-l5-forward-deployed-engineering",
+        "work_type": "",
+        "years": "3+ yrs"
+      },
+      "slug": "amazon"
     }
   ],
   "last_sent": "2026-12-31"
