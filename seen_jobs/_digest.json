@@ -1284,6 +1284,11 @@
       "at": "Jan 02 03:11 AM",
       "company": "Adobe",
       "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
+    },
+    {
+      "at": "Jan 02 03:20 AM",
+      "company": "CVS Health (Workday)",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
