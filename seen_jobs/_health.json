@@ -36,8 +36,10 @@
     "status": "broken"
   },
   "hp": {
-    "consecutive_failures": 2,
-    "last_error": "Error on page 1: Workday API request failed with status 503"
+    "broken_since": "2027-01-02T07:21:27+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Workday API request failed with status 429",
+    "status": "broken"
   },
   "intel": {
     "broken_since": "2027-01-02T07:11:59+00:00",
@@ -46,16 +48,18 @@
     "status": "broken"
   },
   "nvidia": {
+    "broken_since": "2027-01-02T07:21:21+00:00",
+    "consecutive_failures": 3,
+    "last_error": "Error on page 1: Expecting value: line 1 column 1 (char 0)",
+    "status": "broken"
+  },
+  "paloalto": {
     "consecutive_failures": 2,
     "last_error": "Error on page 1: Workday API request failed with status 429"
   },
-  "paloalto": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
-  },
   "paypal": {
-    "consecutive_failures": 1,
-    "last_error": "Error on page 1: Workday API request failed with status 429"
+    "consecutive_failures": 2,
+    "last_error": "Error on page 1: Expecting value: line 1 column 1 (char 0)"
   },
   "redhat": {
     "broken_since": "2027-01-02T07:12:26+00:00",
