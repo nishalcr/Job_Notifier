@@ -17,26 +17,8 @@
     "last_error": "No jobs extracted. The page structure may have changed.",
     "status": "broken"
   },
-  "cisco": {
-    "broken_since": "2027-01-02T07:01:24+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "cvs_wd": {
-    "broken_since": "2027-01-02T06:31:42+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
   "disney": {
     "broken_since": "2027-01-02T07:12:27+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "hp": {
-    "broken_since": "2027-01-02T07:21:27+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
@@ -47,12 +29,6 @@
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
   },
-  "nvidia": {
-    "broken_since": "2027-01-02T07:21:21+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Expecting value: line 1 column 1 (char 0)",
-    "status": "broken"
-  },
   "paypal": {
     "broken_since": "2027-01-02T07:31:20+00:00",
     "consecutive_failures": 3,
@@ -61,12 +37,6 @@
   },
   "redhat": {
     "broken_since": "2027-01-02T07:12:26+00:00",
-    "consecutive_failures": 3,
-    "last_error": "Error on page 1: Workday API request failed with status 429",
-    "status": "broken"
-  },
-  "samsung": {
-    "broken_since": "2027-01-02T06:11:42+00:00",
     "consecutive_failures": 3,
     "last_error": "Error on page 1: Workday API request failed with status 429",
     "status": "broken"
