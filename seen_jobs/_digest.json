@@ -979,6 +979,16 @@
       "at": "Jan 01 10:21 PM",
       "company": "HP",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 10:31 PM",
+      "company": "NVIDIA",
+      "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 01 10:31 PM",
+      "company": "Red Hat",
+      "message": "Broken for 3 consecutive runs. Last error: Error on page 1: Workday API request failed with status 429"
     }
   ],
   "jobs": [
