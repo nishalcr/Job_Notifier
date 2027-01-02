@@ -1509,6 +1509,11 @@
       "at": "Jan 02 06:22 AM",
       "company": "Yahoo",
       "message": "Recovered \u2705"
+    },
+    {
+      "at": "Jan 02 06:31 AM",
+      "company": "Intel",
+      "message": "Recovered \u2705"
     }
   ],
   "jobs": [
@@ -1543,6 +1548,25 @@
         "years": "3+ yrs"
       },
       "slug": "amazon"
+    },
+    {
+      "company": "CVS Health",
+      "job": {
+        "apply_url": "",
+        "description": "",
+        "job_id": "R1118323",
+        "key": "R1118323",
+        "location": "Available in 49 locations",
+        "posted": "2027-01-02",
+        "salary": "$107K\u2013$284K",
+        "source_posted": "",
+        "team": "Enterprise Information Security",
+        "title": "Staff Security Engineer - Threat Detection & Security Tools",
+        "url": "https://jobs.cvshealth.com/us/en/job/R1118323/Staff-Security-Engineer-Threat-Detection-Security-Tools",
+        "work_type": "Remote",
+        "years": "7+ yrs"
+      },
+      "slug": "cvs"
     }
   ],
   "last_sent": "2027-01-01"
